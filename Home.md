@@ -50,7 +50,7 @@ They are all you need for your Python build / setup! Therefore, you need a diffe
           ext_modules = [module])
 
 **4. Conclusion**  
-In a Windows VS configuration you can forget all about the hassle with these 3rd party products - the corresponding thirdparty.lib is automatically generated.  
+In a Windows VS configuration you can forget all about the hassle with these 3rd party products. The downloaded source package contains them in the correct directories and **thirdparty.lib** is automatically generated.  
 My configuration:  
 Win 7 SP1, Python(x,y) 2.7.9, Visual Studio Community 2013, (different!) VC++ version for Python: "Visual C++ for Python".  
 
@@ -64,3 +64,19 @@ The following cmd file is a solution:
     SET MSSdk=1
     cd <to where your setup.py is sitting>
     python setup.py install
+
+If you want to be more elegant, put the following lines of code at the top of your setup.py (right before the Extension definition):  
+
+    import os, subprocess
+    vc_dir = "C:\\Program Files (x86)\\Common Files\\Microsoft\\Visual C++ for Python"
+    my_wd = os.getcwd()          # save current working directory
+    os.chdir(vc_dir)             # go to the VC++ directory and invoke vcvarsall.bat
+    print "vcvarsall ==>", subprocess.check_output("vcvarsall.bat x86", shell = True)
+    subprocess.check_call("SET DISTUTILS_USE_SDK=1", shell = True)
+    subprocess.check_call("SET MSSdk=1", shell = True)
+    os.chdir(my_wd)              # go back to my initial directory
+    
+    module = Extension( ...
+
+
+
