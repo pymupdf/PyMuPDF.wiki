@@ -21,13 +21,15 @@
     page = page index (page 1 = 0, integer)
     '''
     #==============================================================================
-    # This class exists just for handiness of count fields etc.
+    # This class exists just for call pattern simplicity
     #==============================================================================
     class IV_linear():
         def __init__(self):
-            self.lvl = 0                 # records the current indentation level   
-            self.ltab = [0]*10           # last outline entry of resp. list index
-            self.liste = []              # this will contain the outline
+            self.lvl = 0                 # records the current indentation level
+            # last outline entry with indent level = index in this list
+            # (will there ever be more than 10 indentation levels?)
+            self.ltab = [0]*10
+            self.liste = []              # this will contain the outline entries
 
     #==============================================================================
     # Logic to create the outline list
@@ -35,7 +37,6 @@
     def get_ol_list(outline, iv):
         entry = outline.get_first()
         while entry:
-
             while entry:                 # process one OutlineItem
                 iv.lvl += 1              # this is its indent level
                 # one outline line
