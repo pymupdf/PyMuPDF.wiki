@@ -1,81 +1,23 @@
-    #!/usr/bin/env python
-    # -*- coding: utf8 -*-
+I have added an overhauled version of a PDF outline creator in the demo folder.  
+It shows the use of some of the non-rendering capabilities of MuPDF.  
+Some practical value may as well originate, because MuPDF only offers two options:  
 
-    import fitz, sys
-    #==============================================================================
-    # MuPDF Outline Flattener
-    #==============================================================================
-    '''
-    This is a demo program for using some of the non-rendering capabilities of
-    MuPDF.
-    For a given PDF specified in sys.argv[1] this program will scan through the
-    outline entries and create a linear list of them, i.e. the entry tree is
-    flattened out.
-    This is much the same you can achieve with the print_outline function, except
-    you have it in a nice python list instead of a file.
-    Format:
-            [indent, title, page]
-    Where:
-    indent = indentation level starting with 1 (integer)
-    title = title of the entry (utf-8)
-    page = page index (page 1 = 0, integer)
-    '''
-    #==============================================================================
-    # This class exists just for call pattern simplicity
-    #==============================================================================
-    class IV_linear():
-        def __init__(self):
-            self.lvl = 0                 # records the current indentation level
-            # last outline entry with indent level = index in this list
-            # (will there ever be more than 10 indentation levels?)
-            self.ltab = [0]*10
-            self.liste = []              # this will contain the outline entries
+1. an **outline printout** to file (simple tabbed lines or XML format)  
+2. the first OutlineItem (**get_first()**) - from which you have to navigate through the rest of the item tree (with **get_next()** and **get_down()**).  
 
-    #==============================================================================
-    # Logic to create the outline list
-    #==============================================================================
-    def get_ol_list(outline, iv):
-        entry = outline.get_first()
-        while entry:
-            while entry:                 # process one OutlineItem
-                iv.lvl += 1              # this is its indent level
-                # one outline line
-                zeile = [iv.lvl, entry.get_title(), entry.get_page()]
-                iv.liste.append(zeile)   # append it
-                iv.ltab[iv.lvl] = entry  # record OutlineItem in the level table 
-                entry = entry.get_down() # go to OutlineItem child
-            
-            # no more children, look for brothers and sisters 
-            entry = iv.ltab[iv.lvl].get_next()
-        
-            if entry:                    # have any?
-                iv.lvl -= 1              # prepare for processing: decrease lvl recorder 
-                continue
-            else:                        # no kids, no brothers, now what?
-                while iv.lvl > 1 and not entry:
-                    iv.lvl -= 1          # go look for brothers of the parents
-                    entry = iv.ltab[iv.lvl].get_next()
-                if iv.lvl < 1:           # no more relatives found: done
-                    return
-                iv.lvl -= 1
-        return
+This little demo uses option 2 and creates a list of outline entries in the following format:  
 
-    #==============================================================================
-    # Main program
-    #==============================================================================
-    fn= sys.argv[1]
+**[[indent, title, pg_idx], [...], ...]**  
 
-    # acquire context area
-    ctx = fitz.Context(fitz.FZ_STORE_UNLIMITED)
-    # open the document
-    doc = ctx.open_document(fn)
-    print "Number of pages:", doc.count_pages()
-    # get the outline object
-    outline = doc.load_outline()
-    # prepare the numbers container
-    iv = IV_linear()
-    # get the linear outline list
-    if outline:
-        get_ol_list(outline, iv)
-        for o in iv.liste:
-            print "\t"*(o[0] - 1), o[1], ' -  page', o[2]
+Where:  
+
+**indent** = entry indent level, integer, starting from 1  
+**title**  = entry title (utf-8)  
+**pg_idx** = page number -1 (i.e. first page = 0)
+
+The advantage is that you get a readily usable Python list (do not have to re-read the file output).  
+By the way: if an outline item references a different document (PDF-internally represented by a GoToR action), MuPDF will record it in the right hierarchy location but sets the page number to zero.
+
+MuPDF also in this respect compares favorably to other PDF tools:  
+**Poppler:** I have not seen any way to access the outline at all (correct me if I am being blind).  
+**PyPDF2:** Does provide a nested list of outline items. Each entry in this list is either an "atomic" outline item, or a sublist (containing child entries, and so on). Each atomic outline item contains (among others) the title and a reference to the **page object (!)**, **not** the page number. So you have to (1) recursively linearize the outline container  and (2) find a way to associate a page object reference with its page number (which is what you really want). If an outline item refers to another PDF file, PyPDF2 will completely ignore it.
