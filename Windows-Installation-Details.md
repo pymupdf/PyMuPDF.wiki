@@ -10,7 +10,7 @@ Download this repository and unzip it. This will give you a folder, which I call
 Download MuPDF version 1.2 source (**important** - the Python binding will probably not work with other versions and definitely not with the current 1.7!), and unzip it. I called the resulting folder "mupdf12", which I put inside PyFitz.
 
 **Step 3: Generate MuPDF**  
-Here it becomes interesting:  
+Now it becomes interesting:  
 With Visual Studio under Windows, everything is fairly simple, once you have understood what you must do.  
 
 **3.1 Enter Visual Studio**  
@@ -22,10 +22,10 @@ Change the "active solution configuration" to Release (BUILD.Configuration Manag
 **Important:**  If your Python depends on a different C++ compiler than the one of your Visual Studio version,
 you now have to adjust **each project** in the solution to reflect the correct compiler / linker and include directories.  
 I used a VS property sheet to do this.  
-Now invoke BUILD.  
-This process will generate all sorts of stuff. Among it are the 3 little utilities "mupdf.exe", "mutool.exe" and "mudraw.exe", which are contained in the mupdf non-source download package.
+Now invoke BUILD solution.  
+This process will generate all sorts of stuff. Among it are the 3 little utilities **"mupdf.exe"**, **"mutool.exe"** and **"mudraw.exe"**, which are contained in the mupdf non-source download package.
 
-**3.3 Build / setup python-fitz**  
+**Step 4: Build / Setup python-fitz**  
 The VS build process in the previous section also generates the following three objects:  
 **libmupdf.lib**, **libmupdf-nov8.lib**, **libthirdparty.lib**  
 They are all you need for your Python build / setup! Therefore, you need a different setup.py than the original one in PyFitz like so:
@@ -33,10 +33,10 @@ They are all you need for your Python build / setup! Therefore, you need a diffe
     from distutils.core import setup, Extension  
     module = Extension('fitz._fitz',
                    include_dirs=['./fitz', './mupdf12/fitz'],  # I have put mupdf12 under my PyFitz directory
-                   libraries=['libmupdf-nov8',                 # copy these into PyFitz or specify a dir
-                              'libmupdf',                      # where to find them.
-                              'libthirdparty'],
-                   extra_link_args=['/NODEFAULTLIB:LIBCMT'],   # important for a successful link step
+                   libraries=['libmupdf-nov8',                 # copied these into PyFitz - if you do not 
+                              'libmupdf',                      # like that specify a dir where to find them:
+                              'libthirdparty'],                # use library_dirs = [...]
+                   extra_link_args=['/NODEFAULTLIB:LIBCMT'],   # prevent unresolved ext. reference
                    sources=['./fitz/fitz_wrap.c'])
     setup(name = 'fitz',
           version = '0.0.9',
@@ -49,12 +49,12 @@ They are all you need for your Python build / setup! Therefore, you need a diffe
           packages = ['fitz'],
           ext_modules = [module])
 
-**4. Conclusion**  
+**Conclusion**  
 In a Windows VS configuration you can forget all about the hassle with these 3rd party products. The downloaded source package contains them in the correct directories and **thirdparty.lib** is automatically generated.  
 My configuration:  
 Win 7 SP1, Python(x,y) 2.7.9, Visual Studio Community 2013, (different!) VC++ version for Python: "Visual C++ for Python".  
 
-**5. Final Remark (unrelated): vcvarsall.bat**  
+**Final Remark (unrelated): vcvarsall.bat**  
 I am one of those who have problems with this "unable to locate vcvarsall.bat" message during python setups.  
 The following cmd file is a solution:
 
@@ -65,16 +65,16 @@ The following cmd file is a solution:
     cd <to where your setup.py is sitting>
     python setup.py install
 
-If you want to be more elegant, put the following lines of code at the top of your setup.py (right before the Extension definition):  
+To be more elegant, put the following lines of code at the top of your setup.py (right before the Extension definition):  
 
     import os, subprocess
     vc_dir = "C:\\Program Files (x86)\\Common Files\\Microsoft\\Visual C++ for Python"
-    my_wd = os.getcwd()          # save current working directory
+    my_wd = os.getcwd()          # save initial working directory
     os.chdir(vc_dir)             # go to the VC++ directory and invoke vcvarsall.bat
     print "vcvarsall ==>", subprocess.check_output("vcvarsall.bat x86", shell = True)
     subprocess.check_call("SET DISTUTILS_USE_SDK=1", shell = True)
     subprocess.check_call("SET MSSdk=1", shell = True)
-    os.chdir(my_wd)              # go back to my initial directory
+    os.chdir(my_wd)              # go back to initial directory for the setup
     
     module = Extension( ...
 
