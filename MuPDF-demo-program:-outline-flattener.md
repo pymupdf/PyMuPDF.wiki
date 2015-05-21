@@ -21,3 +21,16 @@ By the way: if an outline item references a different document (PDF-internally r
 MuPDF also in this respect compares favorably to other PDF tools:  
 **Poppler:** I have not seen any way to access the outline at all (correct me if I am being blind).  
 **PyPDF2:** Does provide a nested list of outline items. Each entry in this list is either an "atomic" outline item, or a sublist (containing child entries, and so on). Each atomic outline item contains (among others) the title and a reference to the **page object (!)**, **not** the page number. So you have to (1) recursively linearize the outline container  and (2) find a way to associate a page object reference with its page number (which is what you really want). If an outline item refers to another PDF file, PyPDF2 will completely ignore it.
+
+![Example: SWIG Documentation PDF](c:\users\harald\desktop\SWIG_ol.jpg)
+
+
+
+
+
+
+
+
+
+
+
