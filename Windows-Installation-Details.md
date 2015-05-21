@@ -56,7 +56,7 @@ Win 7 SP1, Python(x,y) 2.7.9, Visual Studio Community 2013, (different!) VC++ ve
 
 **Final Remark (unrelated): vcvarsall.bat**  
 I am one of those who have problems with this "unable to locate vcvarsall.bat" message during python setups.  
-The following cmd file is a solution:
+The following cmd file is a solution (based on a [recommendation](http://stackoverflow.com/a/28617830) by [Christian Long](http://stackoverflow.com/users/456550/christian-long)):
 
     cd "C:\Program Files (x86)\Common Files\Microsoft\Visual C++ for Python"
     call vcvarsall.bat x86
