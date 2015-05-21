@@ -65,15 +65,15 @@ The following cmd file is a solution (based on a recommendation in [Python Bug R
     cd <to where your setup.py is sitting>
     python setup.py install
 
-To be more elegant, put the following lines of code at the top of your setup.py (right before the Extension definition):  
+If you want to be more elegant, put the following lines of code at the top of any of your **setup.py** scripts (right before the Extension definition):  
 
     import os, subprocess
     vc_dir = "C:\\Program Files (x86)\\Common Files\\Microsoft\\Visual C++ for Python"
     my_wd = os.getcwd()          # save initial working directory
     os.chdir(vc_dir)             # go to the VC++ directory and invoke vcvarsall.bat
     print "vcvarsall ==>", subprocess.check_output("vcvarsall.bat x86", shell = True)
-    subprocess.check_call("SET DISTUTILS_USE_SDK=1", shell = True)
-    subprocess.check_call("SET MSSdk=1", shell = True)
+    subprocess.call("SET DISTUTILS_USE_SDK=1", shell = True)
+    subprocess.call("SET MSSdk=1", shell = True)
     os.chdir(my_wd)              # go back to initial directory for the setup
     
     module = Extension( ...
