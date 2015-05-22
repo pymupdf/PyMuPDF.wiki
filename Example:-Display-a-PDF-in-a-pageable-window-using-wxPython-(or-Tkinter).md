@@ -41,4 +41,5 @@ and do the following to display each PDF page image:
 It seams that wxPython does occasionally have problems displaying an image based on **wx.BitmapFromBufferRGBA(..., data)**. Doing the same thing with Tkinter for the same PDF works ok.
 Don't know why.
 It works, if you write the page out to a .png temp file **(pix.write_png())** and then display this PNG with wxPython.  
-**Anyone any idea what is happening?**
+**Anyone any idea what is happening?**  
+For now, I have added some corrective code to use ``wx.BitmapFromBuffer`` instead of ``wx.BitmapFromBufferRGBA``. This seems to be working fine - just the transparency is being ignored.
