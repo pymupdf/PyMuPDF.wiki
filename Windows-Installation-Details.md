@@ -63,5 +63,5 @@ The following cmd file is a solution (based on a recommendation in [Python Bug R
     SET DISTUTILS_USE_SDK=1
     SET MSSdk=1
     POPD
-    python %1 %2
+    python %*
 
