@@ -21,9 +21,9 @@ python-fitz can be used today on LINUX, Windows 7, Python 2 and Python 3.
 
 
 **So, what is still missing then?**  
-* As ever so often: documentation. The documentation for version 1.7 is under construction. The interface semantics have changed somewhat: compared to 1.2, it is now both, simplified and extended. As for now, you would have to look at the demos to see how things work.
+* The documentation for version 1.7 is under construction. The interface has changed somewhat: compared to 1.2, it has been both, simplified and extended. As for now, have a look at the demos to see how things work. A preliminary version of documentation also exists in the doc/html directory. Look at the tutorial and document pages - they should reflect an almost final state.
 * Some tests are still outstanding, e.g. for the combination Windows & Python 3.
-* Functionality is complete and we are in debugging mode. Although everything is already very stable after just a week into development, we want to make sure that software and documentation are stable before we publish a release.
-* We plan to drastically simplify the installation procedure for the majority of potential users. In detail this means that **binaries will be supplied** e.g. for Windows and popular other platforms in order to reduce the setup effort (e.g. in Windows, the installation should just require to put ``fitz.py`` and ``_fitz.pyd`` at a place where your Python will find it - and you are all set!).   
+* Functionality is complete. We want to make sure that documentation reflects what we have, before we publish a release.
+* We plan to drastically simplify the installation procedure for the majority of potential users. In detail this means that **binaries will be supplied** e.g. for Windows and popular other platforms (i.e. Linux) in order to reduce the setup effort (e.g. in Windows, the installation should just require to put ``fitz.py`` and ``_fitz.pyd`` at a place where your Python will find it - and you are all set!).   
 
-We invite you to join our efforts by contributing on these wikis, by testing what is there - and, of course, by submitting issues and bugs to this site!  
+We invite you to join our efforts by contributing to these wikis, by testing what is there - and, of course, by submitting issues and bugs to this site!  
