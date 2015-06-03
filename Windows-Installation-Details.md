@@ -20,8 +20,8 @@ If your VS version is newer than the format found there, VS will now automatical
 ## 3.2 Build the VS mupdf solution
 Change the "active solution configuration" to Release Win32 (in ``BUILD.Configuration Manager ...``).  
 **Important:**  If your Python depends on a different C/C++ compiler than the one of your Visual Studio version, you now have to adjust **each project** in the solution to reflect the correct compiler / linker and include directories.  
-I used a VS property sheet to achieve this fairly elegantly.  
-**Important:** Do not forget to temporarily switch off / disable your antivirus software before building. Several EXE files are being generated **and executed** during the build. If antivirus interfers here, the process will probably break.  
+I used a VS property sheet to achieve this fairly elegantly, see ``examples/VCppPython27.props``.   
+**Important:** Do not forget to temporarily switch off / disable your antivirus software before building. Several EXE files are being generated **and executed** during the build. If antivirus interfers here (and it should!!), the process will probably break.  
 
 Now invoke ``BUILD solution``.  
 This process will generate all sorts of stuff. Among it are the 3 little utilities ``mupdf.exe``, ``mutool.exe`` and ``mudraw.exe`` of the mupdf non-source download package.
@@ -48,4 +48,4 @@ The following cmd file is a solution (based on a recommendation in [Python Bug R
 
 If you put the above lines in something called ``python++.cmd``, you can now build python-fitz as an extension using the following command, and you no longer should be getting troubles with ``vcvarsall.bat``:  
 
-    python++ setup.py build_ext
+    python++ setup.py install
