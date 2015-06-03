@@ -1,5 +1,9 @@
-I will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
+We will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is by date descending.
+
+# 2015-06-03: Table of Contents
+``Document`` now contains an additional function ``ToC`` which generates a table of contents as a Python list when invoked like ``toc = fitz.Document(filename).ToC()``.  
+After this, ``toc`` will be a list ``[[level, title, page], [...], ...]``, or an empty list if there is no outline.
 
 # 2015-06-01: Status  
 python-fitz 1.7 has functionally matured and now covers (alomost) everything available under 1.2. The only function missing as per today is text extraction from pages.
