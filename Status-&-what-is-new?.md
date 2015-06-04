@@ -1,6 +1,9 @@
 We will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is by date descending.
 
+# 2015-06-04: Include a close function to fitz.Document
+A new close-function has been added to the document class. It will close the resp. input file, so that it can be deleted / overwritten by the running process.
+
 # 2015-06-03: Preliminary draft of documentation
 There now exists a directory ``doc/html``. It contains a start for the new documentation. Pages close to completion are the tutorial and the document page.
 
