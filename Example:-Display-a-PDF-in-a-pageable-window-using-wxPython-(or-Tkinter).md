@@ -34,7 +34,7 @@ and do the following to display each PDF page image:
     canvas.pack(fill=BOTH, expand=1)
 
 **wxPython Issue**  
-It seams that wxPython does occasionally have problems displaying an image based on the function ``wx.BitmapFromBufferRGBA(..., data)``. Doing the same thing with Tkinter for the same PDF works ok.
+It seems that wxPython does occasionally have problems displaying an image based on the function ``wx.BitmapFromBufferRGBA(..., data)``. Doing the same thing with Tkinter for the same PDF works ok.
 Don't know why.  
 It works, if you write the page out to a .png temp file (with MuPDF function ``pix.writePNG(file)``) and then display this PNG with ``wx.Bitmap(file, wx.BITMAP_TYPE_PNG)``.  
 It also works with the ``wx.BitmapFromBuffer(..., data)`` function.   
