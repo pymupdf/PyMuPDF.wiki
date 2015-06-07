@@ -1,6 +1,13 @@
 We will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is by date descending.
 
+# 2015-06-07: Created / populated examples directory
+Ths directory will contain examples for using python-fitz. These should be programs / solutions / snippets that are complete and usable.  
+All examples should comply with the repository's license, see COPYING.
+
+# 2015-06-05: Added documentation files in CHM and EPUB formats
+These files are drafts with the same status as the html version. Unfortunately, I am not (yet) able to create PDFs with my Windows system.
+
 # 2015-06-04: Added an ``extractText`` function
 A new function has been added to the ``TextPage`` class: ``extractText``. This function extracts all text from a page as one string in UTF-8 encoding.
 
