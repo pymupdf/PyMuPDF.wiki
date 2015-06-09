@@ -1,6 +1,9 @@
 We will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is by date descending.
 
+# 2015-06-09: Added PDF version to documentation
+A PDF version of the documentation has been added. All versions of the doc's are in sync (html,epub, chm and pdf).
+
 # 2015-06-07: Created / populated examples directory
 Ths directory will contain examples for using python-fitz. These should be programs / solutions / snippets that are complete and usable.  
 All examples should comply with the repository's license, see COPYING.
