@@ -1,6 +1,12 @@
 We will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is by date descending.
 
+# 2015-06-11: Simplified Setup / Installation
+Created library directories for MuPDF generated object code. With these, generating MuPDF code is no longer required.
+
+# 2015-06-10: Finished draft of new documentation
+Version 1.7 documentation is finished and up to date with the software. Apart from the HTML main version, there also exist copies in following formats: CHM (Windows compiled help), EPUB (e-book) and PDF.
+
 # 2015-06-09: Added PDF version to documentation
 A PDF version of the documentation has been added. All versions of the doc's are in sync (html,epub, chm and pdf).
 
