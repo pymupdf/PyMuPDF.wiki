@@ -1,6 +1,9 @@
 We will maintain a ist of improvements and bug fixes in this document. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is by date descending.
 
+# 2015-06-15: Revisited documentation
+This documentation update focusses on using the Matrix class. Those ominous parameters ``[a,b,c,d,e,f]`` and the three matrix methods are now explained in detail. A separate chapter contains illustrations of the matrix effects.
+
 # 2015-06-11: Simplified Setup / Installation
 Created library directories for MuPDF generated object code. With these, generating MuPDF code is no longer required.
 
