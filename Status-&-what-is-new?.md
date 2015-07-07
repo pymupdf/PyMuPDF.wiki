@@ -1,8 +1,11 @@
 Here we are maintaining a ist of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2015-07-07: Added support for GRAY and CMYK colorspaces
+PyMuPDF now supports rendering images in colorspaces GRAY (CS_GRAY) and CMYK (CS_CMYK) - thanks to @deepgully.
+
 # 2015-07-06: Extended the Document class to support data streams
-Documents can now be created based on memory areas containing supported document content. I.e. a file is no longer needed to construct a document object. Update from 23rd June has been extended to now support **all** MuPDF write options. Updated documentation accordingly.
+Documents can now be created from memory areas containing supported document content. I.e. a file is no longer needed to construct a document object. Update from 23rd June has been extended: ``Document.save()`` now supports **all** MuPDF write options. Updated documentation accordingly.
 
 # 2015-06-23: Extended Document.save() Method
 The ``Document.save()`` method now supports additional options for cleaning / compressing the to-be-saved copy of a document - much like the ``mutool clean`` standalone utility's options.
