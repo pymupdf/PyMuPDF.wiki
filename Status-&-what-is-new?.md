@@ -1,4 +1,4 @@
-Here we are maintaining a ist of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
+Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
 # 2015-07-07: Added support for GRAY and CMYK colorspaces
