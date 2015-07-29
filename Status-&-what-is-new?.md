@@ -1,6 +1,10 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2015-07-29: Added An extractJSON() Example
+A new utility, PDF2TextJS.py has been added to demonstrate the use of this method as a PDF to text extraction utility.
+Also, names in the examples directory have been changed to become shorter and more reflect what they actually do.
+
 # 2015-07-27: Added New Text Extraction Functionality
 Several new options have been added to extract text from document pages: Apart from method ``TextPage.extractText()`` we have added new methods ``TextPage.extractHTML()``, ``TextPage.extractJSON()`` [a big thank you again to @deepgully!!] and ``TextPage.extractXML()`` to the ``TextPage`` class. As their names suggest, they all extract a page's text, but in different formats: as plain text, html, json or xml format. The level of formatting detail supplied along with the extracted text increases in this sequence. You now have a full range of options to extract all text of a document, bargaining processing speed against formatting precision. Documentation is up-to-date - have a look!
 
