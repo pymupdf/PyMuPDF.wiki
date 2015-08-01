@@ -1,22 +1,40 @@
 **Welcome to the PyMuPDF wiki!**  
 
-PyMuPDF (formerly known as **python-fitz**) is a Python binding for [MuPDF](http://mupdf.com/) - "a lightweight PDF and XPS viewer". MuPDF supports viewing files in PDF, XPS, OpenXPS and EPUB formats.  
-This binding provides access to the most important functions of MuPDF from within a Python environment.  
+**PyMuPDF** (formerly known as **python-fitz**) is a Python binding for [MuPDF](http://www.mupdf.com/) - "a lightweight PDF and XPS viewer".
 
-MuPDF stands out among all similar products for its top rendering capability and unsurmounted processing speed.  
-You can testify this by yourself:  
-Try out and compare the various free PDF-viewers. In terms of speed and rendering quality [SumatraPDF](http://www.sumatrapdfreader.org/free-pdf-reader-de.html) ranges at the top (apart from MuPDF's own viewer) - and it is based on  MuPDF!
+MuPDF can access files in PDF, XPS, OpenXPS, CBZ (comic book) and EPUB (e-book) formats.
 
-While these bindings have been available since several years for an earlier version of MuPDF (1.2), it was until only recently (mid May 2015), that its creator and a few co-workers decided to undertake the effort elevating this repository to the current release of MuPDF, which now counts at version 1.7a.  
-And we are determined to keep PyMuPDF current with future MuPDF releases!  
+These are files with extensions ``*.pdf``, ``*.xps``, ``*.oxps``, ``*.cbz`` or ``*.epub`` (so in essence, with this binding you can develop **e-book viewers in Python** ...)
 
-This work is now completed: we are currently working on assembling a formal release.  
-You can use PyMuPDF today: just download this repository, the MuPDF source and perform a Python setup.
+PyMuPDF provides access to all important functions of MuPDF from within a Python environment. Nevertheless, we are continuously expanding this function set.
 
-**So, what do we have?**  
-* A major part of the work was the creation of a new SWIG interface file to MuPDF. Once this was achieved, only minor bugs had to be fixed in order to get a stable, running Python environment.
-* We have created demo scripts and example programs for typical use cases that you can take as templates for your development. Also do have a look at the tutorial, which is now part of the documentation.
-* We have a simplified the setup procedure for Linux and Windows: there is no longer the need to build MuPDF yourself. Just download PyMuPDF and MyPDF and perform a Python setup.
-* The other major effort was re-creating documentation to reflect a completely overhauled Python-MuPDF API (Which is now simpler and a lot less cryptic). We believe that it is now a lot easier to use the docu for creating your own application faster.
+MuPDF stands out among all similar products for its top rendering capability and unsurpassed processing speed.
 
-We invite you to join our efforts by contributing to these wikis, by testing what is there - and, of course, by submitting issues and bugs to this site!  
+You can check this out yourself:
+Compare the various free PDF-viewers. In terms of speed and rendering quality [SumatraPDF](http://www.sumatrapdfreader.org/) ranges at the top (apart from MuPDF's own standalone viewer) - and it is based on  MuPDF!
+
+While PyMuPDF has been available since several years for an earlier version of MuPDF (1.2), it was until only mid May 2015, that its creator and a few co-workers decided to elevate it to support the current release of MuPDF (1.7a).
+
+And we are determined to keep PyMuPDF current with future MuPDF changes!
+
+This work is now completed.
+
+PyMuPDF has been tested on Linux, Windows 7 and up, Python 2 and Python 3 (x86 versions). Other platforms should work too as long as MuPDF supports them.
+
+The main differences compared to version 1.2 are
+
+* A greatly simplified installation procedure: For Windows and Linux platforms it should come down to running the ``python setup.py install`` command.
+
+* The API has changed: it is now simpler and a lot less cryptic.
+
+* The supported function set has been significantly increased: apart from rendering, MuPDF's traditional strength, we now also offer a wide range of text extraction options.
+
+* Demo code has been extended, and an additional ``examples`` directory is there to contain working programs. Among them are an editor for a document's table of contents, a full featured document joiner and a document-to-text conversion utility.
+
+We invite you to join our efforts by contributing to the the wiki pages, by using what is there - and, of course, by submitting issues and bugs to the site!
+
+Note on the Name ``fitz``
+--------------------------
+The Python import statement for this library is ``import fitz``. Here is the reason why:
+
+The original rendering library for MuPDF was called ``Libart``. "After Artifex Software acquired the MuPDF project, the development focus shifted on writing a new modern graphics library called ``Fitz``. Fitz was originally intended as an R&D project to replace the aging Ghostscript graphics library, but has instead become the rendering engine powering MuPDF." (Quoted from [Wikipedia](https://en.wikipedia.org/wiki/MuPDF)).
