@@ -1,6 +1,11 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2015-08-07: Successfull Test on Windows 10
+We have tested several examples and demos on a Windows 10 machine and found no problems.
+**Note:**
+Not even a new setup was required: I just copied the fitz files over to the Win 10 system and everything worked instantly.
+
 # 2015-07-29: Added An extractJSON() Example
 A new utility, PDF2TextJS.py has been added to demonstrate the use of this method as a PDF to text extraction utility.
 Also, names in the examples directory have been changed to become shorter and more reflect what they actually do.
