@@ -1,6 +1,11 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2015-11-04: Supporting MuPDF 1.8
+We have started work to support MuPDF 1.8, which is available for download since 22nd October 2015. For PyMuPDF this means no changes to the API. Whether there are new functions worth considering in our binding remains under investigation. Please do voice your opinion if you think otherwise.
+
+We have already created a Windows version of PyMuPDF 1.8.0 and are testing it - so far no issues. Stress tests hint at **significant performance gains**, e.g. in text extraction (more than 2 times faster!). We will of course publish the new version as soon as we have it completed.
+
 # 2015-08-07: Successfull Test on Windows 10
 We have tested several examples and demos on a Windows 10 machine and found no problems.
 **Note:**
