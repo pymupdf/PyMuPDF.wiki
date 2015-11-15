@@ -1,6 +1,9 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2015-11-15: MuPDF 1.8 is now supported
+The Linux and Windows libraries have been updated to support MuPDF 1.8, respective minor changes to the documentation have also been made.
+
 # 2015-11-04: Supporting MuPDF 1.8
 We have started work to support MuPDF 1.8, which is available for download since 22nd October 2015. For PyMuPDF this means no changes to the API. Whether there are new functions worth considering in our binding remains under investigation. Please do voice your opinion if you think otherwise.
 
