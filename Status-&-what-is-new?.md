@@ -1,9 +1,12 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2015-12-08: PyMuPDF 1.8 is now officially released
+All documentation is up-to-date {including new performance data}, and the PyPI entry of PyMuPDF is updated as well.
+
 # 2015-11-20: Cleaning up PyMuPDF
-Simplifying PyMuPDF installation was a good thing - but it seems: only for Windows. We therefor have slimmed down PyMuPDF to only contain data vital to generate the bindings.
-Everyone interested in Windows-specific simplifications will now have to download a submodule. This submodule contains MuPDF object code in *.lib files, and also the Windows-specific format of the help file (chm).
+Simplifying PyMuPDF installation was a good thing - but it seems: only for Windows. We therefore have slimmed down PyMuPDF to only contain data vital to generate the bindings.
+Everyone interested in Windows-specific simplifications will now have to download a sub-module. This sub-module contains MuPDF object code in *.lib files, and also the Windows-specific format of the help file (chm).
 
 In this way, Windows users can keep their installation simple and free of Visual Studio if and when required, without entangling users of other platforms.
 
