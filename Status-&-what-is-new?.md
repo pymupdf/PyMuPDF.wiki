@@ -2,7 +2,7 @@ Here we maintain a list of improvements and bug fixes. Each entry will receive t
 Entry order is last date first.
 
 # 2015-12-08: PyMuPDF 1.8 is now officially released
-All documentation is up-to-date {including new performance data}, and the PyPI entry of PyMuPDF is updated as well.
+All documentation is up-to-date (including new performance data), and the [PyPI Python Package Index](https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.8.0) entry of PyMuPDF is updated as well.
 
 # 2015-11-20: Cleaning up PyMuPDF
 Simplifying PyMuPDF installation was a good thing - but it seems: only for Windows. We therefore have slimmed down PyMuPDF to only contain data vital to generate the bindings.
