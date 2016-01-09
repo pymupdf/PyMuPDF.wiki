@@ -1,6 +1,11 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2016-01-09 New and improved functionality
+It is now a lot easier to use basic functions of PyMuPDF, especially when extracting text and creating images. The Pixmap class has been significally extended to provide more options for creating and manipulating images - be it PDF-related or not. Try out the new demo program ``pixmap.py``!
+
+The constructors and ``repr()`` methods of Point, Rect and IRect classes have been extended and improved. E.g. it is now possible to do this: ``rect = fitz.Rect(fitz.Point(0, 0), fitz.Point(100, 100))`` to create the rectangle ``(0, 0, 100, 100)``. If you do ``repr(rect)``, then ``(0.0, 0.0, 100.0, 100.0)`` will be displayed.
+
 # 2015-12-08: PyMuPDF 1.8 is now officially released
 All documentation is up-to-date (including new performance data), and the [PyPI Python Package Index](https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.8.0) entry of PyMuPDF is updated as well.
 
