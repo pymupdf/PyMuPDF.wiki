@@ -1,4 +1,4 @@
-Several fitz / PyMuPDF capabilities can now directly accessed on the fitz.Page level. The most important are:
+Several fitz / PyMuPDF capabilities can now directly be accessed on the fitz.Page level. The most important are:
 
 getPixmap
 =========
