@@ -11,7 +11,7 @@ The attributes of pix (colorspace, origin, width, height, etc.) will be automati
 
 New Methods
 ===========
-* **getSize()** returns the length of a pixmap. This is now the same if you do ``len(pixmap)``.
+* **getSize()** returns the length of the pixmap. ``len(pixmap)`` now works and is equal to this!
 * **getColorspace()** returns the fitz.Colorspace of the pixmap.
 * **getIRect()** returns the fitz.IRect of the pixmap.
 * **copyPixmap(src, irect)** copies an area of the pixmap ``src`` to the current pixmap. The area to be copied is determined by the fitz.IRect ``irect``. The pixmaps involved may have different dimensions and colorspaces - the copy mechanism takes care of any mismatches.
