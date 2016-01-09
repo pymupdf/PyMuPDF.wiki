@@ -15,6 +15,6 @@ New Methods
 * **getColorspace()** returns the fitz.Colorspace of the pixmap.
 * **getIRect()** returns the fitz.IRect of the pixmap.
 * **copyPixmap(src, irect)** copies an area of the pixmap ``src`` to the current pixmap. The area to be copied is determined by the fitz.IRect ``irect``. The pixmaps involved may have different dimensions and colorspaces - the copy mechanism takes care of any mismatches.
-* **clearIRectWith(n, irect)** only clears the fitz.IRect ``irect`` part of the pixmap to the value 0 <= n <= 255. So, if you want (and have the time), you now can easily create a [Sierpinsi carpet](https://de.wikipedia.org/wiki/Sierpinski-Teppich#/media/File:Sierpinski_carpet_5.svg) with PyMuPDF ... :-)
+* **clearIRectWith(n, irect)** only clears the fitz.IRect ``irect`` part of the pixmap to the value 0 <= n <= 255. So, if you want (and have the time), you now can easily create a [Sierpinsi carpet](https://de.wikipedia.org/wiki/Sierpinski-Teppich#/media/File:Sierpinski_carpet_5.svg) with PyMuPDF ... How about your contribution to provide such a program :-)
 
 Some of these new options are contained in the new demo program ``pixmap.py`` - try it!
