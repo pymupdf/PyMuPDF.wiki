@@ -37,5 +37,6 @@ New or Changed Methods
 * **CHANGED: clearWith(n [,irect])** now supports clearing only the ``irect`` part of the pixmap. So, if you want (and have the time), you now can easily create a [Sierpinski carpet](https://de.wikipedia.org/wiki/Sierpinski-Teppich#/media/File:Sierpinski_carpet_5.svg) with PyMuPDF ... How about your contribution to provide such a program? :-)
 * **NEW: tintWith(red, green, blue)** tints the pixmap image with the specified color components (integer values from 0 to 255). Only works for GRAY and RGB pixmaps. In the case of GRAY, ``(red + green + blue)/3`` is taken as the tinting value.
 * **NEW: gammaWith(gamma)** applies a gamma factor (float > 0) to the pixmap image. if gamma is 1.0, nothing will happen. ``gamma < 1.0`` will lighten, ``gamma > 1.0`` will darken the image.
+* **NEW: writeImage()** is just an extension of ``writePNG()``. Apart from PNG, it also supports PNM, PAM and TGA formats for saving images in files. While we know that PNG by far is the most popular format on all platforms, the effort to include those other formats was very low ... For anyone looking for yet more options we recommend using PIL / Pillow as either a frontend or backend to PyMuPDF. For both scenarios we have included a demo program.
 
 Some of these new options are contained in new demo programs like ``pixmap.py`` - try them!
