@@ -2,7 +2,7 @@ Several new methods have been added to the Pixmap class.
 
 New Constructors
 =================
-So far, a pixmap could only be constructed by providing a fitz.Colorspace and a fitz.IRect. Now, a fitz.Pixmap can be created in two more ways:
+So far, a pixmap could only be constructed by providing a fitz.Colorspace and a fitz.IRect. Now, a fitz.Pixmap can be created in more ways:
 
 (1) By providing a memory area in PNG image format (and its length) like so:
 
@@ -19,14 +19,23 @@ Here, ``samples`` must contain an area of plain pixel values (as determined by c
 
 These new overloaded constructors offer significantly more options to deal with images by using fitz.
 
+(3) By using new methods implemented on the page, and on the document level:
+
+    # given a page, one can do this:
+    pix = page.getPixmap(matrix = fitz.Identity, colorspace = "rgb")
+
+    # given a document, one can do this (pno is a zero-based integer page number):
+    pix = doc.getPagePixmap(pno, matrix = fitz.Identity, colorspace = "rgb")
+
+
 New or Changed Methods
 ======================
-* **getSize()** returns the length of the pixmap. ``len(pixmap)`` now works and is equal to this!
-* **getColorspace()** returns the fitz.Colorspace of the pixmap.
-* **getIRect()** returns the fitz.IRect of the pixmap.
-* **copyPixmap(src, irect)** copies an area of the pixmap ``src`` to the current pixmap. The area to be copied is determined by the fitz.IRect ``irect``. The pixmaps involved may have different dimensions and colorspaces - the copy mechanism takes care of any mismatches. This method offers a lot of options - have a look at demo and example programs to learn what is possible.
-* **clearWith(n [,irect])** now supports clearing only the ``irect`` part of the pixmap. So, if you want (and have the time), you now can easily create a [Sierpinski carpet](https://de.wikipedia.org/wiki/Sierpinski-Teppich#/media/File:Sierpinski_carpet_5.svg) with PyMuPDF ... How about your contribution to provide such a program? :-)
-* **tintWith(red, green, blue)** tints the pixmap image with the specified color components (integer values from 0 to 255). Only works for GRAY and RGB pixmaps. In the case of GRAY, ``(red + green + blue)/3`` is taken as the tinting value.
-* **gammaWith(gamma)** applies a gamma factor (float > 0) to the pixmap image. if gamma is 1.0, nothing will happen. ``gamma < 1.0`` will lighten, ``gamma > 1.0`` will darken the image.
+* **NEW: getSize()** returns the length of the pixmap. ``len(pixmap)`` now works and is equal to this!
+* **NEW: getColorspace()** returns the fitz.Colorspace of the pixmap.
+* **NEW: getIRect()** returns the fitz.IRect of the pixmap.
+* **NEW: copyPixmap(src, irect)** copies an area of the pixmap ``src`` to the current pixmap. The area to be copied is determined by the fitz.IRect ``irect``. The pixmaps involved may have different dimensions and colorspaces - the copy mechanism takes care of any mismatches. This method offers a lot of options - have a look at demo and example programs to learn what is possible.
+* **CHANGED: clearWith(n [,irect])** now supports clearing only the ``irect`` part of the pixmap. So, if you want (and have the time), you now can easily create a [Sierpinski carpet](https://de.wikipedia.org/wiki/Sierpinski-Teppich#/media/File:Sierpinski_carpet_5.svg) with PyMuPDF ... How about your contribution to provide such a program? :-)
+* **NEW: tintWith(red, green, blue)** tints the pixmap image with the specified color components (integer values from 0 to 255). Only works for GRAY and RGB pixmaps. In the case of GRAY, ``(red + green + blue)/3`` is taken as the tinting value.
+* **NEW: gammaWith(gamma)** applies a gamma factor (float > 0) to the pixmap image. if gamma is 1.0, nothing will happen. ``gamma < 1.0`` will lighten, ``gamma > 1.0`` will darken the image.
 
 Some of these new options are contained in new demo programs like ``pixmap.py`` - try them!
