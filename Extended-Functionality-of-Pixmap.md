@@ -19,7 +19,7 @@ Here, ``samples`` must contain an area of plain pixel values (as determined by c
 
 These new overloaded constructors offer significantly more options to deal with images by using fitz.
 
-(3) By using new methods implemented on the page, and on the document level:
+(3) By using new methods implemented on the page, and on the document level. These new methods significantly simplify creating images from PDF pages:
 
     # given a page, one can do this:
     pix = page.getPixmap(matrix = fitz.Identity, colorspace = "rgb")
