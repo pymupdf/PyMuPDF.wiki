@@ -11,14 +11,14 @@ No Visual Studio required.
 
 **But:** A working C / C++ compiler **was** still required to do this! **And** this compiler had to be compatible to the one that had produced the 2 libraries (under Visual Studio). The free version "MS Visual C++ for Python" did the job and it has a size of just a few hundred MB. The version of the underlying compiler is MSVC 9.0 (Msc v.1500). This is the same compiler used to build Python 2 and Python 3 up to 3.2 for Windows.
 
-However, Microsoft does no longer provide a similar small footprint version of higher compiler versions. So PyMuPDF users with Python versions 3.3 (Msc v.1600) and up (Python 3.4 = Msc v.1600, Python 3.5 = Msc v.1900) would again have to fall back to using Visual Studio in order to get our nice little software running.
+However, Microsoft unfortunately does no longer provide a similar small footprint version of higher compiler versions. So PyMuPDF users with Python versions 3.3 (Msc v.1600) and up (Python 3.4 = Msc v.1600, Python 3.5 = Msc v.1900) would again have to fall back to using Visual Studio in order to get our nice little software running - even with lib files provided.
 
-In our opinion a clear overkill! We do not want that the installation of a giant IDE like Visual Studio stands in the way to use PyMuPDF.
+In our opinion a clear overkill! We do not want that the installation of a giant IDE like Visual Studio stands in the way of using PyMuPDF.
 
-Therefore, we are now offering a ready-compiled version of PyMuPDF. The Python ``setup.py install`` of it no longer entails a compilation. No compiler, no Visual Studio, no MuPDF software are required.
+Therefore, we are now offering a ready-compiled version of PyMuPDF. Its ``setup.py install`` no longer entails a compilation. No compiler, no Visual Studio, no MuPDF software are required.
 
-You just need to download the 4.2 MB [zip file](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/binary_setups) suitable for your Python, unzip it, run setup and you are done 5 seconds later.
+You just need to unzip the 4.2 MB [zip file](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/binary_setups) suitable for your Python, run setup and be done 5 seconds later.
 
-Currently, versions are available for Python 2.7 and Python 3.1 through 3.5.
+Currently, versions are available for Python 2.7 and Python 3.1 through 3.5 for 32bit Python. For 64bit Python, we are providing a version for 2.7 and 3.5. Please feel free to request more versions via the issue tracker.
 
 Of course it is still possible to go the "traditional" way. If you do have Visual Studio, you can do that without any problem.
