@@ -17,8 +17,10 @@ In our opinion a clear overkill! We do not want that the installation of a giant
 
 Therefore, we are now offering a ready-compiled version of PyMuPDF. Its ``setup.py install`` no longer entails a compilation. No compiler, no Visual Studio, no MuPDF software are required.
 
-You just need to unzip the 4.2 MB [zip file](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/binary_setups) suitable for your Python, run setup and be done 5 seconds later.
+You just need to unzip the less than 4.5 MB [zip file](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/binary_setups) suitable for your Python, run setup and be done 5 seconds later.
 
-Currently, versions are available for Python 2.7 and Python 3.1 through 3.5 for 32bit Python. For 64bit Python, we are providing a version for 2.7 and 3.5. Please feel free to request more versions via the issue tracker.
+You obviously don't normally need the complete optional material repository (which is more than 50 MB large). If you click on a zip file in ``binary_setups`` you are being offered a **"View Raw"** option. If you click on this link, a download of just that zip file should be offered.
+
+Currently, versions are available for **Python 2.7** and **Python 3.1 through 3.5** for 32bit and 64bit respectively. Please feel free to request more versions via the issue tracker.
 
 Of course it is still possible to go the "traditional" way. If you do have Visual Studio, you can do that without any problem.
