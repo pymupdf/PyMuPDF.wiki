@@ -1,6 +1,9 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2016-04-05 New Table Parsing Example Program
+A new script in the examples directory lets you recover a table contained in a document's page. Its core is a function that accepts a rectangle to return a Python list of lists (i.e. a matrix) containing the parsed table within the rectangle.
+
 # 2016-03-10 Binaries for Windows Setups
 Windows users can now opt to install PyMuPDF without compilation or MuPDF source. This also means that Visual Studio is not required (not even a C compiler) to get PyMuPDF working. Just download the correct ZIP file for your Python version from [here](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/binary_setups), unpack it and perform the setup. Within a few seconds, your PyMuPDF version is ready to use!
 
