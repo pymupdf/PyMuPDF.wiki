@@ -10,26 +10,27 @@ PyMuPDF provides access to all important functions of MuPDF from within a Python
 
 MuPDF stands out among all similar products for its top rendering capability and unsurpassed processing speed.
 
-You can check this out yourself:
-Compare the various free PDF-viewers. In terms of speed and rendering quality [SumatraPDF](http://www.sumatrapdfreader.org/) ranges at the top (apart from MuPDF's own standalone viewer) - and it is based on  MuPDF!
+**Check this out yourself:**
+
+Compare the various **free PDF-viewers**. In terms of speed and rendering quality [SumatraPDF](http://www.sumatrapdfreader.org/) ranges at the top (apart from MuPDF's own standalone viewer) - since it has been changed to use the MuPDF library!
+
+Also do have a look at the [performance chapter](http://pythonhosted.org/PyMuPDF/app1.html) of the [documentation](http://pythonhosted.org/PyMuPDF/). There you will find several test results that underpin these statements.
 
 While PyMuPDF has been available since several years for an earlier version of MuPDF (1.2), it was until only mid May 2015, that its creator and a few co-workers decided to elevate it to support the current release of MuPDF (1.8).
 
 And we are determined to keep PyMuPDF current with future MuPDF changes!
 
-This work is now completed.
-
-PyMuPDF has been tested on Linux, Windows 7 and 10, Python 2 and Python 3 (x86 versions). Other platforms should work too as long as MuPDF supports them.
+PyMuPDF has been tested on Mac, Linux, Windows 7 and 10, Python 2.7 thru Python 3.5 (x86 and x64 versions). Other platforms should work too as long as MuPDF supports them.
 
 The main differences compared to version 1.2 are
 
-* A greatly simplified installation procedure: For Windows and Linux platforms it should come down to running the ``python setup.py install`` command.
+* A greatly simplified installation procedure: For Windows and Linux platforms it should come down to running the ``python setup.py install`` command. Binary setups for Windows are available, which provide a compiler-free installations within seconds.
 
 * The API has changed: it is now simpler and a lot less cryptic.
 
-* The supported function set has been significantly increased: apart from rendering, MuPDF's traditional strength, we now also offer a wide range of text extraction options.
+* The supported function set has been significantly increased: apart from rendering, MuPDF's traditional strength, we now also offer a wide range of high performance text extraction options.
 
-* Demo code has been extended, and an additional ``examples`` directory is there to contain working programs. Among them are an editor for a document's table of contents, a full featured document joiner and a document-to-text conversion utility.
+* Demo code has been extended, and an additional ``examples`` directory is there to contain working programs. Among them are an editor for a document's table of contents, a full featured document joiner and document-to-text conversion utilities.
 
 We invite you to join our efforts by contributing to the the wiki pages, by using what is there - and, of course, by submitting issues and bugs to the site!
 
