@@ -1,6 +1,6 @@
 wxTableExtract.py
 =================
-This is a script based on wxPython and PyMuPDF to browse a document and extract tables. It uses the method ``ParseTab`` contained in the same (example) directory.
+This is a script based on wxPython and PyMuPDF to browse a document and extract tables. It uses the method ``ParseTab`` contained in the same ([examples](https://github.com/rk700/PyMuPDF/tree/master/examples)) directory.
 
 How it works
 -------------
