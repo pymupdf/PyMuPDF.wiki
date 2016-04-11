@@ -13,7 +13,7 @@ Then the document's first page will be displayed in another dialog. A number of 
 * You can paint a rectangle on a displayed page using the ``New Rect`` button. You can fine tune it by the spin controls. Pressing the ``New Rect`` button again will destroy any rectangles and columns. The same is true if you leave the page.
 * After a rectangle has been painted, you can paint one or more columns into it via button ``New Col``. Columns are shown as vertical lines. You can modify a column by selecting it in the choice box and using the spin control. A column can be deleted by entering "0" or a value outside the rectangle's borders in the spin control.
 * You can change a rectangle via the spin controls also after columns have been painted. This will not affect them in any way except when a column's coordinate leaves the rectangle are (then it will be deleted).
-* **Now (2016-04-11)**, you can also **move a rectangle around with the mouse** (left key held down). In this case, any columns will go with anf will not be deleted.
+* **Now (2016-04-11)**, you can also **move a rectangle around with the mouse** (left key held down). In this case, any columns will go with and will not be deleted.
 * Any time after a rectangle has been painted, you can parse its text by pressing button ``Get Table``. The current script just prints the table to STDOUT if you do this - see the following example screens. You can repeatedly press this button to e.g. check the effect of new or deleted columns.
 * See the following example pictures.
 
