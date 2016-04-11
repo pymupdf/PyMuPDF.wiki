@@ -8,7 +8,7 @@ The script will at first present a file selection dialog to pick a document.
 
 Then the document's first page will be displayed in another dialog. A number of controls at the dialog's top and left sides exist to do several things as follows. Controls' availabilities are dependent on the situation. E.g. you can only add a column with ``New Col`` after a rectangle has been painted, etc.
 
-* You can browse forward and backward in the document using the butons **or by mouse wheel.**
+* You can browse forward and backward in the document using the buttons **or themouse wheel.**
 * You can jump to a specific page.
 * You can paint a rectangle on a displayed page using the ``New Rect`` button. You can fine tune it by the spin controls. Pressing the ``New Rect`` button again will destroy any rectangles and columns. The same is true if you leave the page.
 * After a rectangle has been painted, you can paint one or more columns into it via button ``New Col``. Columns are shown as vertical lines. You can modify a column by selecting it in the choice box and using the spin control. A column can be deleted by entering "0" or a value outside the rectangle's borders in the spin control.
