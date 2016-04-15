@@ -1,6 +1,12 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2016-04-15 Support of MuPDF 1.9 is Underway
+On April 6, **MuPDF version 1.9-rc1** became avilable. We are already testing our bindings with it. Existing functionality is working fine. So far, we are planning to publish a new PyMuPDF version only **after a final MuPDF 1.9** has been published. A first impression from a PyMuPDF relevant point of view:
+* new image input formats are now supported: we will check whether they make sense to incorporate, or whether a combination of PyMuPDF with PIL / Pillow is just enough.
+* new **PDF creation** options are available: this will probably not open attractive functionality extension options for us.
+* MuPDF will obviously **never** support **document output other than PDF**. Therefore, they have moved every such code off of the fitz directory into the pdf directory.
+
 # 2016-04-15 Various Enhancements for Demo and Example Programs
 ``PDF_display.py`` (demo program) and ``wxTableExtract.py`` (example program) among other things now both support encrypted files and scrolling with the mouse wheel. See also separate Wiki of ``wxTableExtract.py``.
 
