@@ -1,6 +1,9 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
 
+# 2016-04-15 Various Enhancements for Demo and Example Programs
+``PDF_display.py`` (demo program) and ``wxTableExtract.py`` (example program) among other things now both support encrypted files and scrolling with the mouse wheel. See also separate Wiki of ``wxTableExtract.py``.
+
 # 2016-04-05 New Table Parsing Example Program
 A new script in the examples directory lets you recover a table contained in a document's page. Its core is a function that accepts a rectangle to return a Python list of lists (i.e. a matrix) containing the parsed table within the rectangle.
 
