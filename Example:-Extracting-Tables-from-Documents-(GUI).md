@@ -22,5 +22,9 @@ After painting a rectangle around ``TABLE 4.16`` and pressing ``Get Table``, the
 
 After painting additional columns into the rectangle and again pressing ``Get Table``, a slightly different analysis of the table is displayed, based on the column information supplied:![TABLE 4.16](https://github.com/rk700/PyMuPDF/blob/master/examples/wxTableExtract3.PNG)
 
+Notes
+------
+* ``ParseTab``, and therefore also ``wxTableExtract`` are **not OCR** programs, any images will be ignored. They are text extraction programs.
 
+* If a logical table is physically spread across more than one page of the document, it is up to you to bind them together by any logic invoked by ``Get Table``.
 
