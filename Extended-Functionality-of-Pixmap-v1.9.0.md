@@ -1,31 +1,37 @@
-Several new methods have been added to the Pixmap class.
+Update for version 1.9.0
+=========================
+Several enhancemenmts have been added to the Pixmap class.
 
-New Constructors
+Constructors
 =================
-So far, a pixmap could only be constructed by providing a fitz.Colorspace and a fitz.IRect. Now, a fitz.Pixmap can be created in more ways:
+With version 1.9.0, a fitz.Pixmap can be created in even **more** ways:
 
-(1) By providing a memory area in PNG image format (and its length) like so:
+**(1) By providing a memory area in any supported image format (and its length) like so:**
 
-    pic = open("some.png", "rb").read()    # get the image
+    pic = open("some.xxx", "rb").read()    # get any image (BMP, PNG, JPEG, JXR, GIF, TIFF)
     pix = fitz.Pixmap(pic, len(pic))       # make a pixmap out of it
 
 The attributes of pix (colorspace, origin, width, height, etc.) will be automatically determined by the characteristics of the input image.
 
 (2) By providing an area of plain pixels, that can be taken directly as a ``Pixmap.samples`` attribute, like so:
 
-    pix = fitz.Pixmap(fitz.Colorspace(fitz.CS_RGB), width, height, samples)
+    pix = fitz.Pixmap(fitz.csRGB, width, height, samples)
 
 Here, ``samples`` must contain an area of plain pixel values (as determined by colorspace). Width and height must also be specified for obvious reasons.
 
 These new overloaded constructors offer significantly more options to deal with images by using fitz.
 
-(3) By using new methods implemented on the page, and on the document level. These new methods significantly simplify creating images from PDF pages:
+(3) By using methods implemented on the page, and on the document level. These methods significantly simplify creating images from PDF pages:
 
     # given a page, one can do this:
     pix = page.getPixmap(matrix = fitz.Identity, colorspace = "rgb")
 
     # given a document, one can do this (pno is a zero-based integer page number):
     pix = doc.getPagePixmap(pno, matrix = fitz.Identity, colorspace = "rgb")
+
+**(4) By directly creating a pixmap from an image file:**
+
+    pix = fitz.Pixmap("image.file")       # any image of type PNG, BMP, JPEG, JXR, TIFF or GIF
 
 
 New or Changed Methods
