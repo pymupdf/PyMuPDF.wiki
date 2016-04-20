@@ -1,5 +1,7 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
 Entry order is last date first.
+# 2016-04-20 MuPDF 1.9 is now Supported
+MuPDF 1.9 is final. We have also finished the PyMuPDF upgrade, and will soon be officially releasing the new PyMuPDF version 1.9.0. For anyone using binary installations on Windows, the new version can already now be downloaded from the PyMuPDF optional material repo.
 
 # 2016-04-15 Support of MuPDF 1.9 is Underway
 On April 6, **MuPDF version 1.9-rc1** became avilable. We are already testing our bindings with it. Existing functionality is working fine. So far, we are planning to publish a new PyMuPDF version only **after a final MuPDF 1.9** has been published. A first impression from a PyMuPDF relevant point of view:
