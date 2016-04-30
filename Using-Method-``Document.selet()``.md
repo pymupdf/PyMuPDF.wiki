@@ -1,0 +1,16 @@
+Since V 1.9.0, the Document clas has a new method ``select([...])``. The only parameter is a list of pages given by zero-based integers, that should be selected.
+
+A successfull execution of the method (return code not negative) will alter the document representation in memory. This means for example, after ``select([0])``, only the first page will be left over, everything else will have gone, ``pageCount`` will be 1, and so on. If you now save the document by ``save(...)``, you will have a new PDF reflecting what has happened.
+
+Interesting to note, that all links, bookmarks and annotations will be preserved, if they do not point to pages which are no longer there.
+
+How can this method be used?
+
+By manipulating the list of all pages of a PDF document ``l = list(range(doc.pageCount)`` you are only limited by your phantasy. You can
+
+* Delete pages containing no text or a specific text
+* Only include odd / even pages
+* Re-arrange pages, e.g. the whole document from back to front
+* "Concatenate" a document with itself by specifying ``l + l`` as the list of pages to be taken
+* ``doc.select([1,1,1,5,5,5,9,9,9])`` will do what it looks like: create a 9-page document of 3 times 3 equal pages
+* etc.
