@@ -1,4 +1,4 @@
-Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text.  
+Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki page Changes.  
 Entry order is last date first.
 
 # 2016-04-30 Additional Features Published in the 1.9 Branch
