@@ -6,7 +6,7 @@
 * PyMuPDF classes and methods now all contain  __doc__ strings,  most of them created by SWIG automatically. While the PyMuPDF documentation certainly is more detailed, this feature should help a lot when programming in Python-aware IDEs.
 * A new method of ``fitz.Document.getPermits()`` returns the permissions associated with the current access to the document (print, edit, annotate, copy), as a Python dictionary.
 * The identity matrix ``fitz.Identity`` is now **immutable**.
-* The new method ``fitz.Document.select([list])`` removes all pages from an open document that are not contained in the list. For details see the documentation.
+* The new method ``fitz.Document.select([list])`` removes all pages from an open document that are not contained in the list. For details see the documentation. This method has the potential to become a versatile utility - see separate Wiki.
 * Various improvements and new members in our demo and examples collections. Perhaps most prominently: ``PDF_display`` now supports scrolling with the mouse wheel, and there is a new example program ``wxTableExtract`` which allows to graphically identify and extract table data in documents.
 * ``fitz.open()`` is a new alias of ``fitz.Document()``. This underpins the analogy to files and file-like objects.
 * Windows users: all binaries are on V 1.9.0 is in the optional material repository. We are in the process to update the download pointers on PyPI.
