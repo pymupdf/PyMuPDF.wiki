@@ -10,7 +10,8 @@ By manipulating the list of all pages of a PDF document ``l = list(range(doc.pag
 
 * Delete pages containing no text or a specific text
 * Only include odd / even pages
-* Re-arrange pages, e.g. the whole document from back to front
+* Re-arrange pages, e.g. the whole document from back to front: take ``l = list(range(doc.pageCount-1, -1, -1))`` as the list to be ``selected``.
 * "Concatenate" a document with itself by specifying ``l + l`` as the list of pages to be taken
 * ``doc.select([1,1,1,5,5,5,9,9,9])`` will do what it looks like: create a 9-page document of 3 times 3 equal pages
+* Take to first / last 10 pages: ``l = list(range(10)``, ``l = list(range(doc.pageCount - 10, doc.pageCount))``, respectively.
 * etc.
