@@ -6,7 +6,7 @@ Interesting to note, that all links, bookmarks and annotations will be preserved
 
 How can this method be used?
 
-If you know how to manipulate Python lists, and especially the list of all pages of a PDF document ``l = list(range(doc.pageCount)``, you are only limited by your phantasy. You can for example
+If you know how to manipulate Python lists, and especially the list of all pages of a PDF document ``l = list(range(doc.pageCount))``, you are only limited by your phantasy. You can for example
 
 * Delete pages containing no text or a specific text
 * Only include odd / even pages, e.g. to support double sided printing on some printer hardware
