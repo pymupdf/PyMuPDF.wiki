@@ -34,8 +34,11 @@ If you use these library files as described so far, your PyMuPDF binary will be 
 # Generate PyMuPDF
 First check that all your include and library directory specs are in order in your ``setup.py`` file. Either copy the ``*.lib`` files from above into the a directory named in ``setup.py`` or change the script.
 
+Second, make sure that your Python version uses the same compiler / linker version as the one used in Visual Studio to create the ``*.lib`` files.
+
 Now generate by invoking ``python setup.py install``.
 
 Done.
 
 # Fixing common Problems
+A common problem is the error ``rror: Unable to find vcvarsall.bat``. An easy fix:
