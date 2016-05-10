@@ -28,7 +28,15 @@ If all worked well you will find the required library files ``libfonts.lib``, ``
 If you use these library files as described so far, your PyMuPDF binary will be a quite large animal of 17+ MB (!). This is because MuPDF now includes support for many, many dozens of fonts from all over the world. If you do not need that or do not like that (I don't), you can reduce their number like so:
 
 * edit file ``fitz.h`` in directory ``mupdf-1.9-source/include/mupdf``
-* insert the 2 lines ``#define NOTO_SMALL`` and ``#define TOFU_CJK`` right behind ``#define MUDPF_FITZ_H`` (line 2).
+* insert 2 lines as follows
+
+    `#ifndef MUDPF_FITZ_H`
+    `#define MUDPF_FITZ_H`
+
+    `#define NOTO_SMALL`
+
+    `#define TOFU_CJK`
+
 * save and rebuild the solution as described above. Your PyMuPDF binary will now become around 8 MB large.
 
 # Generate PyMuPDF
@@ -41,4 +49,13 @@ Now generate by invoking ``python setup.py install``.
 Done.
 
 # Fixing common Problems
-A common problem is the error ``rror: Unable to find vcvarsall.bat``. An easy fix:
+A common problem is the error ``error: Unable to find vcvarsall.bat``. An easy fix is using the following ``python++.bat`` file:
+
+    PUSHD "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC"
+    call vcvarsall.bat x86
+    SET DISTUTILS_USE_SDK=1
+    SET MSSdk=1
+    POPD
+    python %*
+
+Then do your setup with the command ``python++ setup.py install``
