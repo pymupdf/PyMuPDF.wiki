@@ -10,7 +10,7 @@ I then unzip ``mupdf-1.9-source.tar.gz`` (I am using 7zip) until I get a folder 
 # Generate MuPDF 1.9
 Double click on ``mupdf.sln`` in this folder to open it with Visual Studio. The Visual Studio version I am using is VS Community 2013 (version 2015 should work too, but you need to use the platform toolset Visual Studio 2013 (v120) in it to compile MuPDF).
 
-VS will automatically upgrade the solution and all 13 project files to version 12.0 (they are on version 8.0).
+VS will automatically upgrade the solution and all 13 project files to version 12.0 (they come with version 8.0).
 
 Now we need to decide whether we generate for x86 or x64 bitness. Let us assume x86. Start ``Configuration Manager`` in the ``BUILD`` menu and set ``Active solution configuration`` to ``Release`` and ``Active solution platform`` to ``Win32``. Verify that all check boxes in the ``Build`` column are checked. Close configuration manager.
 
