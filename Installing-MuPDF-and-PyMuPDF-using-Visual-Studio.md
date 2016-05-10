@@ -29,9 +29,13 @@ If you use these library files as described so far, your PyMuPDF binary will be 
 
 * edit file ``fitz.h`` in directory ``mupdf-1.9-source/include/mupdf``
 * insert the 2 lines ``#define NOTO_SMALL`` and ``#define TOFU_CJK`` right behind ``#define MUDPF_FITZ_H`` (line 2).
-* save and rebuild the solution as described above.
+* save and rebuild the solution as described above. Your PyMuPDF binary will now become around 8 MB large.
 
 # Generate PyMuPDF
 First check that all your include and library directory specs are in order in your ``setup.py`` file. Either copy the ``*.lib`` files from above into the a directory named in ``setup.py`` or change the script.
 
 Now generate by invoking ``python setup.py install``.
+
+Done.
+
+# Fixing common Problems
