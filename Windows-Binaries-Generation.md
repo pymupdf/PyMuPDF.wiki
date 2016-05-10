@@ -8,7 +8,7 @@ As described in the installation chapter of PyMuPDF. Currently (as of May 10th),
 I then unzip ``mupdf-1.9-source.tar.gz`` (I am using 7zip) until I get a folder named ``mupdf-1.9-source``. Inside this folder, look for directory ``platform/win32``.
 
 # Generate MuPDF 1.9
-Double click on ``mupdf.sln`` in this folder to open it with Visual Studio. The Visual Studio version I am using VS Community 2013 (version 2015 should work too, but you need to use the platform toolset Visual Studio 2013 (v120) in it to compile MuPDF).
+Double click on ``mupdf.sln`` in this folder to open it with Visual Studio. The Visual Studio version I am using is VS Community 2013 (version 2015 should work too, but you need to use the platform toolset Visual Studio 2013 (v120) in it to compile MuPDF).
 
 VS will automatically upgrade the solution and all 13 project files to version 12.0 (they are on version 8.0).
 
@@ -25,31 +25,32 @@ Now generate the solution. In this process, the project ``generated`` will creat
 
 If all worked well you will find the required library files ``libfonts.lib``, ``libmupdf.lib`` and ``libthirdparty.lib`` (and many more!) in directory ``...\platform\win32\Release``.
 
-If you use these library files as described so far, your PyMuPDF binary will be a quite large animal of 17+ MB (!). This is because MuPDF now includes support for many, many dozens of fonts from all over the world. If you do not need that or do not like that (I don't), you can reduce their number like so:
+If you use these library files as described so far, your PyMuPDF binary will be a quite large animal of 17+ MB (!). This is because MuPDF 1.9 includes support for many, many dozens of fonts from all over the world. If you do not need that or do not like that (I don't), you can reduce their number like so:
 
 * edit file ``fitz.h`` in directory ``mupdf-1.9-source/include/mupdf``
 * insert 2 lines as follows
 
-    `#ifndef MUDPF_FITZ_H`
-    `#define MUDPF_FITZ_H`
+    ``#ifndef MUDPF_FITZ_H``    
+    ``#define MUDPF_FITZ_H``
+  
+    ``#define NOTO_SMALL         /* use a NOTO fonts subset only */``    
+    ``#define TOFU_CJK           /* exclude Android specific fonts */``
 
-    `#define NOTO_SMALL`
+    ``...``
 
-    `#define TOFU_CJK`
-
-* save and rebuild the solution as described above. Your PyMuPDF binary will now become around 8 MB large.
+* save and rebuild the solution as described above. Your PyMuPDF binary will now become around 8 MB large. However, the ``*.lib`` file sizes will not have changed.
 
 # Generate PyMuPDF
 First check that all your include and library directory specs are in order in your ``setup.py`` file. Either copy the ``*.lib`` files from above into the a directory named in ``setup.py`` or change the script.
 
-Second, make sure that your Python version uses the same compiler / linker version as the one used in Visual Studio to create the ``*.lib`` files.
+Second, make sure that your Python version uses the same compiler / linker version as the one used in Visual Studio.
 
 Now generate by invoking ``python setup.py install``.
 
 Done.
 
-# Fixing common Problems
-A common problem is the error ``error: Unable to find vcvarsall.bat``. An easy fix is using the following ``python++.bat`` file:
+# Fixing Problems
+A common problem is ``error: Unable to find vcvarsall.bat``. An easy fix is using the following ``python++.bat`` file:
 
     PUSHD "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC"
     call vcvarsall.bat x86
@@ -58,4 +59,17 @@ A common problem is the error ``error: Unable to find vcvarsall.bat``. An easy f
     POPD
     python %*
 
-Then do your setup with the command ``python++ setup.py install``
+Then do your setup with the command ``python++ setup.py install``.
+
+# Reducing Binary's Size with UPX
+Another option to reduce the binary's ``_fitz.pyd`` file size is using UPX. This can be done like so:
+
+    python++ setup.py build
+    pushd "...\build\lib.win32-2.7\fitz"
+    upx -9 *.pyd
+    popd
+    python setup.py install
+
+This will cause the setup files to be only created / compiled (Python 2.7 used as an example) at first. Then a compress is performed and the result finally copied to the Python ``site-packages`` directory.
+
+UPX will compress ``_fitz.pyd`` by more than 50%, currently yielding a file size of about 4 MB if combined with the recommended limited font support above.
