@@ -21,6 +21,8 @@ You just need to unzip the less than 4.5 MB [zip file](https://github.com/JorjMc
 
 You obviously don't normally need the complete optional material repository (which is more than 50 MB large). If you click on a zip file in ``binary_setups`` you are being offered a **"View Raw"** option. If you click on this link, a download of just that zip file should be offered.
 
+Starting with version 1.9, we also include binary download options on [PyPI](https://pypi.python.org/pypi/PyMuPDF/1.9.0).
+
 Currently, versions are available for **Python 2.7** and **Python 3.1 through 3.5** for 32bit and 64bit respectively. Please feel free to request more versions via the issue tracker.
 
 Of course it is still possible to go the "traditional" way. If you do have Visual Studio, you can do that without any problem.
