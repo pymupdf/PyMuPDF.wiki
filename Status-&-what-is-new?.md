@@ -1,6 +1,11 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki page Changes.  
 Entry order is last date first.
 
+# 2016-05-12 Support of MuPDF 1.9a Released
+Support of MuPDF version 1.9a (published on 21st April 2016) by PyMuPDF is now released with a version number of 1.9.1. This MuPDF version indeed just containes minor bug fixes and had no code impact on our bindings. As before, older PyMuPDF versions are still available as GitHub branches.
+
+Appropriate pre-built Windows installations have been published at the same time and can be downloaded from [PyPI](https://pypi.python.org/pypi/PyMuPDF/1.9.1) or from the [optional materials repo](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/binary_setups).
+
 # 2016-04-30 Additional Features Published in the 1.9 Branch
 An interesting new method ``Document.select([...])`` is now available. It allows you to define a subset of pages for the currently opened PDF document. Pages outside this subset will be discarded. By saving such subsets you can create new versions of the document (e.g. only odd or even pages, only the pages containing some text, pages in reverse order, etc.). A special note deserves the fact, that the subset document contains all annotations, links and bookmarks of the original, provided they do not point to one of the deleted pages.
 
