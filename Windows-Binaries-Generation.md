@@ -40,12 +40,12 @@ If you use these library files as described so far, your PyMuPDF binary will be 
 
     ``...``
 
-* save and rebuild the solution as described above. Your PyMuPDF binary will now become around 8 MB large. However, the ``*.lib`` file sizes will not have changed.
+* save and rebuild the solution as described above. Your PyMuPDF binary created in the next step will now become only around 8 MB large. Don't get confused: the ``*.lib`` file sizes will **not** have changed.
 
 # Download and Generate PyMuPDF
-After downloading and unzipping, first check that all your include and library directory specs are in order in your ``setup.py`` file. E.g. either copy the ``*.lib`` files from above into the a directory named in ``setup.py`` or change the script.
+After downloading and unzipping, first check that all your include and library directory specs are in order in your ``setup.py`` file. E.g. either copy the ``*.lib`` files from above into the a directory named in ``setup.py`` or change the script. Similar treatment for include directories.
 
-Second, make sure that your Python version uses the **same compiler / linker version** as the one used in Visual Studio.
+Second, make sure that your Python version uses the **same compiler / linker version** as the one used in your Visual Studio.
 
 Now generate by invoking ``python setup.py install``.
 
@@ -77,9 +77,9 @@ This will cause the setup files to be only created / compiled (Python 2.7 used a
 UPX will compress ``_fitz.pyd`` by more than 50%, currently yielding a file size of about 4 MB if combined with the recommended limited font support above.
 
 # Adapt MuPDF Generation for x64
-Use the Configuration Manager to specify "Release" and "x64" as ``Active Solution Configuration`` and ``Active Solution Platform``, respectively. Projects ``libfonts`` and ``jni`` have no dropdown option "x64" - you will have to create it with ``<New...>``.
+If you are using Python versions with a different biness in parallel, start with a fresh, separate copy of MuPDF's sources. Now Proceed as detailed out above. Use the Configuration Manager to specify "Release" and "x64" as ``Active Solution Configuration`` and ``Active Solution Platform``, respectively. Projects ``libfonts`` and ``jni`` have no dropdown option "x64" - you will have to create it with ``<New...>``.
 
-Use the following directory prefixes on the projects' Property Pages:
+Use the following directory prefixes on the 13 projects' Property Pages:
 
 * **Executable Directories:** ``C:\Program Files (x86)\Windows Kits\10\bin\x64; ...``
 * **Include Directories:** same as above
