@@ -1,12 +1,15 @@
-# V 1.9.0 Changes
-* New methods ``getRectArea()`` for both ``fitz.Rect`` and ``fitz.IRect``.
+# V 1.9.1 Changes
+* New methods ``getRectArea()`` for both ``fitz.Rect`` and ``fitz.IRect``
 * Pixmaps can now be created directly from files using the new constructor ``fitz.Pixmap(filename)``. All of the following image formats covered by MuPDF are thus also supported as inputs for pixmaps: BMP, JPEG, JXR, PNG, GIF, TIFF.
 * The Pixmap constructor ``fitz.Pixmap(data, len(data))`` has been extended accordingly to support the above image formats as well (not just PNG as it did in version 1.8.0).
 * ``fitz.Rect`` objects can now be created with all possible combinations of points and coordinates.
 * PyMuPDF classes and methods now all contain  __doc__ strings,  most of them created by SWIG automatically. While the PyMuPDF documentation certainly is more detailed, this feature should help a lot when programming in Python-aware IDEs.
 * A new method of ``fitz.Document.getPermits()`` returns the permissions associated with the current access to the document (print, edit, annotate, copy), as a Python dictionary.
 * The identity matrix ``fitz.Identity`` is now **immutable**.
-* The new method ``fitz.Document.select([list])`` removes all pages from an open document that are not contained in the list. For details see the documentation. This method has the potential to become a versatile utility - see separate Wiki.
+* The new method ``fitz.Document.select(list)`` removes all pages from an open document that are not contained in the list. Pages can also be duplicated and re-arranged.
 * Various improvements and new members in our demo and examples collections. Perhaps most prominently: ``PDF_display`` now supports scrolling with the mouse wheel, and there is a new example program ``wxTableExtract`` which allows to graphically identify and extract table data in documents.
-* ``fitz.open()`` is a new alias of ``fitz.Document()``. This underpins the analogy to files and file-like objects.
-* Windows users: all binaries are on V 1.9.0 is in the optional material repository. We are in the process to update the download pointers on PyPI.
+* ``fitz.open()`` is an alias of ``fitz.Document()``.
+* New method ``fitz.Pixmap.getPNGData()`` which will return a memory area formatted as a PNG image of the pixmap.
+* New technical method ``fitz.Pixmap.samplesRGB()`` providing a ``samples`` version with alpha bytes stripped off (RGB colorspaces only).
+* New technical method ``fitz.Pixmap.samplesAlpha()`` providing the alpha bytes only of the ``samples`` area.
+* New iterator over a document's set of pages.
