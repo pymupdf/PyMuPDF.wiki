@@ -1,6 +1,15 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki page Changes.  
 Entry order is last date first.
 
+# 2016-05-21 Added 10 Methods
+All of them are "geometry"-orientend, pertaining to ``Matrix`` (``invert``, ``concat``, ``preTranslate``), ``Point`` (``transform``), ``IRect`` (``intersect``, ``translate``), and ``Rect`` (``intersect``, ``transform``, ``includePoint``, ``union``).
+
+Did you know: if you print ``fitz.__doc__`` you will see a message like this:
+    
+    PyMuPDF 1.9.1: the Python bindings for the MuPDF 1.9a library,
+    created on 2016-05-21  9:06:49
+
+
 # 2016-05-12 Support of MuPDF 1.9a Released
 Support of MuPDF version 1.9a (published on 21st April 2016) by PyMuPDF is now released with a version number of 1.9.1. This MuPDF version indeed just containes minor bug fixes and had no code impact on our bindings. As before, older PyMuPDF versions are still available as GitHub branches.
 
