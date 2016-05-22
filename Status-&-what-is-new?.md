@@ -2,7 +2,7 @@ Here we maintain a list of improvements and bug fixes. Each entry will receive t
 Entry order is last date first.
 
 # 2016-05-21 Added 10 Methods
-All of them are "geometry"-orientend, pertaining to ``Matrix`` (``invert``, ``concat``, ``preTranslate``), ``Point`` (``transform``), ``IRect`` (``intersect``, ``translate``), and ``Rect`` (``intersect``, ``transform``, ``includePoint``, ``union``).
+All of them are "geometry"-orientend, pertaining to ``Matrix`` (``invert``, ``concat``, ``preTranslate``), ``Point`` (``transform``), ``IRect`` (``intersect``, ``translate``), and ``Rect`` (``intersect``, ``transform``, ``includePoint``, ``includeRect``).
 
 Did you know: if you print ``fitz.__doc__`` you will see a message like this:
     
