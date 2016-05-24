@@ -1,6 +1,9 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki page Changes.  
 Entry order is last date first.
 
+# 2016-05-23 Matrix Arithmetics
+The ``fitz.Matrix`` class has been extended to emulate numerical arithmetics. For matrices ``m``, ``m1``, ``m2`` expressions like ``m1 * m2``, ``m1 + m2``, ``m1 - m2``, ``-m``, ``abs(m)`` and ``~m`` are now defined and can be used as if dealing with numerical objects (``~m`` denotes the inverse of ``m``). As an example, you should expect ``abs(fitz.Identity - m * ~m) < 3e-7``, depending on how your C-compiler implements floating point arithmetics on your hardware.
+
 # 2016-05-21 Added 10 Methods
 All of them are "geometry"-orientend, pertaining to ``Matrix`` (``invert``, ``concat``, ``preTranslate``), ``Point`` (``transform``), ``IRect`` (``intersect``, ``translate``), and ``Rect`` (``intersect``, ``transform``, ``includePoint``, ``includeRect``).
 
