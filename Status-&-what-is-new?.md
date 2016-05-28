@@ -1,6 +1,18 @@
 Here we maintain a list of improvements and bug fixes. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki page Changes.  
 Entry order is last date first.
 
+# 2016-05-28 Incremental Save now Possible for PDFs
+Saving differential changes directly to an existing PDF is now possible: specifying ``doc.save(doc.name, incremental = True)`` will update ``doc`` in place. This is usually **a lot faster** than rewriting a large file, because changes will just be appended.
+
+# 2016-05-28 Rect, IRect and Point Arithmetics
+As with matrices, numerical arithmetics functionality has been added to the ``IRect``, ``Rect`` and ``Point`` classes, too. Now you can also freely add and subtract objects across classes: e.g. ``r + ir`` and ``r + x`` are possible where ``r`` is a ``Rect``, ``ir`` an ``IRect`` and ``x`` is a number. This makes handling of these classes a lot more convenient and the code more compact.
+
+Example 1: to create the smallest rectangle that contains a set of points ``p0``, ``p1``, ..., ``pn`` you can simply write:
+
+    fitz.Rect(p0, p0) | p1 | ... | pn
+
+Example 2: the intersection of two rectangles can be written as ``r1 & r2``, their union as ``r1 | r2`` - and both can be any of type ``Rect`` or ``IRect``!
+
 # 2016-05-23 Matrix Arithmetics
 The ``fitz.Matrix`` class has been extended to emulate numerical arithmetics. For matrices ``m``, ``m1``, ``m2`` expressions like ``m1 * m2``, ``m1 + m2``, ``m1 - m2``, ``-m``, ``abs(m)`` and ``~m`` are now defined and can be used as if dealing with numerical objects (``~m`` denotes the inverse of ``m``). As an example, you should expect ``abs(fitz.Identity - m * ~m) < 3e-7``, depending on how your C-compiler implements floating point arithmetics on your hardware.
 
