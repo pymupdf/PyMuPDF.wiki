@@ -12,7 +12,7 @@ For the ``Matrix``, ``Rect``, ``IRect`` and ``Point`` classes algebraic operatio
 
 Following are some examples to illustrate the above.
 
-- check if a matrix is invertible: ``if not ~m: print("m i not invertible")``
+- check if a matrix is invertible: ``if not ~m: print("m is not invertible")``
 - check whether two matrices are (almost) euqal: ``if abs(m1 - m2) < 1E-6: print("m1 almost equal m2")``
 - do a complex matrix calculation: ``m = m1*(m2 + ~m3)*m4``
 
