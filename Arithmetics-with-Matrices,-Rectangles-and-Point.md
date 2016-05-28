@@ -1,7 +1,7 @@
 For the ``Matrix``, ``Rect``, ``IRect`` and ``Point`` classes algebraic operations are possible to some extent. Following we will describe what they are and how they can be used.
 
 # Matrix Algebra
-``Matrix`` objects ``m``, ``m1``, ``m2`` can be added, subtracted, negated, inverted or multiplied. The result of all these operations is **always a new matrix**. In addition the "absolute value" of a matrix can be calculated - its *Euclidean norm* - which is a non-negative floating point number.
+``Matrix`` objects ``m``, ``m1``, ``m2`` can be added, subtracted, negated, inverted or multiplied. The result of these operations **always is a new matrix**. In addition the "absolute value" of a matrix can be calculated - its *Euclidean norm* - which is a non-negative floating point number.
 
 - ``m1 + m2`` is defined as the matrix ``[m1.a + m2.a, m1.b + m2.b, ..., m1.f + m2.f]``.
 - ``m1 - m2`` analogous to addition.
