@@ -1,6 +1,6 @@
 This a "How To" install PyMuPDF and MuPDF using Visual Studio.
 
-I am using this procedure to create the binary setup files for PyMuPDF.
+I am using this procedure to create the binary setup files for PyMuPDF offered in the opetional material repo for PyMuPDF.
 
 # Download [MuPDF 1.9](http://mupdf.com/downloads/)
 As described in the installation chapter of PyMuPDF. Currently (as of May 10th), only version 1.9a can be seen there. But under the archive directory earlier versions are available, too.
