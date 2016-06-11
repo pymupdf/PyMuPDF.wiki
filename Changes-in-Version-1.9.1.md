@@ -17,5 +17,6 @@
 * New ``IRect`` methods ``intersect()`` (intersection with another rectangle), ``translate()`` (perform a shift operation).
 * New ``Rect`` methods ``intersect()`` (intersection with another rectangle), ``transform()`` (transformation with a matrix), ``includePoint()`` (enlarge rectangle to also contain a point), ``includeRect()`` (enlarge rectangle to also contain another one).
 * Documented ``Point.transform()`` (transform a point with a matrix).
-* Arithmetics introduced for ``Matrix``, ``IRect``, ``Rect`` and ``Point`` classes, allowing compact, algebraic formulation for manipulating such objects.
-* Incremental saves for changes are possible now using this call pattern: ``doc.save(doc.name, incremental=True)``
+* Arithmetics introduced for ``Matrix``, ``IRect``, ``Rect`` and ``Point`` classes, allowing compact, algebraic formulation for manipulating such objects. For details see this Wiki page.
+* Incremental saves for PDF file changes are now possible using this call pattern: ``doc.save(doc.name, incremental=True)``. For a detailed discussion, see this [Wiki page](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves).
+* Metadata for PDF documents can now be changed via a new method ``setMetadata()``. 
