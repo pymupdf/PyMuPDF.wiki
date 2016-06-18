@@ -7,7 +7,7 @@ A new ``Document`` method ``setMetadata(m)`` lets you alter a PDF document's met
 Setup scripts for Windows binary installation now contain an MD5-based check to make sure a download did not damage any files.
 
 # 2016-05-28 Incremental Save now Possible for PDFs
-Saving differential changes directly to an existing PDF is now possible: specifying ``doc.save(doc.name, incremental = True)`` will update ``doc`` in place. This is usually **a lot faster** than rewriting a large file, because changes will just be appended. See separate Wiki page for details.
+Saving differential changes directly to an existing PDF is now possible: specifying ``doc.save(doc.name, incremental = True)`` will update ``doc`` in place. This is usually **a lot faster** than rewriting a large file, because changes will just be appended. See separate [Wiki](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves) page for details.
 
 # 2016-05-28 Rect, IRect and Point Arithmetics
 As with matrices, numerical arithmetics functionality has been added to the ``IRect``, ``Rect`` and ``Point`` classes, too. Now you can also freely add and subtract objects across classes: e.g. ``r + ir`` and ``r + x`` are possible where ``r`` is a ``Rect``, ``ir`` an ``IRect`` and ``x`` is a number. This makes handling of these classes a lot more convenient and the code more compact.
