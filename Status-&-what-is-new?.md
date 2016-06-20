@@ -2,7 +2,7 @@ Here we maintain a list of improvements and bug fixes. Each entry will receive t
 Entry order is last date first.
 
 # 2016-06-20 Outline Updates now Supported
-The new ``Document.setToC(list)`` method replaces all outline items of a PDF document by the entries contained in the Python ``list``. Output of method ``DocumentgetToC(simple = True or False)`` is supported as parameter.
+The new ``Document.setToC(list)`` method replaces all outline items of a PDF document by the entries contained in the Python ``list``. If ``list = []``, the document will no longer have outlines. Output of method ``Document.getToC(simple = True or False)`` can be used as parameter. This also supports incremental saves.
 
 # 2016-06-13 Changeable Metadata, Binary Setups now Contain MD5 Checks
 A new ``Document`` method ``setMetadata(m)`` lets you alter a PDF document's metadata dictionary. This also supports incremental saves.
