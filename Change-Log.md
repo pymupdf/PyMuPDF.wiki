@@ -1,4 +1,5 @@
-Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki page Changes.  
+Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki pages for version-specific changes.
+From time to time we will delete older entries.
 Entry order is last date first.
 
 # 2016-06-20 Outline Updates now Supported
