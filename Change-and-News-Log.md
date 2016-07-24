@@ -2,6 +2,10 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-07-24 Full Unicode Support in setToC() and setMetadata()
+Maintenance of bookmark und metadata entries is now possible with the full unicode character range. So far, only the ``PDFDocEncoding`` character set (effectively "latin-1") had been supported, though this was not prominently documented.
+Now any unicode character can be used and will be handled appropriatly. For details see the Wiki page(s) for ``setMetadata()`` and ``setToC()``.
+
 # 2016-06-20 Outline Updates now Supported
 The new ``Document.setToC(list)`` method replaces all outline items of a PDF document by the entries contained in the Python ``list``. If ``list = []``, the document will no longer have outlines. Output of method ``Document.getToC(simple = True or False)`` can be used as parameter. This also supports incremental saves.
 
