@@ -18,26 +18,28 @@ If you want to change only selected values of a PDF, take a modified `doc.metada
 Except for the dates keys, any unicode value is acceptable. See section **PDF String Handling**.
 
 # Maintaining Bookmarks
-Boodmarks or outlines form a forward-backward chained set of objects in PDFs. Together they are known as **table of contents (TOC)**.
+Bookmarks or outlines form a quite complex forward-backward chained set of objects in PDFs. Together they are known as **table of contents (TOC)**.
 
-A TOC structure as found in books looks much simpler: it just contains a list of lines with a title, a page reference and a hierarchy level.
+A TOC structure as found in books is much simpler: it just contains a list of lines with titles, page references and hierarchy levels. Relationship between such lines is only implicitly established by their sequence of occurrence.
 
 Maintaining a complete TOC (instead of single, separate bookmark items) is therefore exactly what we have decided to implement in PyMuPDF. Changing anything in a TOC means changing the complete TOC. A TOC will be inserted, changed or deleted as one single item with this function. We believe that this approach meets both, practical requirements and intuitive handling:
 * everyone knows what TOCs in books are and how to use them
 * hierarchy relations between lines in a TOC can simply be expressed by the entry's hierachy level
-* forward / backward relationships between entries are established by the sequence in which they occur
+* forward / backward relationships between entries are established implicitely by the sequence in which they occur
 
-In addition, method `doc.getToC()` already provides an intuitive picture of all document bookmark items of a document in exactly the way described above. So, maintaining a TOC of a PDF could occur in the following simple steps:
+In addition, previously existing method `doc.getToC()` already provides an intuitive picture of all document bookmark items of a document in exactly the way described above. So, maintaining a TOC of a PDF could occur in the following simple steps:
 
 1. `toc = doc.getToC(simple = True or False)`
 1. Modify `toc` as required ...
 1. `doc.setToC(toc)`
 
-Behind the scenes, a new outline chain will be created using `toc` to completely replace the old one. If you wish to delete an existing TOC, you can also set `toc = []`.
+In step 3, behind the scenes, a new outline chain will be created using `toc` to completely replace the old one. If you wish to delete an existing TOC, you can also set `toc = []`.
 
 If you wish to give a PDF a completely new TOC, provide a list of lists like `toc = [[lvl1, title1, page1], [lvl2, title2, page2], ...]`.
 
 As with meta data above, title entries may be provided using the full unicode character set (see following section).
+
+Example program ``PDFoutline.py`` implements all of the above using the wxPython GUI.
 
 # PDF String Handling
 Outside document content text, PDF support two sets of character encoding, namely PDFDocEncoding and Unicode (see appendix D of the Adobe manual). Both are now fully implemented in PyMuPDF for use in methods `setMetadata()` and `setToC()` in the following way (applies to the above mentioned metadata fields and the TOC title entries):
@@ -52,4 +54,4 @@ Differences and similarities of string handling between Python 2 and Python 3 ar
 * A `str` in Python 2 will become `unicode`, a `unicode` (Python 2)  and a `str` (Python 3) will remain unaffected (i.e. stay `unicode`).
 * The resulting `str` / `unicode` will then be treated as mentioned above.
 
-All of the above comes down to a **considerable flexibility**: metadata and title fields can be provided as strings, unicode, bytes or bytearray objects!
+All of the above results in a **considerable flexibility**: metadata and title fields can be provided as strings, unicode, bytes or bytearray objects!
