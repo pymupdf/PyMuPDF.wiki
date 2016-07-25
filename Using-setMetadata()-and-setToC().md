@@ -22,7 +22,7 @@ Bookmarks or outlines form a quite complex forward-backward chained set of objec
 
 A TOC structure as found in books is much simpler: it just contains a list of lines with titles, page references and hierarchy levels. Relationship between such lines is only implicitly established by their sequence of occurrence.
 
-Maintaining a complete TOC (instead of single, separate bookmark items) is therefore exactly what we have decided to implement in PyMuPDF. Changing anything in a TOC means changing the complete TOC. A TOC will be inserted, changed or deleted as one single item with this function. We believe that this approach meets both, practical requirements and intuitive handling:
+Maintaining a book-like TOC (instead of single, separate bookmark items) is therefore exactly what we have decided to implement in PyMuPDF. Changing anything in a TOC means changing the complete TOC. A TOC will be inserted, changed or deleted as one single item with this function. We believe that this approach meets both, practical requirements and intuitive handling:
 * everyone knows what TOCs in books are and how to use them
 * hierarchy relations between lines in a TOC can simply be expressed by the entry's hierachy level
 * forward / backward relationships between entries are established implicitely by the sequence in which they occur
