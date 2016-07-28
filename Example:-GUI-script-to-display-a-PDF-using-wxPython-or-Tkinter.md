@@ -13,19 +13,13 @@ and do the following to display each PDF page image:
     #-----------------------------------------------------------------
     # MuPDF code
     #-----------------------------------------------------------------
-    page = doc.loadPage(page - 1)              # load the page
-    rect = page.bound().round()                # representing rectangle
-    # create RGBA Pixmap for the rectangle
-    pix = fitz.Pixmap(fitz.Colorspace(fitz.CS_RGB), rect)
-    pix.clearWith(255)                         # start with "white"/"intransparent"
-    dev = fitz.Device(pix)                     # create a Pixmap device
-    page.run(dev, fitz.Identity)               # render the page
+    pix = doc.getPagePixmap(pno - 1)      # create pixmap for a page
 
     #-----------------------------------------------------------------
     # Tkinter code
     #-----------------------------------------------------------------
     self.img = Image.frombytes("RGBA",
-                               [rect.width, rect.height],
+                               [pix.width, pix.height],
                                str(pix.samples))
     self.photo = ImageTk.PhotoImage(self.img)
     canvas = Canvas(self, width=self.img.size[0]+20, 
