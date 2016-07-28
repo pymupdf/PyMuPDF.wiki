@@ -19,21 +19,21 @@ Following are some examples to illustrate the above.
 # Rectangle Algebra
 ``Rect`` and ``IRect`` objects can be added and subtracted to / from other rectangles or numbers, they can be negated and multiplied with matrices. In addition, inclusion ``|`` and intersection ``&`` of rectangles with other objects are supported as binary operations. The result of these operations **always is a new rectangle** with the same type (``Rect`` or ``IRect``) as the left operand.
 
-- ``r1 + r2`` / ``r1 - r2`` are defined component-wise as with matrices. Any of the two operands can be a ``Rect`` or an ``IRect``. In addition, ``r2`` can also be a number.
+- ``r1 + r2`` and ``r1 - r2`` are defined component-wise as with matrices. Any of the two operands can be a ``Rect`` or an ``IRect``. In addition, ``r2`` can also be a number.
 - ``-r`` is defined component-wise (``Rect`` or ``IRect``).
-- ``r * m`` is a nw rectangle resulting from ``r`` transformed with matrix ``m``. Works for ``Rect`` and ``IRect``.
+- ``r * m`` is a new rectangle resulting from ``r`` transformed with matrix ``m``. Works for ``Rect`` and ``IRect``.
 - ``r1 | r2`` (inclusion) is the smallest rectangle containing both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (``Rect``, ``IRect`` or ``Point``).
-- ``r1 & r2`` (intersection) is the largest rectangle that is part of both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (``Rect`` or ``IRect``).
+- ``r1 & r2`` (intersection) is the largest rectangle that is contained in both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (``Rect`` or ``IRect``).
 
-Example:
+Example ("rectangle hull"):
 
-If ``plist = [p0, p1, ..., pn]`` is a list of ``Point``s then ``r`` computed by
+If ``plist = [p0, p1, ..., pn]`` is a list of ``Point`` objects then ``r`` computed by
 
     r = fitz.Rect(p0, p0)
     for p in plist:
         r = r | p
 
-is the smallest rectangle containing all points in the list. Note: if you want an ``IRect`` result do ``r.round()`` at the end.
+is the smallest rectangle containing all points in the list. Note: if you want an ``IRect`` perform a ``r.round()`` afterwards.
 
 # Point Algebra
 ``Point`` objects can be added, subtracted and negated just like rectangles, yielding new point objects.
