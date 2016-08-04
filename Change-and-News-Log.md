@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-08-04 Support for Joining PDF Documents
+New document method ``insertPDF()`` allows copying pages from another PDF into the current one in a flexible way. This process preserves links, and - when concatenating full documents - also bookmarks.
+
 # 2016-07-24 Full Unicode Support in setToC() and setMetadata()
 Maintenance of bookmark und metadata entries is now possible with the full unicode character range. So far, only the ``PDFDocEncoding`` character set (effectively "latin-1") had been supported, though this was not prominently documented.
 Now any unicode character can be used and will be handled appropriatly. For details see the Wiki page(s) for ``setMetadata()`` and ``setToC()``.
