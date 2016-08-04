@@ -22,9 +22,10 @@ Likewise **bookmarks / outlines** of doc2 are **not copied**. But the TOC struct
 In PyMuPDF we have extended the copy scope in the following way:
 
 1. **Links are copied** if they point to pages in the copied range or to some outside resource.
-1. **Table of contents** (i.e. bookmarks) are copied, if complete documents are joined (see examples)
+1. **Table of contents** (i.e. bookmarks) are copied, if complete documents are joined (see examples).
+1. Optionally rotate copied pages.
 
-Obviously, from_page may equal to_page - then only one page is copied.
+Obviously, `from_page` may equal `to_page` - then only one page is copied.
 
 Less obvious: if you specify **from_page > to_page** (!), then the same range is copied, but **back to front**.
 
