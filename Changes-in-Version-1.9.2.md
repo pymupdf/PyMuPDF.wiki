@@ -4,4 +4,6 @@
 
 * Pixmap constructor ``fitz.Pixmap(stream)`` has been similarly extended: you can directly use ``stream = open("image.xxx", "rb").read()`` for any supported image file in Python 2 and 3.
 
-* New method ``Document.insertPDF()`` (PDFs only) inserts a range of pages of another PDF.
+* New method ``Document.insertPDF()`` (PDFs only) inserts a range of pages from another PDF.
+
+* Document class now supports the ``len()`` method: ``len(doc) == doc.pageCount``.
