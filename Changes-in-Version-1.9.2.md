@@ -1,8 +1,17 @@
 # Changes Compared to PyMuPDF v1.9.1
 
-* ``fitz.open()`` now accepts all of the formats ``open()``, ``open(filename)``, ``open(filename, None)``, ``open(filetype, stream)``. Type of memory area ``stream`` may be ``str`` (Python 2), ``bytes`` (Python 3) or ``bytearray`` (Python 2 and 3). Thus, ``stream = open("file.pdf", "rb").read()`` may be used directly, without first converting it to ``bytearray``.
-* Pixmap constructor ``fitz.Pixmap(stream)`` has been similarly extended: you can directly use ``stream = open("image.xxx", "rb").read()`` in Python 3 for any supported image file. In Python 2 you must still use ``bytearray(stream)``, because the types of ``bytes`` and ``str`` are the same.
+* ``fitz.open()`` (no parameters) creates a new empty **PDF** document. If saved afterwards, it must be given a ``.pdf`` extension.
+* ``Document`` now accepts all of the following formats (``Document`` and ``open`` are synonyms):
+
+  - ``open()``,
+  - ``open(filename)`` (equivalent to ``open(filename, None)``),
+  - ``open(filetype, area)`` (equivalent to ``open(filetype, stream = area)``).
+
+  Type of memory area ``stream`` may be ``str`` (Python 2), ``bytes`` (Python 3) or ``bytearray`` (Python 2 and 3). Thus, e.g. ``area = open("file.pdf", "rb").read()`` may be used directly (without first converting it to bytearray).
 * New method ``Document.insertPDF()`` (PDFs only) inserts a range of pages from another PDF.
-* Document class now supports the ``len()`` method: ``len(doc) == doc.pageCount``.
-* A new empty PDF document can now be created by ``doc = fitz.open()``.
+* ``Document`` objects doc now support the ``len()`` function: ``len(doc) == doc.pageCount``.
+* New method ``Document.getPageImageList()`` creates a list of images used on a page.
+* New method ``Document.getPageFontList()`` creates a list of fonts referenced by a page.
+* New pixmap constructor ``fitz.Pixmap(doc, xref)`` creates a pixmap based on an opened PDF document and an XREF number of the image.
+* Pixmap constructor ``fitz.Pixmap(colorspace, width, height, samples)`` now allows ``samples`` to also be ``str`` (Python 2) or ``bytes`` (Python 3), not only ``bytearray``.
 
