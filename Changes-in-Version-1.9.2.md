@@ -12,6 +12,6 @@
 * ``Document`` objects doc now support the ``len()`` function: ``len(doc) == doc.pageCount``.
 * New method ``Document.getPageImageList()`` creates a list of images used on a page.
 * New method ``Document.getPageFontList()`` creates a list of fonts referenced by a page.
-* New pixmap constructor ``fitz.Pixmap(doc, xref)`` creates a pixmap based on an opened PDF document and an XREF number of the image.
-* New pixmap constructor ``fitz.Pixmap(cspace, spix)`` creates a pixmap as a copy of another one ``spix`` with the colorspace converted to ``cspace``. This works for all colorspace combinations.
+* New pixmap constructor ``fitz.Pixmap(doc, xref)`` creates a pixmap based on an opened **PDF document** ``doc`` and the XREF number of one of its images.
+* New pixmap constructor ``fitz.Pixmap(tar_cs, src_pix)`` creates a pixmap as a copy of a source pixmap ``src_pix`` whose colorspace is converted to ``tar_cs``. This works for all colorspace combinations.
 * Pixmap constructor ``fitz.Pixmap(colorspace, width, height, samples)`` now allows ``samples`` to also be ``str`` (Python 2) or ``bytes`` (Python 3), not only ``bytearray``.
