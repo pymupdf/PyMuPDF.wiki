@@ -1,7 +1,7 @@
 # Changes Compared to PyMuPDF v1.9.1
 
 * ``fitz.open()`` (no parameters) creates a new empty **PDF** document. If saved afterwards, it must be given a ``.pdf`` extension.
-* :ref:`Document` now accepts all of the following formats (``Document`` and ``open`` are synonyms):
+* ``Document`` objects can now be created by all of the following methods (``Document`` and ``open`` are synonyms):
 
   - ``open()``,
   - ``open(filename)`` (equivalent to ``open(filename, None)``),
