@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-08-22 New Version 1.9.2 officially published as a release
+
+
 # 2016-08-19 New Pixmap Methods and more in v1.9.2
 Two new pixmap constructors allow (1) creating pixmaps from images stored inside a PDF, and (2) copying an existing pixmap with colorspace conversion. Two new ``Document`` methods allow listing the images and the fonts used by a PDF page.
 
