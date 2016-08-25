@@ -28,20 +28,20 @@ Obviously, `from_page` may equal `to_page` - then only one page is copied (provi
 
 Less obvious: if you specify **from_page > to_page** (!), then the same range is copied, but **back to front**.
 
-It is quite easy to restore tables of content in the resulting PDF when concatenating complete files - see the example. For a more sophisticated solution look at **PDFjoiner.py** in the [examples](https://github.com/rk700/PyMuPDF/tree/master/examples) directory. It can join arbitrary PDF file ranges together with their respective TOC pieces.
+It is quite easy to restore tables of content (TOC) in the resulting PDF when concatenating complete files - see the example. For a more sophisticated solution look at **PDFjoiner.py** in the [examples](https://github.com/rk700/PyMuPDF/tree/master/examples) directory. It can join arbitrary PDF file ranges together with their respective TOC pieces.
 
 # Examples
 
 This will concatenate two PDFs, including their tables of content:
 
     len1 = len(doc1)                      # number of doc1 pages
-    toc1 = doc1.getToC(simple = False)    # toc of doc1
-    toc2 = doc2.getToC(simple = False)    # toc of doc2
+    toc1 = doc1.getToC(simple = False)    # TOC of doc1
+    toc2 = doc2.getToC(simple = False)    # TOC of doc2
     for bm in toc2:                       # bookmarks of doc2 ...
         bm[2] += len1                     # need increased page numbers
-    toc = toc1 + toc2                     # concatenate toc's
+    toc = toc1 + toc2                     # concatenate TOC's
     doc1.insertPDF(doc2)                  # concatenate PDFs
-    doc1.setToC(toc)                      # new toc
+    doc1.setToC(toc)                      # new TOC
 
 Copy pages 10 to 20 from some PDF, but rotated and in reversed order **in front of doc1 pages**:
 
