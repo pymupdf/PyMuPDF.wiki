@@ -5,9 +5,9 @@ Method `fitz.Document.insertPDF()` allows you to insert page ranges from another
     doc1 = fitz.open("file1.pdf") # must be a PDF
     doc2 = fitz.open("file2.pdf") # must be a PDF
     doc1.insertPDF(doc2,
-                   from_page=n,   # first page to copied, defaults to 0
-                   to_page=m,     # last page to be copied, defaults to doc2.pageCount-1
-                   start_at=k,    # first page number in doc1, defaults to doc1.pageCount
+                   from_page=n,   # first page to be copied, defaults to 0
+                   to_page=m,     # last page to be copied, defaults to len(doc2)-1
+                   start_at=k,    # first page number in doc1, defaults to len(doc1)
                    rotate=deg,    # rotate copied pages by multiples of 90 degrees
                    links=True)    # also copy links of copied pages
 
@@ -22,18 +22,26 @@ Likewise **bookmarks / outlines** of doc2 are **not copied**. But the TOC struct
 In PyMuPDF we have extended the copy scope in the following way:
 
 1. **Links are copied** if they point to pages in the copied range or to some outside resource.
-1. **Table of contents** (i.e. bookmarks) are copied, if complete documents are joined (see examples).
 1. Optionally rotate copied pages.
 
-Obviously, `from_page` may equal `to_page` - then only one page is copied.
+Obviously, `from_page` may equal `to_page` - then only one page is copied (provided both are >= 0).
 
 Less obvious: if you specify **from_page > to_page** (!), then the same range is copied, but **back to front**.
+
+It is quite easy to restore tables of content in the resulting PDF - see the example.
 
 # Examples
 
 This will concatenate two PDFs, including their tables of content:
 
-    doc1.insertPDF(doc2)
+    len1 = len(doc1)                      # number of doc1 pages
+    toc1 = doc1.getToC(simple = False)    # toc of doc1
+    toc2 = doc2.getToC(simple = False)    # toc of doc2
+    for bm in toc2:                       # bookmarks of doc2 ...
+        bm[2] += len1                     # need increased page numbers
+    toc = toc1 + toc2                     # concatenate toc's
+    doc1.insertPDF(doc2)                  # concatenate PDFs
+    doc1.setToC(toc)                      # new toc
 
 Copy pages 10 to 20 from some PDF, but rotated and in reversed order **in front of doc1 pages**:
 
