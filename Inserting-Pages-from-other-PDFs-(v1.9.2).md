@@ -28,7 +28,7 @@ Obviously, `from_page` may equal `to_page` - then only one page is copied (provi
 
 Less obvious: if you specify **from_page > to_page** (!), then the same range is copied, but **back to front**.
 
-It is quite easy to restore tables of content in the resulting PDF - see the example.
+It is quite easy to restore tables of content in the resulting PDF when concatenating complete files - see the example. For a more sophisticated solution look at **PDFjoiner.py** in the [examples](https://github.com/rk700/PyMuPDF/tree/master/examples) directory. It can join arbitrary PDF file ranges together with their respective TOC pieces.
 
 # Examples
 
