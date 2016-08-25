@@ -26,4 +26,8 @@ If you dislike PAM files (they are practically unsupported under Windows), use t
                 pix0 = None
             pix = None
 
-In this version, a CMYK pixmap is converted to an RGB one. As a result, only PNG files will be produced by the script.
+In this version, any CMYK pixmap is converted to an RGB one. As a result, only PNG files will be produced.
+
+The script runs very fast: it takes less than **2 seconds** to extract the **180 images** of Adobe's manual on a fast desktop PC. As a reminder: this is a PDF with 1310 pages, 30 MB size and over 330,000 PDF objects.
+
+The script is also contained in the [demo](https://github.com/rk700/PyMuPDF/tree/master/demo) directory, together with another version that will extract **all images** from a PDF - whether they are page-referenced or not.
