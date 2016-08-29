@@ -1,8 +1,11 @@
+# PDFdisplay.py
 This demonstrates the superior rendering capabilities of MuPDF using wxPython as the display manager.  
-To access the program, have a look at PDF_display.py in the demo folder of the repository.
+To access the program, have a look at `PDFdisplay.py` in the demo folder of the repository.
 
-**Tkinter**  
+# Changes in PyMuPDF v1.9.2
+The program now supports the display of links contained in a page. When activating this option, the next displayed page will mark any links with a blue-lined frame. When such a link is clicked, the respective action will be performed. Supported are links within the document (GoTo), links to other documents (GoToR), links to web sites (URI) and named destinations.
 
+# Adapt for Tkinter
 This demo can easily be adopted to Tkinter. You need the imports  
 
     from Tkinter import Tk, Canvas, Frame, BOTH, NW
