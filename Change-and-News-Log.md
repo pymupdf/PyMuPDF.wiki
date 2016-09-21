@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-09-21 Successful Test under Python 3.6 Beta 1 (3.6.0b1)
+PyMuPDF runs successfully under the new Python 3.6 version. This has been tested so far under Windows for the 32bit and 64bit versions.
+
 # 2016-08-22 New Version 1.9.2 officially published as a release
 
 
@@ -29,11 +32,11 @@ Saving differential changes directly to an existing PDF is now possible: specify
 # 2016-05-28 Rect, IRect and Point Arithmetics
 As with matrices, numerical arithmetics functionality has been added to the ``IRect``, ``Rect`` and ``Point`` classes, too. Now you can also freely add and subtract objects across classes: e.g. ``r + ir`` and ``r + x`` are possible where ``r`` is a ``Rect``, ``ir`` an ``IRect`` and ``x`` is a number. This makes handling of these classes a lot more convenient and the code more compact.
 
-Example 1: to create the smallest rectangle that contains a set of points ``p0``, ``p1``, ..., ``pn`` you can simply write:
+**Example 1:** to create the smallest rectangle containing a set of points ``p0``, ``p1``, ..., ``pn`` simply write:
 
     fitz.Rect(p0, p0) | p1 | ... | pn
 
-Example 2: the intersection of two rectangles can be written as ``r1 & r2``, their union as ``r1 | r2`` - and both can be any of type ``Rect`` or ``IRect``!
+**Example 2:** the **intersection** of two rectangles can be written as ``r1 & r2``, their **union** as ``r1 | r2`` - and both can be any of type ``Rect`` or ``IRect``! The type of the result is determined by the leftmost operand, like with all other algebra opeations for matrices, rectangles and points.
 
 # 2016-05-23 Matrix Arithmetics
 The ``fitz.Matrix`` class has been extended to emulate numerical arithmetics. For matrices ``m``, ``m1``, ``m2`` expressions like ``m1 * m2``, ``m1 + m2``, ``m1 - m2``, ``-m``, ``abs(m)`` and ``~m`` are now defined and can be used as if dealing with numerical objects (``~m`` denotes the inverse of ``m``). As an example, you should expect ``abs(fitz.Identity - m * ~m) < 3e-7``, depending on how your C-compiler implements floating point arithmetics on your hardware.
