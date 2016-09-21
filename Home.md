@@ -22,7 +22,7 @@ Since then we have continuously upgraded PyMuPDF to keep it in sync with MuPDF's
 
 We are determined to keep it that way!
 
-PyMuPDF has been tested and runs on Mac, Linux, Windows 7 and 10, Python 2.7 thru Python 3.5 (x86 and x64 versions). Other platforms should work too as long as MuPDF supports them.
+PyMuPDF has been tested and runs on Mac, Linux, Windows 7 and 10, Python 2.7 thru Python 3.6 (x86 and x64 versions). Other platforms should work too as long as MuPDF supports them.
 
 We invite you to join our efforts by contributing to the the wiki pages, by using what is there - and, of course, by submitting issues and bugs to the site!
 
