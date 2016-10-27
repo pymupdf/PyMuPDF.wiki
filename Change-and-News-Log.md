@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-10-27 wxPython GUI examples now support Python 3
+wxPython GUI programs provided in directories ``demo`` and ``examples`` have been adjusted to support wxPython's Phoenix release (v3.0.3). This also means that they can be run under all Python / bitness versions that are supported by PyMuPDF and wxPython.
+
 # 2016-09-21 Successful Test under Python 3.6 Beta 1 (3.6.0b1)
 PyMuPDF runs successfully under the new Python 3.6 version. This has been tested so far under Windows for the 32bit and 64bit versions.
 
