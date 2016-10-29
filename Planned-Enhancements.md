@@ -13,6 +13,6 @@ Done:
 ------
 - **Display / extract document information:** Images and fonts can be listed on a per-page-level in v1.9.2
 - **Extending output capabilities: (v1.9.1) -** add possibility to change or add bookmarks (i.e. the items of the table of contents).
-- **Documents in memory: (v1.9.2) -** The possible Python formats of should include `bytes` and `str` (Python 2), not only `bytearray`.
-- **Accessing low-level PDF information: (v1.9.2) -** Things like length of the XREF table, XREF numbers of selected objects (e.g. pages), etc.
-- **PDF output: (v1.9.2) -** Merge / copy selectable pages from one PDF into another for doing PDF joins without needing other software.
+- **Documents in memory: (v1.9.2) -** The possible Python formats now include `bytes` (Python 3) and `str` (Python 2), not only `bytearray` (all Python versions).
+- **Accessing low-level PDF information: (v1.9.2) -** Things like length of the XREF table, XREF numbers of selected objects (e.g. pages), etc. are now supported.
+- **PDF output: (v1.9.2) -** Merge / copy selectable pages from one PDF into another one for doing joins without needing other software is now possible
