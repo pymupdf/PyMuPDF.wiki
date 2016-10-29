@@ -4,7 +4,7 @@ While there is no guaranty that any or all of these changes will be implemented,
 
 - **Display / extract document information:** Like ~~images, fonts,~~ fields
 - **Access annotations:** access all annotation subtypes (not just links)
-- **PDF methods:** duplicating and deleting pages without using the ``select()`` method
+- **PDF methods:** _work in progress_ - manipulating the page tree directly (complementing the ``select()`` method)
 
 ***
 
