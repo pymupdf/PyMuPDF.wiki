@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-10-29 Four new Document methods
+New Document methods `deletePage()`, `deletePageRange()`, `copyPage()`, and `movePage()` are now available. Though their functionalities are part of what is already available with `Document.select()`, they do provide a more direct way to manipulate a PDF document's page tree in simpler situations.
+
 # 2016-10-27 wxPython GUI examples now support Python 3
 wxPython GUI programs provided in directories ``demo`` and ``examples`` have been adjusted to support wxPython's Phoenix release (v3.0.3). This also means that they can be run under all Python / bitness versions that are supported by PyMuPDF and wxPython.
 
