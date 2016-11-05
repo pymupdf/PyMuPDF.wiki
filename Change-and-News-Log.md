@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-11-05 Advance Notice: v1.9.3
+This version will contain one major new feature: **support of annotations**. In a preliminary step we will support accessing annotation information for display and information purposes. While MuPDF supports them for all document types (and so will we), the sophistication for PDFs is an order of magnitude higher. If you are interested, look at branches 1.9.3 of this repository and its brother at [optional material](https://github.com/JorjMcKie/PyMuPDF-optional-material). These branches contain fully functional versions that have undergone many tests already. Documentation within there is up-to-date as well.
+
 # 2016-10-29 Four new Document methods
 New Document methods `deletePage()`, `deletePageRange()`, `copyPage()`, and `movePage()` are now available. Though their functionalities are part of what is already available with `Document.select()`, they do provide a more direct way to manipulate a PDF document's page tree in simpler situations.
 
