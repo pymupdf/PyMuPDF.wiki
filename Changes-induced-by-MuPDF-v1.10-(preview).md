@@ -53,7 +53,7 @@ This contains significant changes:
 The following shows MuPDF’s behavior concerning links and how we interpret this in PyMuPDF.
 
 
-
+![Links in v1.10](https://github.com/rk700/PyMuPDF/blob/master/doc/links-in-v110.PNG)
 
 
 
