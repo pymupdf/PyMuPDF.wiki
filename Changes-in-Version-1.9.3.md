@@ -1,6 +1,8 @@
 # Changes Compared to PyMuPDF v1.9.2
 
-This version is also based on MuPDF v1.9a. Changes compared to version 1.9.2:
+This version is also based on MuPDF v1.9a. In the meantime, MuPDF v1.10a has been published (2016-11-28). We therefore decided to not publish v1.9.3 as a separate release at all. Instead, we shifted gears to work on v1.10.0 of PyMuPDF and leave v1.9.3 in its branch.
+
+Changes compared to version 1.9.2:
 
 * As a major enhancement, accessing annotations for display is now supported for all MuPDF supported document types. Annotations can be displayed (i.e. extracted as pixmaps), located on a page and many of their properties are being made available. We plan to extend this support in future releases in terms information breadth as well as supporting updating annotations.
 * In addition to the document ``select()`` method, methods are now available that cover more elementary requirements for manipulating a PDF file:
