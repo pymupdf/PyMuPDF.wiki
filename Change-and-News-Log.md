@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-12-02 Preliminary version 1.10.0 is available as a new branch
+Version 1.9.3 will be kept as it is now, and we will focus on releasing v1.10.0 anytime soon. Have a look at its documentation to learn about the new features and enhancements [here](https://github.com/JorjMcKie/PyMuPDF-optional-material/blob/1.10.0/doc/PyMuPDF.chm) and [here](https://github.com/rk700/PyMuPDF/blob/1.10.0/doc/PyMuPDF.pdf).
+
 # 2016-11-05 Advance Notice: v1.9.3
 This version will contain one major new feature: **support of annotations**. In a preliminary step we will support accessing annotation information for display and information purposes. While MuPDF supports them for all document types (and so will we), the sophistication for PDFs is an order of magnitude higher. If you are interested, look at branches 1.9.3 of this repository and its brother at [optional material](https://github.com/JorjMcKie/PyMuPDF-optional-material). These branches contain fully functional versions that have undergone many tests already. Documentation within there is up-to-date as well.
 
