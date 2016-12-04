@@ -12,9 +12,10 @@ Changes compared to version 1.9.2:
     - ``deletePage()`` deletes a page
     - ``deletePageRange()`` deletes several pages
 
+* New method ``write()`` in ``Document`` class allows saving ("writing") PDF files to memory instead of to disk.
 * ``getRotate()`` or ``setRotate()`` access or change a PDF page's rotation, respectively.
 * Available but undocumented before, `IRect`, `Rect`, `Point` and `Matrix` support the ``len()`` method and their coordinate properties can be accessed via indices, e.g. ``IRect.x1 == IRect[2]`` and ``IRECT[3] = 12`` means ``IRECT.y1 = 12``.
-* For convenience, documents now support simple indexing: ``doc.loadPage(n) == doc[n]``. Method ``loadPage()`` now supports negative page numbers without restriction. The only remaining condition is ``n < pageCount``. If ``n`` is some positive integer, ``loadPage(-n)`` (equals ``doc[-n]``) will load page ``n % (-pageCount)``. ``doc[-1]`` loads the last page of a document.
+* For convenience, documents now support simple indexing: ``doc.loadPage(n) == doc[n]``. Method ``loadPage()`` now supports negative page numbers without restriction. The only remaining condition is ``n < pageCount``. If ``n`` is some positive integer, ``loadPage(-n)`` (equals ``doc[-n]``) will load page ``-n % pageCount``. ``doc[-1]`` loads the last page of a document.
 * Transparency (alpha) bytes are now optional in pixmaps. This can lead to significantly reduced memory requirement when dealing with images. We have extended the ``Pixmap`` and ``Colorspace`` classes to enable accessing the new information.
 * ``TextPage`` and ``DisplayList`` constructors now require the page's rectangle (mediabox). Anyone using these rather low-level components will have to change code.
 * Generating PyMuPDF v1.10.0 will now lead to significantly smaller binaries: expect a reduction of 50%. This shows in the optional material [repo](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/1.10.0) (pre-generated binaries for Windows): the binaries are now 4.7 MB compared to 9.5 MB before.
