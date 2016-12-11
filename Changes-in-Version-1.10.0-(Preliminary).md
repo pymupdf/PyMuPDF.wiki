@@ -19,3 +19,4 @@ Changes compared to version 1.9.2:
 * Transparency (alpha) bytes are now optional in pixmaps. This can lead to significantly reduced memory requirement when dealing with images. We have extended the ``Pixmap`` and ``Colorspace`` classes to enable accessing the new information.
 * ``TextPage`` and ``DisplayList`` constructors now require the page's rectangle (mediabox). Anyone using these rather low-level components will have to change code.
 * Generating PyMuPDF v1.10.0 will now lead to significantly smaller binaries: expect a reduction of 50%. This shows in the optional material [repo](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/1.10.0) (pre-generated binaries for Windows): the binaries are now 4.7 MB compared to 9.5 MB before.
+* Fixed a bug that could lead to an uncaught exception when using ``Document.select()`` for a document without outline root object.
