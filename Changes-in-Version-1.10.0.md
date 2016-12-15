@@ -1,6 +1,6 @@
 # Changes Compared to PyMuPDF v1.9.2
 
-This version is based on MuPDF v1.10a which was published on 2016-11-28. Changes and new features are in part already contained in v1.9.3, which can be accessed as a separate branch only - not as a release. Version 1.9.3 is stable and based on the previous MuPDF v1.9a - and therefore an option if you do not (cannot) upgrade your MuPDF to v1.10a.
+This version is based on MuPDF v1.10a which was published on 2016-11-28. Changes and new features are in part already contained in v1.9.3, which can be accessed as a separate branch (only - not as a release). Version 1.9.3 is stable and based on the previous MuPDF v1.9a - and therefore an option if you do not or cannot upgrade your MuPDF to v1.10a.
 
 Changes compared to version 1.9.2:
 
@@ -12,7 +12,7 @@ Changes compared to version 1.9.2:
     - ``deletePage()`` deletes a page
     - ``deletePageRange()`` deletes several pages
 
-* New method ``write()`` in ``Document`` class allows saving ("writing") PDF files to memory instead of to disk.
+* New method ``write()`` in ``Document`` class allows saving ("writing") PDF files to memory instead of to disk. In this way, the PDF can be re-used as input by other software without dealing with intermediate files.
 * ``getRotate()`` or ``setRotate()`` access or change a PDF page's rotation, respectively.
 * Available but undocumented before, `IRect`, `Rect`, `Point` and `Matrix` support the ``len()`` method and their coordinate properties can be accessed via indices, e.g. ``IRect.x1 == IRect[2]`` and ``IRECT[3] = 12`` means ``IRECT.y1 = 12``.
 * For convenience, documents now support simple indexing: ``doc.loadPage(n) == doc[n]``. Method ``loadPage()`` now supports negative page numbers without restriction. The only remaining condition is ``n < pageCount``. If ``n`` is some positive integer, ``loadPage(-n)`` (equals ``doc[-n]``) will load page ``-n % pageCount``. ``doc[-1]`` loads the last page of a document.
