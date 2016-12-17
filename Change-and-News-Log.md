@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2016-12-15 PyMuPDF v1.10.0 is now officially available
+This version is based on MuPDF v1.10a. Documentation and the optional material repository are up-todate. Do have a look at the docu!
+
 # 2016-12-02 Preliminary version 1.10.0 is available as a new branch
 Version 1.9.3 will be kept as it is now, and we will focus on releasing v1.10.0 anytime soon. Have a look at its documentation to learn about the new features and enhancements [here](https://github.com/JorjMcKie/PyMuPDF-optional-material/blob/1.10.0/doc/PyMuPDF.chm) and [here](https://github.com/rk700/PyMuPDF/blob/1.10.0/doc/PyMuPDF.pdf).
 
