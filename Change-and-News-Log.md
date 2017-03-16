@@ -3,7 +3,7 @@ From time to time we will delete older entries.
 Entry order is last date first.
 
 # 2017-01-19 Documents are now Iterators
-Documents can be fully used as iterators over their pages, i.e. things like these are possible now: `for page in doc: <do something with page>`, or `for page in reversed(doc): <do something with page>` are possible now. Both will yield doc's `Page` objects in forward or backward direction, respectively. Slicing, however, is not supported.
+Documents can be fully used as iterators over their pages, i.e. things like these are possible now: `for page in doc: <do something with page>`, or `for page in reversed(doc): <do something with page>`. Both will yield doc's `Page` objects in forward or backward direction, respectively. Slicing, however, is not supported.
 
 In addition, synchronization between Python and C level object hierarchies has been improved: whenever a PDF's document structure is changed, or the document is closed or otherwise unavailable, all dependent page, link and annotation objects are freed / invalidated on C and Python levels, respectively. Call it "referential integrity", if you like.
 
