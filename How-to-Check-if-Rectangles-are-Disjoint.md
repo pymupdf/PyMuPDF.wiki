@@ -4,10 +4,8 @@ For rectangles, points and matrices, the `list()` and `tuple()` functions will r
 
 `tuple(r1 & r2) == (0, 0, 0, 0)`
 
-means that r1 and r2 are disjoint.
+means that r1 and r2 are disjoint (have nothing in common). Rectangles need not be of same type (`IRect` or `Rect`). 
 
 `tuple(r1 | r2) == tuple(r1)`
 
-means that r2 is completely contained in r1.
-
-Note that r2 in the above examples can be a rectangle or a point.
+means that r2 is completely contained in r1. r2 can be any rectangle or a point in this case.
