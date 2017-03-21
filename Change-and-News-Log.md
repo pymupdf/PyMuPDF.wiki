@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-03-21 Supporting Link Manipulations
+Links on a PDF page can now be deleted, inserted or modified. Three new methods have been added to the `Page` object: `insertLink()`, `updateLink()` and `deleteLink()`. All of them take one parameter, namely a dictionary as it is contained in the `getLinks()` method of `Page`. These dictionaries are the equivalent of `linkDest` objects (but presented in a handier format - among other reasons).
+
 # 2017-01-19 Documents are now Iterators
 Documents can be fully used as iterators over their pages, i.e. things like these are possible now: `for page in doc: <do something with page>`, or `for page in reversed(doc): <do something with page>`. Both will yield doc's `Page` objects in forward or backward direction, respectively. Slicing, however, is not supported.
 
