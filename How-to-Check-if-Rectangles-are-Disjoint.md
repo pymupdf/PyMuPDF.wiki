@@ -6,6 +6,7 @@ For rectangles, points and matrices, the `list()` and `tuple()` functions will r
 
 means that r1 and r2 are disjoint (have nothing in common). Rectangles need not be of same type (`IRect` or `Rect`). 
 
-`tuple(r1 | r2) == tuple(r1)`
+`tuple(r1 | x) == tuple(r1)`
 
-means that r2 is completely contained in r1. r2 can be any rectangle or a point in this case.
+means that x is completely contained in r1. x can be any rectangle or point in this case.
+There also is a new `Rect`/`IRect` method doing the same: `r1.contains(x)` delivers the bool of above.
