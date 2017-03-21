@@ -1,6 +1,5 @@
 Older change messages are archived here.
 
-
 # 2015-12-08: PyMuPDF 1.8 is now officially released
 All documentation is up-to-date (including new performance data), and the [PyPI Python Package Index](https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.8.0) entry of PyMuPDF is updated as well.
 
