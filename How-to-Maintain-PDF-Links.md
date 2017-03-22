@@ -29,16 +29,16 @@ Example Session
     >>> lnks = page.getLinks()
     >>> for l in lnks:
             print(l)
-    {'kind': 2, 'xref': 864, 'id': 2044809374352, 'from': fitz.Rect(249.71400451660156, 142.31201171875,
-    295.9419860839844, 154.06298828125), 'type': 'uri', 'uri': 'https://github.com/rk700/PyMuPDF'}
-    {'kind': 2, 'xref': 1090, 'id': 2044810421864, 'from': fitz.Rect(255.62600708007812, 257.48101806640625,
-    301.85400390625, 269.23101806640625), 'type': 'uri',
+    {'kind': 2, 'xref': 864, 'from': fitz.Rect(249.714, 142.312,
+    295.942, 154.063), 'type': 'uri', 'uri': 'https://github.com/rk700/PyMuPDF'}
+    {'kind': 2, 'xref': 1090, 'from': fitz.Rect(255.626, 257.481,
+    301.854, 269.231), 'type': 'uri',
     'uri': 'https://github.com/JorjMcKie/PyMuPDF-optional-material'}
-    {'kind': 2, 'xref': 978, 'id': 2044810421920, 'from': fitz.Rect(183.56199645996094, 325.22698974609375,
-    206.7729949951172, 336.97698974609375), 'type': 'uri',
+    {'kind': 2, 'xref': 978, 'from': fitz.Rect(183.562, 325.227,
+    206.773, 336.977), 'type': 'uri',
     'uri': 'https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.10.0'}
-    {'kind': 2, 'xref': 1059, 'id': 2044810421976, 'from': fitz.Rect(383.5790100097656, 526.2109985351562,
-    430.5820007324219, 537.9609985351562), 'type': 'uri', 'uri': 'https://en.wikipedia.org/wiki/MuPDF'}
+    {'kind': 2, 'xref': 1059, 'from': fitz.Rect(383.579, 526.211,
+    430.582, 537.961), 'type': 'uri', 'uri': 'https://en.wikipedia.org/wiki/MuPDF'}
     >>> 
     >>> #-------------------------------------------------------------------------------------------------
     >>> # delete last link on page
@@ -48,13 +48,13 @@ Example Session
     >>> # retrieve all links again to show it is gone
     >>> for l in page.getLinks():
 	    print(l)
-    {'kind': 2, 'xref': 864, 'id': 2044810264928, 'from': fitz.Rect(249.71400451660156, 142.31201171875,
-    295.9419860839844, 154.06298828125), 'type': 'uri', 'uri': 'https://github.com/rk700/PyMuPDF'}
-    {'kind': 2, 'xref': 1090, 'id': 2044810421808, 'from': fitz.Rect(255.62600708007812, 257.48101806640625,
-    301.85400390625, 269.23101806640625), 'type': 'uri',
+    {'kind': 2, 'xref': 864, 'from': fitz.Rect(249.714, 142.312,
+    295.942, 154.063), 'type': 'uri', 'uri': 'https://github.com/rk700/PyMuPDF'}
+    {'kind': 2, 'xref': 1090, 'from': fitz.Rect(255.626, 257.481,
+    301.854, 269.231), 'type': 'uri',
     'uri': 'https://github.com/JorjMcKie/PyMuPDF-optional-material'}
-    {'kind': 2, 'xref': 978, 'id': 2044810423488, 'from': fitz.Rect(183.56199645996094, 325.22698974609375,
-    206.7729949951172, 336.97698974609375), 'type': 'uri',
+    {'kind': 2, 'xref': 978, 'from': fitz.Rect(183.562, 325.227,
+    206.773, 336.977), 'type': 'uri',
     'uri': 'https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.10.0'}
     >>>
     >>> #-------------------------------------------------------------------------------------------------
@@ -68,13 +68,13 @@ Example Session
     >>> # again demonstrate what happened
     >>> for l in page.getLinks():
 	    print(l)
-    {'kind': 1, 'xref': 864, 'id': 2044810423488, 'from': fitz.Rect(249.71400451660156, 142.31201171875,
-    295.9419860839844, 154.06298828125), 'type': 'goto', 'page': 1, 'to': fitz.Point(100.0, 200.0), 'zoom': 0.0}
-    {'kind': 2, 'xref': 1090, 'id': 2044810422088, 'from': fitz.Rect(255.62600708007812, 257.48101806640625,
-    301.85400390625, 269.23101806640625), 'type': 'uri',
+    {'kind': 1, 'xref': 864, 'from': fitz.Rect(249.714, 142.312,
+    295.942, 154.063), 'type': 'goto', 'page': 1, 'to': fitz.Point(100.0, 200.0), 'zoom': 0.0}
+    {'kind': 2, 'xref': 1090, 'from': fitz.Rect(255.626, 257.481,
+    301.854, 269.231), 'type': 'uri',
     'uri': 'https://github.com/JorjMcKie/PyMuPDF-optional-material'}
-    {'kind': 2, 'xref': 978, 'id': 2044810423768, 'from': fitz.Rect(183.56199645996094, 325.22698974609375,
-    206.7729949951172, 336.97698974609375), 'type': 'uri', 
+    {'kind': 2, 'xref': 978, 'from': fitz.Rect(183.562, 325.227,
+    206.773, 336.977), 'type': 'uri', 
     'uri': 'https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.10.0'}
     >>>
     >>> #-------------------------------------------------------------------------------------------------
@@ -86,13 +86,13 @@ Example Session
     >>> page.insertLink(l)
     >>> for l in page.getLinks():
 	    print(l)
-    {'kind': 1, 'xref': 864, 'id': 2044810423768, 'from': fitz.Rect(249.71400451660156, 142.31201171875,
-    295.9419860839844, 154.06298828125), 'type': 'goto', 'page': 1, 'to': fitz.Point(100.0, 200.0), 'zoom': 0.0}
-    {'kind': 2, 'xref': 1090, 'id': 2044810422032, 'from': fitz.Rect(255.62600708007812, 257.48101806640625,
-    301.85400390625, 269.23101806640625), 'type': 'uri',
+    {'kind': 1, 'xref': 864, 'from': fitz.Rect(249.714, 142.312,
+    295.942, 154.063), 'type': 'goto', 'page': 1, 'to': fitz.Point(100.0, 200.0), 'zoom': 0.0}
+    {'kind': 2, 'xref': 1090, 'from': fitz.Rect(255.626, 257.481,
+    301.854, 269.231), 'type': 'uri',
     'uri': 'https://github.com/JorjMcKie/PyMuPDF-optional-material'}
-    {'kind': 2, 'xref': 978, 'id': 2044810423488, 'from': fitz.Rect(183.56199645996094, 325.22698974609375,
-    206.7729949951172, 336.97698974609375), 'type': 'uri',
+    {'kind': 2, 'xref': 978, 'from': fitz.Rect(183.562, 325.227,
+    206.773, 336.977), 'type': 'uri',
     'uri': 'https://pypi.python.org/pypi?:action=display&name=PyMuPDF&version=1.10.0'}
-    {'kind': 3, 'xref': 1251, 'id': 2044810423544, 'from': fitz.Rect(383.5790100097656, 526.2109985351562,
-    430.5820007324219, 537.9609985351562), 'type': 'launch', 'file': 'some.file'}
+    {'kind': 3, 'xref': 1251, 'from': fitz.Rect(383.579, 526.211,
+    430.582, 537.961), 'type': 'launch', 'file': 'some.file'}
