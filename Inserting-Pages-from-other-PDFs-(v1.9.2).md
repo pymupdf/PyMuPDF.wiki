@@ -4,25 +4,25 @@ Method `fitz.Document.insertPDF()` allows you to insert page ranges from another
 
     doc1 = fitz.open("file1.pdf") # must be a PDF
     doc2 = fitz.open("file2.pdf") # must be a PDF
-    doc1.insertPDF(doc2,
+    doc1.insertPDF(doc2,          # cannot be the same object as doc1
                    from_page=n,   # first page to be copied, defaults to 0
                    to_page=m,     # last page to be copied, defaults to len(doc2)-1
                    start_at=k,    # first page number in doc1, defaults to len(doc1)
                    rotate=deg,    # rotate copied pages by multiples of 90 degrees
                    links=True)    # also copy links of copied pages
 
+Except `doc2`, all parameters are optional.
 # Remarks
 
-This makes available the MuPDF CLI tool ``mutool merge`` to Python. In technical PDF terms, for every page objects /Contents, /Resources, /MediaBox, /CropBox, /BleedBox, /TrimBox, /ArtBox, /Rotate, /UserUnit are copied.
+This makes available the MuPDF CLI tool ``mutool merge`` to Python. In technical PDF terms, for every page object, /Contents, /Resources, /MediaBox, /CropBox, /BleedBox, /TrimBox, /ArtBox, /Rotate, /UserUnit, /Annots are copied.
 
-**Annotations** are **not copied**, because they may reference pages outside the copy range.
-
-Likewise **bookmarks / outlines** of doc2 are **not copied**. But the TOC structure of doc1 will be kept intact with the copy operation.
+**Bookmarks / outlines** of doc2 are **not copied**. But the TOC structure of doc1 will be kept intact with the copy operation.
 
 In PyMuPDF we have extended the copy scope in the following way:
 
-1. **Links are copied** if they point to pages in the copied range or to some outside resource.
+1. **Annotations (and Links) are copied** if they point to pages in the copied range or to some outside resource.
 1. Optionally rotate copied pages.
+1. `doc1` and `doc2` must not be the same object, but may be the **same file** (opened twice under different objects)
 
 Obviously, `from_page` may equal `to_page` - then only one page is copied (provided both are >= 0).
 
