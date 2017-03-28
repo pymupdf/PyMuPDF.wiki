@@ -3,7 +3,7 @@
 
 [2016](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2016)
 
-[2015 and earlier](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
+[2015](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
 # New Features per Version
 [1.10.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.10.0)
 
