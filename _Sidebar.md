@@ -1,4 +1,3 @@
-# [Home](https://github.com/rk700/PyMuPDF/wiki])
 # Change Logs
 [2017](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log)
 
