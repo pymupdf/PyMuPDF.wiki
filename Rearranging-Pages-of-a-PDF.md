@@ -21,7 +21,7 @@ You can apply several such selects in a row. After each one, the document struct
 
 The original PDF content is no longer accessible. You first have to do a ``doc.close()`` followed by a ``fitz.open(...)`` of the original.
 
-When you are finished and want to save your work, issue ``doc.save(...)``. Be sure to include the ``garbage=3`` option if you have deleted many pages (to reduce the PDF file size).
+When you are finished and want to save your work, issue ``doc.save(...)``. Be sure to include the ``garbage=4`` option if you have deleted many pages (to reduce the PDF file size).
 
 # Using Other Methods
 There are situations when the `select()` method may be a too big caliber to achieve something fairly small.
