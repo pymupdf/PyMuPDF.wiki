@@ -8,7 +8,7 @@
 # New Features per Version
 [1.10.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.10.0)
 
-[MuPDF1.10a Implications](https://github.com/rk700/PyMuPDF/wiki/Changes-induced-by-MuPDF-v1.10a)
+[MuPDF v1.10a Implications](https://github.com/rk700/PyMuPDF/wiki/Changes-induced-by-MuPDF-v1.10a)
 
 [1.9.3](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.3)
 
