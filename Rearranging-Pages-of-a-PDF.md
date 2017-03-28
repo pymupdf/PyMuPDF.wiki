@@ -24,10 +24,10 @@ The original PDF content is no longer accessible. You first have to do a ``doc.c
 When you are finished and want to save your work, issue ``doc.save(...)``. Be sure to include the ``garbage=4`` option if you have deleted many pages (to reduce the PDF file size).
 
 # Using Other Methods
-There are situations when the `select()` method may be a too big caliber to achieve something fairly small.
+There are situations when the `select()` method may be a too big caliber to achieve something fairly simple.
 
-In such situations, `Document`methods `deletePage()`, `deletePageRange()`, `copyPage()` or `movePage()` may be mmore appropriate. They all do what their names imply, and they all accept 0-based page number as arguments.
+In such situations, `Document`methods `deletePage()`, `deletePageRange()`, `copyPage()` or `movePage()` may be more appropriate. They all do what their names imply, and they all accept 0-based page number as arguments.
 
 By combining them, you can always achieve, what `select()` is able to achieve in one statement.
 
-As a general rule, use `select()` when many pages have to be handled and / or when some algorithm is needed to generate a list of required pages. Otherwise these single-page-methods may be more appropriate.
+As a general rule, use `select()` when many pages are involved and / or when some algorithm is needed to generate a list of required pages. Otherwise these single-page-methods may be more appropriate.
