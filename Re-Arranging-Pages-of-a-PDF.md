@@ -1,3 +1,4 @@
+# Using `Document.select()`
 Since V 1.9.0, the Document class has a new method, ``select([...])``. The only parameter is a list of pages (given by zero-based integers), that should be **selected**.
 
 A successfull execution of the method (return code not negative) will alter the document's representation in memory. This means for example, after ``select([0])``, only the first page will be left over, everything else will have gone, ``pageCount`` will be 1, and so on. If you now save the document by ``save(...)``, you will have a new 1-page PDF reflecting what has happened.
@@ -21,3 +22,12 @@ You can apply several such selects in a row. After each one, the document struct
 The original PDF content is no longer accessible. You first have to do a ``doc.close()`` followed by a ``fitz.open(...)`` of the original.
 
 When you are finished and want to save your work, issue ``doc.save(...)``. Be sure to include the ``garbage=3`` option if you have deleted many pages (to reduce the PDF file size).
+
+# Using Other Methods
+There are situations when the `select()` method may be a too big caliber to achieve something fairly small.
+
+In such situations, `Document`methods `deletePage()`, `deletePageRange()`, `copyPage()` or `movePage()` may be mmore appropriate. They all do what their names imply, and they all accept 0-based page number as arguments.
+
+By combining them, you can always achieve, what `select()` is able to achieve in one statement.
+
+As a general rule, use `select()` when many pages have to be handled and / or when some algorithm is needed to generate a list of required pages. Otherwise these single-page-methods may be more appropriate.
