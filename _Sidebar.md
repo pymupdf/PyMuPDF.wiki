@@ -1,28 +1,46 @@
 # [Home](https://github.com/rk700/PyMuPDF/wiki])
 # Change Logs
-## [2017](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log)
-## [2016](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2016)
-## [2015 and earlier](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
+[2017](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log)
+
+[2016](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2016)
+
+[2015 and earlier](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
 # New Features per Version
-## [1.10.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.10.0)
-## [MuPDF1.10a Implications](https://github.com/rk700/PyMuPDF/wiki/Changes-induced-by-MuPDF-v1.10a)
-## [1.9.3](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.3)
-## [1.9.2](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.2)
-## [1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
+[1.10.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.10.0)
+
+[MuPDF1.10a Implications](https://github.com/rk700/PyMuPDF/wiki/Changes-induced-by-MuPDF-v1.10a)
+
+[1.9.3](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.3)
+
+[1.9.2](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.2)
+
+[1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
 # Recipies
-## [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
-## [Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
-## [Inclusion and Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
-## [Image Extraction](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF-(v1.9.2))
-## [Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
-## [Page Rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
-## [PDF Joining](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
-## [Visual Table Extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
-## [Incremental Saves](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves)
-## [Metadata & Bookmark Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-setMetadata()-and-setToC())
-## [PDF Structure Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-Method-Document.select())
-## [Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
+[PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
+
+[Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
+
+[Inclusion and Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
+
+[Image Extraction](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF-(v1.9.2))
+
+[Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
+
+[Page Rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
+
+[PDF Joining](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
+
+[Visual Table Extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
+
+[Incremental Saves](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves)
+
+[Metadata & Bookmark Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-setMetadata()-and-setToC())
+
+[PDF Structure Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-Method-Document.select())
+
+[Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
 # Installation
 ## Windows Binaries
-### [Windows Binaries Generation](https://github.com/rk700/PyMuPDF/wiki/Windows-Binaries-Generation)
-### [Windows Binaries Installation](https://github.com/rk700/PyMuPDF/wiki/Windows-Binaries-Installation)
+[Windows Binaries Generation](https://github.com/rk700/PyMuPDF/wiki/Windows-Binaries-Generation)
+
+[Windows Binaries Installation](https://github.com/rk700/PyMuPDF/wiki/Windows-Binaries-Installation)
