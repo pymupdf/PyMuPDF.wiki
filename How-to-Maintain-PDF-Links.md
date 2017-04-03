@@ -22,6 +22,7 @@ MuPDF handles link annotations differently from other annotation types. Because 
 
 Example Session
 ----------------
+We read a PDF document page and all of its links. We then delete the last link, change the first link and finally insert a new link. To see a fully functional GUI supporting this, have a look at [this example](https://github.com/rk700/PyMuPDF/blob/master/examples/PDFLinkMaint.py), it presents an interface like [this.](https://github.com/rk700/PyMuPDF/blob/master/examples/PDFLinkMaint.PNG)
 
     >>> import fitz
     >>> doc = fitz.open("pymupdf.pdf")
