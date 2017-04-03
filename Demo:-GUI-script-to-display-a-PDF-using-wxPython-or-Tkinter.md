@@ -23,11 +23,13 @@ and do the following to display each PDF page image:
     #-----------------------------------------------------------------
     # Tkinter code
     #-----------------------------------------------------------------
-    self.img = Image.frombytes("RGBA",
-                               [pix.width, pix.height],
-                               str(pix.samples))
-    self.photo = ImageTk.PhotoImage(self.img)
+    self.img = Image.frombytes("RGBA", [pix.width, pix.height], pix.samples)
+    selfphoto = ImageTk.PhotoImage(self.img)
     canvas = Canvas(self, width=self.img.size[0]+20, 
                     height=self.img.size[1]+20)
     canvas.create_image(10, 10, anchor=NW, image=self.photo)
     canvas.pack(fill=BOTH, expand=1)
+
+# Using wxPython-Phoenix
+When using this newest wxPython version, you can simply use its new ``pdfviewer`` class. Here is the sample code provided in the online [documentation](https://wxpython.org/Phoenix/docs/html/wx.lib.pdfviewer.html#module-wx.lib.pdfviewer).
+
