@@ -16,18 +16,14 @@ The alpha channel is now optional. Its presence is controlled by a new boolean p
 * The Pixmap and Colorspace classes have been extended with properties that help determine their characteristics:
 
     * `Pixmap.alpha` – bool
-
     * `Pixmap.stride` – integer containing the number of bytes of one line of the pixmap’s IRect
-
     * `Pixmap.n` – integer containing the number of bytes per pixel
-
     * `Colorspace.n` – integer containing the number of bytes used to determine the color (1 = DeviceGray, 3 = DeviceRGB, 4 = DeviceCMYK)
-
     * `Colorspace.name` – string naming the colorspace, one of `DeviceGray`, `DeviceRGB`, `DeviceCMYK`
-
     * `Pixmap.n – Pixmap.alpha == Colorspace.n`
+    * `Pixmap.stride == Pixmap.width * Pixmap.n`
 
-Where PyMuPDF constructors require an alpha parameter, we set `alpha = False` by default.
+For methods `Page.getPixmap()` and `Document.getPagePixmap()` we set `alpha = True` by default for reasons of backward compatibility only.
 
 # API Change: Display List
 Constructor now requires the page’s mediabox, i.e. result of `Page.bound()`.
@@ -42,6 +38,4 @@ This contains significant changes:
 
 * The base class for PyMuPDF’s `linkDest`, `fz_link_dest_s` has been deleted from MuPDF. In order to maintain backward compatibility, PyMuPDF provides its own `linkDest` class from available information as closely as possible.
 
-* Document outlines now additionally also contain `page`, `isExternal` and `uri` properties.
-
-The following shows MuPDF’s behavior concerning links and how we interpret this in PyMuPDF.
+* `Document.outline` property now also contains `page`, `isExternal` and `uri` properties. The APIs of `Document.getToC()` and `Document.setToC()` are unchanged.
