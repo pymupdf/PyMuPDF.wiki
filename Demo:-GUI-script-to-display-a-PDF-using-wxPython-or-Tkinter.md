@@ -4,22 +4,21 @@ To access the program, have a look at [PDFdisplay.py](https://github.com/rk700/P
 
 # Changes in PyMuPDF v1.9.2
 The program now supports the display of links contained in a page. When activating this option, the next displayed page will mark any link with a blue-lined frame. When clicking such a link, the respective action will be performed. Supported are links within the document (`GoTo`), links to other documents (`GoToR`, in this case `subprocess.Popen` is used to display the requested document with the standard PDF reader), links to web sites (`URI`) and named destinations.
-This is how the new version will look like:
-![](https://github.com/rk700/PyMuPDF/blob/master/demo/PDFdisplay.png)
 
 # Adapt for Tkinter
 This demo can easily be adopted to Tkinter. You need the imports  
 
+    import fitz
     from Tkinter import Tk, Canvas, Frame, BOTH, NW
     from PIL import Image, ImageTk  
 
 and do the following to display each PDF page image:  
 
     #-----------------------------------------------------------------
-    # MuPDF code
+    # PyMuPDF code: doc = fitz.open(...), and pno integer 1-based page
     #-----------------------------------------------------------------
     pix = doc.getPagePixmap(pno - 1)      # create pixmap for a page
-
+    # defaults are used: zoom = 100%, RGBA
     #-----------------------------------------------------------------
     # Tkinter code
     #-----------------------------------------------------------------
