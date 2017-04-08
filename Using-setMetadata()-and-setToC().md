@@ -17,6 +17,8 @@ If you want to change only selected values of a PDF, take a modified `doc.metada
 
 Except for the dates keys, any unicode value is acceptable. See section **PDF String Handling**.
 
+The examples directory contains a pair of utilities, [csv2meta.py](https://github.com/rk700/PyMuPDF/blob/master/examples/csv2meta.py) and [meta2csv.py](https://github.com/rk700/PyMuPDF/blob/master/examples/meta2csv.py), which export / import metadata to / from a csv file.
+
 # Maintaining Bookmarks
 Bookmarks or outlines form a quite complex forward-backward chained set of objects in PDFs. Together they are known as **table of contents (TOC)**.
 
@@ -39,7 +41,10 @@ If you wish to give a PDF a completely new TOC, provide a list of lists like `to
 
 As with meta data above, title entries may be provided using the full unicode character set (see following section).
 
-Example program ``PDFoutline.py`` implements all of the above using the wxPython GUI.
+Example program [PDFoutline.py](https://github.com/rk700/PyMuPDF/blob/master/examples/PDFoutline.py) implements all of the above using the wxPython GUI.
+
+A pair of utilities, [toc2csv.py](https://github.com/rk700/PyMuPDF/blob/master/examples/toc2csv.py) and [csv2toc.py](https://github.com/rk700/PyMuPDF/blob/master/examples/csv2toc.py) can be used to export / import a TOC to / from a csv file.
+
 
 # PDF String Handling
 Outside document content text, PDF support two sets of character encoding, namely PDFDocEncoding and Unicode (see appendix D of the Adobe manual). Both are now fully implemented in PyMuPDF for use in methods `setMetadata()` and `setToC()` in the following way (applies to the above mentioned metadata fields and the TOC title entries):
