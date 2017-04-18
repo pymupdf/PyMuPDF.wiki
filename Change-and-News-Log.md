@@ -2,6 +2,10 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-04-11 MuPDF 1.11 is released
+The announcement says `"this is primarily a bug fix release."` However, support for PDF **portfolios** is contained in MuPDF v1.11. This is quite similar to using PDFs like ZIP archives: you can bundle all sorts of files and store them together in one PDF. I am investigating if anything worthwhile of the changes should be included in PyMuPDF. Due do some (minor) API changes, PyMuPDF source for MuPDF 1.10 can not directly be used with MuPDF 1.11 code. I am planning to create a 1.11.0 branch where PyMuPDF will be published as a pre-release, before finally switching over - some weeks in the future. The current PyMuPDF functionality does already work - once those minimal API adjustments are being made.
+
+
 # 2017-03-21 Supporting Link Manipulations
 Links on a PDF page can now be deleted, inserted or modified. Three new methods have been added to the `Page` object: `insertLink()`, `updateLink()` and `deleteLink()`. All of them take one parameter, namely a dictionary as it is contained in the `getLinks()` method of `Page`. These dictionaries are the equivalent of `linkDest` objects (but presented in a handier format - among other reasons).
 
