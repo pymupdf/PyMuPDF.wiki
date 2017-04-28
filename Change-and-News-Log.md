@@ -2,6 +2,12 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-04-28 PyMuPDF v1.11.0 available in a new branch
+We have created branch 1.11.0 which contains a new version compatible with MuPDF v1.11. Before switching this over to a new release as master, final functional additions are in the pipeline.
+
+We already **have** included support for PDF `/EmbeddedFiles`. With this feature one can attach arbitrary data to a PDF (similar to a ZIP archive). You may want to have a look at 4 new example scripts that make use of this.
+
+
 # 2017-04-11 MuPDF 1.11 is released
 The announcement says `"this is primarily a bug fix release."` However, support for PDF **portfolios** is contained in MuPDF v1.11. This is quite similar to using PDFs like ZIP archives: you can bundle all sorts of files and store them together in one PDF. I am investigating if anything worthwhile of the changes should be included in PyMuPDF. Due do some (minor) API changes, PyMuPDF source for MuPDF 1.10 can not directly be used with MuPDF 1.11 code. I am planning to create a 1.11.0 branch where PyMuPDF will be published as a pre-release, before finally switching over - some weeks in the future. The current PyMuPDF functionality does already work - once those minimal API adjustments are being made.
 
