@@ -39,6 +39,8 @@
 
 [Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
 # Installation
+## Ubuntu Example
+[Ubuntu Installation Example](https://github.com/rk700/PyMuPDF/wiki/Experience-from-an-Ubuntu-installation-(16.04-))
 ## Windows Binaries
 [Windows Binaries Generation](https://github.com/rk700/PyMuPDF/wiki/Windows-Binaries-Generation)
 
