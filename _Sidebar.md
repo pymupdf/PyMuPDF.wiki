@@ -37,6 +37,8 @@
 
 [PDF Structure Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-Method-Document.select())
 
+[Embedded Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
+
 [Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
 # Installation
 ## Ubuntu Example
