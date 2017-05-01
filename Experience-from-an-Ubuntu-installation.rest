@@ -2,7 +2,8 @@ When installing PyMuPDF with MuPDF 1.10/1.11 on Ubuntu, it is possible that some
 
 Here is a list of the steps (tested on ``Ubuntu 16.04/16.10`` with `python 3.6`, but should work with other versions. Caveat: Tested with libraries only, no viewer used!) to resolve them.
 
-* Get the MuPDF source from the site ``wget https://mupdf.com/downloads/mupdf-1.11-source.tar.gz`` (latest version as of writing. Others available here: https://mupdf.com/downloads/archive/). MuPDF also has a repository on GitHub. This, however, is the latest **development version**! So do **not use it** if your purpose is to get an **officially released** source as basis for your Python developments.
+* Get the MuPDF source from the site ``wget https://mupdf.com/downloads/mupdf-1.11-source.tar.gz`` (latest version as of writing. Others available here: https://mupdf.com/downloads/archive/).
+* MuPDF also has a repository on GitHub. This, however, is the latest **development version**! So do **not use it** if your purpose is to get an **officially released** source as basis for your Python developments.
 * Once unpacked modify the ``Makerules`` file by adding ``-fPIC`` to the ``CFLAGS`` so: ``CFLAGS += -Wall -fPIC`` (this is near the top of the file so no need to search)
 * Run the initial make: ``make HAVE_X11=no HAVE_GLFW=no prefix=/usr/local``
 * If no issues occur install: ``make HAVE_X11=no HAVE_GLFW=no prefix=/usr/local install``
