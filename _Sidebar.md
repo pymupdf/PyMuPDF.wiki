@@ -5,6 +5,8 @@
 
 [2015](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
 # New Features per Version
+[1.11.0](https://github.com/rk700/PyMuPDF/wiki/Chnges-in-Version-1.11.0)
+
 [1.10.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.10.0)
 
 [MuPDF v1.10a Implications](https://github.com/rk700/PyMuPDF/wiki/Changes-induced-by-MuPDF-v1.10a)
