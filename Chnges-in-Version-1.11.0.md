@@ -16,6 +16,12 @@ We have introduced the following in PyMuPDF (Document class):
 
 A handful of new example scripts demonstrate how to use these features.
 
+# File Handling for File Attachment Annotations
+For file attachment annots,
+
+* basic information can be retrieved as a dictionary: `{"filename": ..., "size": ..., "length":...}` via method ``Annot.fileInfo()`` (`size` = original file size, `length` = compressed length),
+* uncompressed file content can be retrieved via method ``fileGet()`` as a ``bytes`` object (``str`` in Python 2).
+
 # Infinite and Empty Rectangles
 Other changes focus on a more logical and consequent handling of "non-regular" rectangles: empty and infinite ones.
 We hope this is now more consistent and unambiguous than it was before.
@@ -29,8 +35,8 @@ Of course those special cases will always be exceptions (and of unclear practica
 * `isEmpty` and `isInfinite`: are new properties to help check respective characteristics of `Rect` and `IRect` rectangles.
 
 # Extending Algebra for Geometry Objects
-A related handful of changes extends other aspects of "geometry" objects:
+A handful of related changes extends other aspects of "geometry" objects:
 
 * `Point`, `IRect`, `Rect` and `Matrix` objects can now be created by supplying Python sequences (containing the right number of elements of course). A `Matrix` can now also be created by spelling out all of its 6 components.
-* All of the above objects already supported constructors that copy existing objects, like e.g. `new = fitz.Rect(old)`. In all these cases this now also works with the unary operator `+`: `new = +old` will do the same thing.
+* The above objects already support constructors that copy existing objects, like e.g. `new = fitz.Rect(old)`. In all these cases this now also works with the unary operator `+`: `new = +old` will do the same thing. To e.g. create a transformed rectangle copy `tr` leaving the original `ur` intact, do this: `tr = (+ur).transform(matrix)`.
 * For all of the four above classes you can always formulate `if x in OBJ: ...`. If `x` is a number it will be checked to be one of the (2, 4 or 6) components. If `x` is a `Point`, `Rect` or `IRect`, then `OBJ` must be a `Rect` or `IRect`, and their `contains()` method is used.
