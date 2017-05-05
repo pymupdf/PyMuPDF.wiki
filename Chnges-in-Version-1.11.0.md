@@ -3,7 +3,7 @@ This version is based on MuPDF v1.11.
 Because of (although minor) API changes a new PyMuPDF version was indeed required. But beyond the necessary changes we used the opportunity to also implement new features based on MuPDF extensions, in addition to straightening out some gaps detected in previous versions.
 
 # Embedded File Support
-This a PDF feature (`/EmbeddedFiles`) since PDF-1.4, now supported by MuPDF. It allows to use a PDF much like a ZIP archive: data or files of any format can be stored together with other PDF stuff in one PDF file. These data benefit from common handling as a PDF file (things like security, DRM, compression).
+This is a PDF feature (`/EmbeddedFiles`) since PDF-1.4, and now supported by MuPDF, too. It allows to use a PDF much like a ZIP archive: data or files of any format can be stored together with other PDF stuff in one PDF file. These data benefit from common handling as a PDF file (things like security, DRM, compression).
 
 We have introduced the following in PyMuPDF (Document class):
 
