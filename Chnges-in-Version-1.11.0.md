@@ -8,7 +8,7 @@ This a PDF feature (`/EmbeddedFiles`) since PDF-1.4, now supported by MuPDF. It 
 We have introduced the following in PyMuPDF (Document class):
 
 * `embeddedFileCount`: a property (`int`) containing the number of embedded files.
-* `embeddefFileInfo()`: retrieve meta information for an embedded file, identified by entry number or name.
+* `embeddedFileInfo()`: retrieve meta information for an embedded file, identified by entry number or name.
 * `embeddedFileGet()`: retrieve the data content of an embedded file (identified by number or name).
 * `embeddedFileAdd()`: store new data based on a number of parameters.
 * `embeddedFileDel()`: delete existing data from the `/EmebeddedFiles` storage.
