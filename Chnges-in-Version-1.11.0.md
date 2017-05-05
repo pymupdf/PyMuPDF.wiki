@@ -21,6 +21,7 @@ For file attachment annots,
 
 * basic information can be retrieved as a dictionary: `{"filename": ..., "size": ..., "length":...}` via method ``Annot.fileInfo()`` (`size` = original file size, `length` = compressed length),
 * uncompressed file content can be retrieved via method ``fileGet()`` as a ``bytes`` object (``str`` in Python 2).
+* file content can be replaced by method `fileUpd(buffer, filename = None)`. `buffer` is a bytes / bytearray object containing the new file content. `filename` is an optional string containing a new file name (documentary effect only).
 
 # Infinite and Empty Rectangles
 Other changes focus on a more logical and consequent handling of "non-regular" rectangles: empty and infinite ones.
