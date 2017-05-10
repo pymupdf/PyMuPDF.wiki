@@ -62,7 +62,7 @@ Here we show some interactive sessions:
     Exception: Name already exists in embedded files
     >>> 
 
-If an entry is supported file type, we can extract and directly open it from memory:
+If an embedded file has a supported file type, we can extract and directly open it from memory in the same interactive session like so:
 
     >>> stream=doc.embeddedFileGet("test1.pdf")
     >>> len(stream)
