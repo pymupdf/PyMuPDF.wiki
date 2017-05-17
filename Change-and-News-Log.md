@@ -2,6 +2,10 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-05-17 PyMuPDF v1.11.0 is now available
+The new release is actually available since beginning of May. We have, however, used the time since then to enlarge its functionality somewhat: PyMuPDF now fully supports PDF embedded files - see [here](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files). We also have started a path to create and modify PDFs on a more granular level - see [here](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages-and-Images).
+
+
 # 2017-04-28 PyMuPDF v1.11.0 available in a new branch
 We have created branch 1.11.0 which contains a new version compatible with MuPDF v1.11. Before switching this over to a new release as master, final functional additions are in the pipeline.
 
