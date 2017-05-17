@@ -17,6 +17,8 @@
 
 [1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
 # Recipies
+[How to Insert Pages and Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages-and-Images)
+
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
 
 [Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
