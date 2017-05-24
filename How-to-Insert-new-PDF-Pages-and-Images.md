@@ -44,3 +44,5 @@ I am not (quite) serious here ... but using this technique you can overlay certa
 
 File "censored.pdf" will now have every (up to `nnn` per page) occurrence of "nasty word" overlaid with picture "black.jpg".
 
+But note: the overlaid text ist physically still there, and can be accessed e.g. via `page.getText()`.
+
