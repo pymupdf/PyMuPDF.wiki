@@ -31,3 +31,16 @@ In order to put an identical thumbnail on each page, do this:
 
 Potentially except for the first page, this is a very fast process. On my machine it took 6 seconds to stamp **all the 1'310 pages** of Adobe's PDF Reference Manual with an image.
 
+# How to "censor" a PDF
+
+I am not (quite) serious here ... but using this technique you can overlay certain text pieces with images as well:
+
+    doc = fitz.open(...)
+    for page in doc:
+        rl = page.searchFor("nasty word", hit_max = nnn)
+        for r in rl:
+            page.insertImage(r, "black.jpg")
+    doc.save("censored.pdf")
+
+File "censored.pdf" will now have every (up to `nnn` per page) occurrence of "nasty word" overlaid with picture "black.jpg".
+
