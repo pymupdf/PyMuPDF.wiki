@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-05-26 New PDF creation features
+Out of a personal requirement, I have added features to add new pages to a PDF (either empty or filled with some text), and to insert text and images to existing pages. Such changes are permanent (as opposed to annotations) and may e.g. be used to "stamp" pages with some logo or overlay them with a watermark.
+
 # 2017-05-17 PyMuPDF v1.11.0 is now available
 The new release is actually available since beginning of May. We have, however, used the time since then to enlarge its functionality somewhat: PyMuPDF now fully supports PDF embedded files - see [here](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files). We also have started a path to create and modify PDFs on a more granular level - see [here](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages-and-Images).
 
