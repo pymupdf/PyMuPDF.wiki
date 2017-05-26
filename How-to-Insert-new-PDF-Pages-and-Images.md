@@ -22,7 +22,7 @@ New images can now be put on PDF pages. Use this new method like so:
     page.insertImage(rect, pixmap = pix)   # insert image
     doc.save(...)                          # save our deeds
 
-The image will overlay what currently is there in the rectangle (transparency is not yet implemented - so be patient to wait for a way inserting watermarks with this method).
+The image will overlay what currently is there in the rectangle. Transparent images **are** supported and thus can be used for some kind of "watermarking" your PDF.
 
 In order to put an identical thumbnail on each page, do this:
 
