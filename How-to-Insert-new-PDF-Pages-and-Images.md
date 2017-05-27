@@ -29,7 +29,7 @@ In order to put an identical thumbnail on each page, do this:
     for page in doc:
         page.insertImage(rect, pixmap = pix)
 
-Potentially except for the first page, this is a very fast process. On my machine it took 6 seconds to stamp **all the 1'310 pages** of Adobe's PDF Reference Manual with an image.
+Potentially except for the first page, this is a very fast process. On my machine it took 6 seconds to stamp **all the 1'310 pages** of Adobe's PDF Reference Manual with a (relatively small) image.
 
 # How to "censor" a PDF
 
@@ -46,3 +46,15 @@ File "censored.pdf" will now have every (up to `nnn` per page) occurrence of "na
 
 But note: the overlaid text is physically still there, and can be accessed e.g. via `page.getText()`.
 
+You can also use this approach to emphasize text in a textmarker style:
+
+Create a small image file that only contains pixels of one color to be used for textmarking, say "yellow.jpg". Then use it in a variation of the above:
+
+    pix = fitz.Pixmap("yellow.jpg")          # arbitrary size
+    for page in doc:
+        rl = page.searchFor("interesting stuff", hit_max = ...)
+        for r in rl:                         # every rectangle containing this text
+            page.insertImage(r, pixmap = pix, overlay = False)
+    doc.save(...)
+
+All "interesting stuff" will now be textmarked yellow, i.e. show with a yellow background.
