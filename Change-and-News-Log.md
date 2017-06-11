@@ -2,6 +2,10 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-06-11 Windows XP Support
+We can confirm that PyMuPDF and the [pre-generated binaries](https://github.com/JorjMcKie/PyMuPDF-optional-material) also run on Windows XP platforms. I have done basic tests on a virtual WinXP SP2 32bit machine with Python 3.4 (the latest Python version for Win XP).
+
+
 # 2017-05-26 New PDF creation features
 Out of a personal requirement, I have added features to add new pages to a PDF (either empty or filled with some text), and to insert text and images to existing pages. Such changes are permanent (as opposed to annotations) and may e.g. be used to "stamp" pages with some logo or overlay them with a watermark.
 
