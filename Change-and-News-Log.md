@@ -2,6 +2,11 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-06-14 Add drawLine() method to PDF pages
+Method `drawLine()` draws a line on a page. Specify start and end point and optionally line thickness, color and dashing properties.
+
+The restriction to PDF Base-14-Fonts for methods `Document.insertPage()` and `Page.insertText()` has been lifted: a fontfile may now be specified to use a font of the system instead.
+
 # 2017-06-11 Windows XP Support
 We can confirm that PyMuPDF and the [pre-generated binaries](https://github.com/JorjMcKie/PyMuPDF-optional-material) also run on Windows XP platforms. I have done basic tests on a virtual WinXP SP2 32bit machine with Python 3.4 (the latest Python version for Win XP).
 
