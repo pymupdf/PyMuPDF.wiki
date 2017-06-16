@@ -30,5 +30,5 @@ and do the following to display each PDF page image:
     canvas.pack(fill=BOTH, expand=1)
 
 # Using wxPython-Phoenix
-When using this newest wxPython version, you can simply use its new ``pdfviewer`` class. Here is the sample code provided in the online [documentation](https://wxpython.org/Phoenix/docs/html/wx.lib.pdfviewer.html#module-wx.lib.pdfviewer).
+When using this newest wxPython version, you can simply use its new ``pdfviewer`` class. This class uses PyMuPDF as its default PDF module (falling back to PyPDF2 if PyMuPDF is unavailable). Here is the sample code provided in the online [documentation](https://wxpython.org/Phoenix/docs/html/wx.lib.pdfviewer.html#module-wx.lib.pdfviewer).
 
