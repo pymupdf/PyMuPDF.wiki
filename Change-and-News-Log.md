@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-06-20 Added more draw methods
+For simple graphics on PDF pages, a number of draw methods are now available: `drawLine()`, `drawPolyline()` which draws several line segments and also polygons (rectangles, triangles), `drawCircle()` specifying center and radius, and `drawOval()` specifying the containing rectangle.
+
 # 2017-06-14 Add drawLine() method to PDF pages
 Method `drawLine()` draws a line on a page. Specify start and end point and optionally line thickness, color and dashing properties.
 
