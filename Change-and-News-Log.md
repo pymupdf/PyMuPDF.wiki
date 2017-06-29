@@ -2,6 +2,11 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-06-29 Finding Glyph Widths in Fonts
+A new "low-level" method lets you find out the width of single characters in a font: glyphs. This is the basis for the new `Page` method `insertTextbox`: given a rectangle, a text string is written into it, such that it only uses space within the rectangle, including re-arranging words across lines and left, right or center justifications.
+
+Furthermore, `drawRect` paints a rectangle with all the options known from `drawPolyline`.
+
 # 2017-06-20 Added more draw methods
 For simple graphics on PDF pages, a number of draw methods are now available: `drawLine()`, `drawPolyline()` which draws several line segments and also polygons (rectangles, triangles), `drawCircle()` specifying center and radius, and `drawOval()` specifying the containing rectangle.
 
