@@ -2,11 +2,14 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-07-05 Color Database
+The impressive GUI package [wxPython](https://wxpython.org/) contains over 540 definitions of RGB color definitions as triples of integers. We have imported and modified this "database" for optionally accessing PDF-compatible RGB float triples by color name, e.g. ``yellow = getColor("yellow")`` delivers `(1, 1, 0)`. This function must first be made available by ``from fitz.utils import getColor``.
+
 # 2017-07-05 More Draw Methods
-Two more draw methods added to `Page` class: `drawCurve()` and `drawBezier()`. Both draw cubic Bézier curves, but with different prograaming effort. We have also added two new scripts to make use of them. These script re-implement images of the RportLab User Guide, but with using PyMuPDF only - just to demonstrate the power PyMuPDF has these days ...
+Two more draw methods added to `Page` class: `drawCurve()` and `drawBezier()`. Both draw cubic Bézier curves, but with different programming effort. We have also added two new scripts to make use of them. Scripts `spumoni.py` and `pencil.py` re-implement images of the RportLab User Guide, but with using PyMuPDF only - just to demonstrate the power PyMuPDF has these days ...
 
 # 2017-06-29 Finding Glyph Widths in Fonts
-A new "low-level" method lets you find out the width of single characters in a font: glyphs. This is the basis for the new `Page` method `insertTextbox`: given a rectangle, a text string is written into it, such that it only uses space within the rectangle, including re-arranging words across lines and left, right or center justifications.
+A new "low-level" method lets you find out the width of single characters in a font: glyphs. This is the basis for the new `Page` method `insertTextbox`: given a rectangle, a text string is written into it, such that it only uses space within the rectangle, including re-arranging words across lines and left, right, center or justified alignments.
 
 Furthermore, `drawRect` paints a rectangle with all the options known from `drawPolyline`.
 
