@@ -26,3 +26,12 @@ We have provided two demo scripts for these methods, `spumoni.py` and `pencil.py
 
 ![pencil](https://github.com/rk700/PyMuPDF/blob/master/demo/pencil.png)
 
+# Pie Charts since generation date 2017-07-08
+
+Method `Page.drawSector()` draws a circular sector on a PDF page. Input arguments are the circle center, one of the arc's end points, and an angle. Return value is the other end point of the arc. Look at new demo scripts `piechart1.py` and `piechart2.py` to see how little is required to create this:
+
+![circular chart](https://github.com/rk700/PyMuPDF/blob/master/demo/piechart1.png)
+
+or this:
+
+![semi-circular chart](https://github.com/rk700/PyMuPDF/blob/master/demo/piechart2.png)
