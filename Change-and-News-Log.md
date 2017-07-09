@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-07-07 Support of Pie Charts
+The new `Page` method `drawSector()` does what the name implies. This is a simple-to-use tool for creating basic circular pie charts. See demo scripts.
+
 # 2017-07-05 Color Database
 The impressive GUI package [wxPython](https://wxpython.org/) contains over 540 definitions of RGB color definitions as triples of integers. We have imported and modified this "database" for optionally accessing PDF-compatible RGB float triples by color name, e.g. ``yellow = getColor("yellow")`` delivers `(1, 1, 0)`. This function must first be made available by ``from fitz.utils import getColor``.
 
