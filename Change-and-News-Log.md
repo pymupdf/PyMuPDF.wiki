@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-07-30 Printing the Color Database
+Folder [Optional Material Examples](https://github.com/JorjMcKie/PyMuPDF-optional-material/tree/master/examples) contains scripts to produce PDF documents listing all 540 colors in the color database - either sorted by  RGB or by **hue / saturation / value**.
+
 # 2017-07-07 Support of Pie Charts
 The new `Page` method `drawSector()` does what the name implies. This is a simple-to-use tool for creating basic circular pie charts. See demo scripts.
 
