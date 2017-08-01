@@ -10,6 +10,8 @@ All draw methods accept color, width, dashing and overlay parameters. Except for
 A fairly complete demonstration is contained in `caustic.py`, which creates the following drawing of a caustic:
 ![caustic in your morning coffee](https://github.com/rk700/PyMuPDF/blob/master/demo/caustic.png)
 
+If you would like to see all pre-installed colors, have a look at this [PDF.](https://github.com/rk700/PyMuPDF/tree/master/examples/colordbHSV.pdf)
+
 # With generation date 2017-07-05 new draw methods have been added
 
 * `drawCurve()` draws a (cubic) Bézier curve given only 3 `Point` objects. This method can be used to easily draw circle segments with minimal information. For example: you only need to supply 3 rectangle corners, and a quarter ellipse curve segment will be drawn. The required two additional control points of such a curve are automatically generated. The type of curve generated with this function always has a constant curvature sign.
