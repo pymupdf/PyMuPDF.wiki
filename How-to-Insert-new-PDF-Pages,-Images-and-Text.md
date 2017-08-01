@@ -59,6 +59,18 @@ Create a small image file that only contains pixels of one color to be used for 
 
 All "interesting stuff" will now be textmarked yellow, i.e. shown with a yellow background.
 
+If you don't want to use an image file, but just a general color as background, use this script instead:
+
+    from fitz.utils import getColor          # function delivers RGB triple for a color name
+    pink = getColor("pink")                  # one of the 540+ pre-installed colors ...
+    for page in doc:
+        rl = page.searchFor("interesting stuff", hit_max = ...)
+        for r in rl:                         # every rectangle containing this text
+            page.drawRect(r, color = pink, fill = pink, overlay = False)
+    doc.save(...)
+
+
+
 # Inserting new Text
 You can insert new text on existing pages. This works similar to creating a new page **together with text**, but adds more flexibility. You can freely position your text pieces, choose different fonts / text sizes / colors for each piece, etc.
 
