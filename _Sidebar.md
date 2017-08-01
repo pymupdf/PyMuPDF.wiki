@@ -19,7 +19,7 @@
 # Recipies
 [How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
 
-[How to Insert Pages and Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages-and-Images)
+[How to Insert Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
 
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
 
