@@ -72,7 +72,7 @@ If you don't want to use an image file, but just a general color as background, 
 
 
 # Inserting new Text
-You can insert new text on existing pages. This works similar to creating a new page **together with text**, but adds more flexibility. You can freely position your text pieces, choose different fonts / text sizes / colors for each piece, etc.
+You can insert new text on existing pages. This works similar to creating a new page **together with text**, but adds more flexibility. You can freely position your text pieces, choose different fonts / text sizes / colors for each piece, rotate it (multiples of 90 degrees), etc.
 
     page = doc[n]
     text = "some text containing line breaks and\na prettier mono-spaced font."
@@ -84,4 +84,23 @@ You can insert new text on existing pages. This works similar to creating a new 
                     fontname = fname,    # arbitrary if fontfile given
                     fontfile = ffile,    # any file containing a font
                     fontsize = 11,       # default
-                    color = (0, 0, 1))   # this is blue
+                    rotate = 0,          # rotate text
+                    color = (0, 0, 1),   # some color
+                    overlay = True)      # text in foreground
+
+# Inserting Textboxes
+This method is similar to the previous one (and in fact ultimately uses it).
+
+You provide a rectangle and text that should be put into it - and nowhere else. Text is broken down to single words respecting tabulators and multiple spaces. Alignment is possible: left, center, right or justified.
+
+The method returns a non-negative float result if successful.
+
+    rc = page.insertTextbox(rect, text,
+                    align = fitz.TEXT_ALIGN_JUSTIFY,  # justify the text
+                    # ... more parameters like in insertText()
+                    )
+    if rc < 0:
+        # take action if not enough space
+
+The value `rc` indicates how much unused space is left in the rectangle area. If negative, no action has been taken, and you could increase the rectangle, reduce fontsize or amount of text or whatever.
+
