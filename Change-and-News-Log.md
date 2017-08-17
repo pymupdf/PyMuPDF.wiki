@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-08-17 New demo `drawSines.py`
+This script draws complete (360°) sine and cosine curves on a new PDF, using Bézier curves. Because it can draw either horizontally or vertically, the script can also be used to draw the arcus functions.
+
 # 2017-07-30 Printing the Color Database
 Folder [examples](https://github.com/rk700/PyMuPDF/tree/master/examples) contains scripts to produce PDF documents of all 540 colors in the color database - either sorted by  RGB or by **hue / saturation / value**.
 
