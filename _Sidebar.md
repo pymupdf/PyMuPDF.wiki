@@ -16,8 +16,12 @@
 [1.9.2](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.2)
 
 [1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
+
 # Recipies
+
 [How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
+
+[How to Create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-PDF-Shapes)
 
 [How to Insert Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
 
