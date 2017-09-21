@@ -22,7 +22,7 @@ Each entry in `points` corresponds to a labeled circle, e.g. `(0.0, 1.4)` is `p1
 
 More points are needed to draw the Bézier curves for the finger tips. They are prefixed with `"cp"`. So, for stroking the first finger tip, we are using statement
 
-    drawBezier(p7, cp7, cp8, p8)
+    drawBezier(p6, cp6, cp7, p7)
 
 To ensure a consistent appearance across a large range of hand sizes, we also need to somehow parametrize line width by our scale factor `f`.
 
