@@ -18,7 +18,7 @@ In order to paint our "hand" shape, we need to define about 20 points. They are 
               (3.4, 1.4), (3.4, 1.8), (2.8, 1.8), (2.8, 2.2), (2.6, 2.2),
               (2.6, 2.6), (2.5, 2.6), (2.5, 3.0))
 
-Each entry in `points` corresponds to a labeled circle, e.g. `(0.0, 1.4)` is `p1`, with coordinates based on our rectangle height 3: it is 0 units to the right of rectangle's left border, and 1.4 units below its top. Note that `p3` equals `p5`, hence they overprint each other.
+Each entry in `points` corresponds to a labeled circle, e.g. `(0.0, 1.4)` is `p1`, with coordinates based on our rectangle height 3: it is 0 units to the right of rectangle's left border, and 1.4 units below its top. Note that `p3` equals `p5` (hence they overprint each other in the picture below).
 
 More points are needed to draw the Bézier curves for the finger tips. They are prefixed with `"cp"`. So, for stroking the first finger tip, we are using statement
 
