@@ -1,12 +1,9 @@
 This is a subversion based on the same MuPDF v1.11 (April 2017).
 
-What has already been started in the previous PyMuPDF v1.11.0, has now been considerably extended in this subversion:
+* New class ``Shape``. It facilitates and extends the creation of image shapes on PDF pages. It contains multiple methods for creating elementary shapes like lines, rectangles or circles, which can be combined into more complex ones and be given common properties like line width or colors. Combined shapes are handled as a unit and e.g. be "morphed" together. The class can accumulate multiple complex shapes and put them all in the page's foreground or background - thus also reducing the number of updates to the page's ``/Contents`` object.
 
-A large range of drawing primitives has been added to feature new ways of creating PDF content.
+* All ``Page`` draw methods now use the new ``Shape`` class.
 
-Probably the most significant part is the new class `Shape`. It allows the composition of new compound shapes out of shape primitives (like lines, curves, rectangles etc.). Compound shapes behave like a single shape in terms of colors, borders, dashes or morphing.
+* Page text insertion methods ``insertText()`` and ``insertTextBox()`` now support morphing in addition to text rotation. We plan to port these methods to the ``Shape`` class in order to improve performance and to facilitate a more consistent programming style.
 
-* `Shape`: represents a set of shapes for a PDF page, created by `img = page.newShape()`.
-* `Shape` methods: all drawing primitives are created by some `draw*()` method, e.g. `drawCircle(center, rad)` draws a circle of radius `rad` around a point `center`.
-* `finish()`: a set of drawing primitives can be combined ("finished") into one compound shape with common colors, dashing, line width and other properties. Such a shape can also be "morphed" as a whole (includes scaling, rotation, flipping and skewing).
-* `commit()`: this "closes" a set of finished compound shapes and commits the respective PDF operator statements to the page's `/Contents` object.
+* A new ``Pixmap`` constructor allows creating pixmap copies with added alpha channel. A new method also allows directly manipulating alpha values.
