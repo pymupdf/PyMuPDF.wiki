@@ -2,6 +2,12 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-10-14 Support Masked Images and Shapes with Text
+The Pixmap class now allows to **create** an alpha channel and to directly **manipulate** it. This allows recreating masked images contained PDF files. The new Shape class now also supports methods `insertText()` and `insertTextBox()`.
+
+# 2017-10-12 Support Extraction and Update of XML Metadata
+While PyMuPDF contains no support for handling XML syntax, it was always possible to extract document text in XML format. It is now also possible to extract and update XML based PDF metadata. So Python users now have a way to deal with this information, too.
+
 # 2017-09-06 Changed `draw-sines.py`
 The function images can now be drawn in any direction - not only horizontally or vertically. Just position the two points where ever you like.
 
