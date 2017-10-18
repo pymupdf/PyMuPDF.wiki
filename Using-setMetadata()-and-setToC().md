@@ -1,23 +1,31 @@
 These methods allow changing meta information of a PDF document (only). Like the earlier introduced method ``select()``, they are methods in the ``Document`` class. Both as well support the incremental save technique.
 
-# Maintaining Meta Data
-For every MuPDF-supported document type, ``doc.metadata`` is a Python dictionary with keys `format`, ``author``, ``creator``, `producer`, `creationDate`, `modDate`, `subject`, `title`, `encryption` and `keywords`. This information may or may not (completely) exist for any given document.
+# Standard Metadata
+For every MuPDF-supported document type, ``doc.metadata`` is a Python dictionary with keys `format`, ``author``, ``creator``, `producer`, `creationDate`, `modDate`, `subject`, `title`, `encryption` and `keywords`. This is true whether or not this information (completely) exists for any given document.
 
-Except `format `and `encryption`, all of these data can be changed.
+Except `format `and `encryption`, all of these data can be changed if the document is a PDF.
 
 All you have to do is preparing a Python dictionary `m` with some or all or the above key-value pairs and invoke `doc.setMetadata(m)`.
 
-If you provide an empty dictionray `m = {}`, all information will be cleared to contain the value `none`.
-
-Any above key not contained in this dictionary, will also receive a value of `none`.
+Any above key not contained in this dictionary, will receive a value of `none`.
+If you provide an empty dictionray `m = {}`, all information will be cleared in this way.
 
 If you want to clear meta data for data protection / data security reasons, please make sure you save your PDF to a **new file** using save option `garbage`. This makes sure the old information is physically removed from the file (incremental save does not do that).
 
-If you want to change only selected values of a PDF, take a modified `doc.metadata` and directly use it as a parameter. Obviously, PDF format and encryption cannot be changed. If these keys are present in `m`, they will be silently ignored.
+If you want to change selected values only (and keep others), take a modified `doc.metadata` and directly use it as a parameter. PDF format and encryption keys present in `m` will be silently ignored.
 
-Except for the dates keys, any unicode value is acceptable. See section **PDF String Handling**.
+Except for the dates keys (must be strings), any unicode value is acceptable. See section **PDF String Handling**.
 
 The examples directory contains a pair of utilities, [csv2meta.py](https://github.com/rk700/PyMuPDF/blob/master/examples/csv2meta.py) and [meta2csv.py](https://github.com/rk700/PyMuPDF/blob/master/examples/meta2csv.py), which export / import metadata to / from a csv file.
+
+# XML Metadata
+Apart from standard metadata, XML-based metadata are supported since PDF version 1.4. PDF maintenance software often uses this feature to store more complex information than is possible with standard metadata.
+
+PyMuPDF contains no XML processing logic and therefore does not directly support maintaining such data. However, you can delete, extract and replace XML metadata (currently, no support inserting new XML metadata).
+* `Document._delXmlMetadata()` delete XML metadata (if any, no exception raised). Can be used to enhance data privacy or reduce file size.
+* Use `xref = Document._getXmlMetadataXref()` to get the xref number (int) of XML metadata. If zero, none exist.
+* Use `data = Document._getXrefStream(xref)` to retrieve the data (a `bytes` object). Then interpret or change these data with a package like `lxml`.
+* Use `Document._updateStream(xref, data)` to update the metadata.
 
 # Maintaining Bookmarks
 Bookmarks or outlines form a quite complex forward-backward chained set of objects in PDFs. Together they are known as **table of contents (TOC)**.
