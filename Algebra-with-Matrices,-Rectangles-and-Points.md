@@ -34,8 +34,8 @@ As with matrices, in-place operators are fully supported.
 - ``+r`` is a copy of ``r``.
 - ``r * m`` is a new rectangle resulting from ``r`` transformed with matrix ``m``. Works for ``Rect`` and ``IRect``. If `m` is a number, it is multiplied with the coordinates. If `m` is a sequence of 6 numbers, it is treated like a matrix.
 - `r / m` is analogous to multiplication. If `m` is a matrix-like object, then its inverse is multiplied with `r`.
-- ``r1 | r2`` (inclusion) is the smallest rectangle containing both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (``Rect``, ``IRect`` or ``Point``).
-- ``r1 & r2`` (intersection) is the largest rectangle that is contained in both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (``Rect`` or ``IRect``).
+- ``r1 | r2`` (inclusion) is the smallest rectangle containing both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (rectangle-like or point-like).
+- ``r1 & r2`` (intersection) is the largest rectangle that is contained in both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (rectangle-like).
 - `bool(r)` is `False` if all components of `r` are zero, else `True`.
 
 **Example ("rectangle hull"):**
@@ -59,7 +59,7 @@ MuPDF defines rectangles as infinite, if the bottom right corner is not south-ea
 # Point Algebra
 ``Point`` objects can be added, subtracted and negated just like rectangles, yielding new point objects.
 
-- ``p1 + p2``, ``p1 - p2``, ``-p``, `+p` are defined component-wise like the rectangle operations. ``p2`` can also be a number or a list / tuple.
+- ``p1 + p2``, ``p1 - p2``, ``-p``, `+p` are defined component-wise like the rectangle operations. ``p2`` can be point-like or a number.
 - ``abs(p)`` is the Eucldean norm ``math.sqrt(p.x**2 + p.y**2)`` as with matrices.
-- ``p * m`` is a new point resulting from ``p`` transformed with matrix ``m``. Again, `m` may be a number, which then multiplies the coordinates. Or it can be a sequence of 6 numbers which will be treated as a matrix. Instead of `p * ~m` you can also write `p / m`.
-- In-place operators are also supported: if `p = fitz.Point(100, 100)`, then `p /= (1, 2, 3, 4, 5, 6)` delivers `fitz.Point(-49.0, 48.0)`, and `p /= 2` is `fitz.Point(50.0, 50.0)`.
+- ``p * m`` is a new point resulting from ``p`` transformed with a matrix-like ``m`` or a number. Instead of `p * ~m` you can also write `p / m`.
+- In-place operators are also fully supported: if `p = fitz.Point(100, 100)`, then `p /= (1, 2, 3, 4, 5, 6)` delivers `fitz.Point(-49.0, 48.0)`, and `p /= 2` is `fitz.Point(50.0, 50.0)`.
