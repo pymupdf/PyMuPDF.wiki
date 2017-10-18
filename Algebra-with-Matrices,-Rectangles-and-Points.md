@@ -29,13 +29,13 @@ Following are some examples to illustrate the above.
 
 As with matrices, in-place operators are fully supported.
 
-- ``r1 + r2`` and ``r1 - r2`` are defined component-wise as with matrices. Any of the two operands can be a ``Rect`` or an ``IRect``. In addition, ``r2`` can also be a number or a sequence object.
+- ``r1 + r2`` and ``r1 - r2`` are defined component-wise as with matrices. Any of the two operands can be a ``Rect`` or an ``IRect``. In addition, ``r2`` can also be a number or rectangle-like.
 - ``-r`` is defined component-wise (``Rect`` or ``IRect``).
 - ``+r`` is a copy of ``r``.
-- ``r * m`` is a new rectangle resulting from ``r`` transformed with matrix ``m``. Works for ``Rect`` and ``IRect``. If `m` is a number, it is multiplied with the coordinates. If `m` is a sequence of 6 numbers, it is treated like a matrix.
-- `r / m` is analogous to multiplication. If `m` is a matrix-like object, then its inverse is multiplied with `r`.
-- ``r1 | r2`` (inclusion) is the smallest rectangle containing both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (rectangle-like or point-like).
-- ``r1 & r2`` (intersection) is the largest rectangle that is contained in both, ``r1`` (``Rect`` or ``IRect``) and ``r2`` (rectangle-like).
+- ``r * m`` is a new rectangle resulting from ``r`` transformed with matrix-like ``m``. If `m` is a number, it is multiplied with the coordinates.
+- `r / m` is analogous to multiplication. If `m` is matrix-like, then its inverse is multiplied with `r`.
+- ``r1 | r2`` (inclusion) is the smallest rectangle containing both, ``r1`` (rectangle) and ``r2`` (rectangle-like or point-like).
+- ``r1 & r2`` (intersection) is the largest rectangle that is contained in both, ``r1`` (rectangle) and ``r2`` (rectangle-like).
 - `bool(r)` is `False` if all components of `r` are zero, else `True`.
 
 **Example ("rectangle hull"):**
@@ -52,14 +52,18 @@ is the smallest rectangle containing all points in the list. Note: if you want a
 
 MuPDF defines rectangles as infinite, if the bottom right corner is not south-eastern to the top left one. This may be awkward sometimes. So, here is a recipe to create a finite rectangle covering the same area:
 
-    r = fitz.Rect(...)      # potentiallyinfinite rectangle
+    r = fitz.Rect(...)      # potentially infinite rectangle
     s = fitz.Rect(r.top_left, r.top_left)   # rect containing just a point
     s = s | r.bottom_right  # s now is a finite rectangle
+
+A simpler method is `r.normalize()`. This converts the rectangle to its finite version. To leave it intact, create a finite copy like this:
+
+    s = (+r).normalize()
 
 # Point Algebra
 ``Point`` objects can be added, subtracted and negated just like rectangles, yielding new point objects.
 
 - ``p1 + p2``, ``p1 - p2``, ``-p``, `+p` are defined component-wise like the rectangle operations. ``p2`` can be point-like or a number.
 - ``abs(p)`` is the Eucldean norm ``math.sqrt(p.x**2 + p.y**2)`` as with matrices.
-- ``p * m`` is a new point resulting from ``p`` transformed with a matrix-like ``m`` or a number. Instead of `p * ~m` you can also write `p / m`.
+- ``p * m`` is a new point resulting from ``p`` transformed with a matrix-like ``m`` or a number. Instead of `p * ~m` you can also write `p / m` if `m` is matrix-like.
 - In-place operators are also fully supported: if `p = fitz.Point(100, 100)`, then `p /= (1, 2, 3, 4, 5, 6)` delivers `fitz.Point(-49.0, 48.0)`, and `p /= 2` is `fitz.Point(50.0, 50.0)`.
