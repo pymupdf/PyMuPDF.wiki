@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-11-01 Python Wheels for MS Windows
+Windows users can also install PyMuPDF based on binary wheels. This option is available via the standard `pip install pymupdf` (which downloads from PyPI). ZIP file based binaries continue to be available. If special wheels are required (e.g. for non-standard Python installations), they can also be downloaded from the optional material [repository](https://github.com/JorjMcKie/PyMuPDF-Optional-Material) or directly from [here](https://github.com/JorjMcKie/PyMuPDF-wheels).
+
 # 2017-10-14 Support Masked Images and Shapes with Text
 The Pixmap class now allows to **create** an alpha channel and to directly **manipulate** it. This allows recreating masked images contained PDF files. The new Shape class now also supports methods `insertText()` and `insertTextBox()`.
 
