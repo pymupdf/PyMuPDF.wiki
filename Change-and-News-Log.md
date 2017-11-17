@@ -2,6 +2,9 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+# 2017-11-17 Extended Font Support Coming with v1.11.2
+Up to now, our text insertion methods only worked with 1-byte character fonts - so-called "simple fonts" (**Type1** and **TrueType**). We are in the process to also support for example **Type0** fonts. A first version can be found in branch "1.11.2". With this you can for example insert Chinese text. We will be making this an official release once `insertTextBox()` is also fully tested and some minor performance improvements have been implemented.
+
 # 2017-11-01 Python Wheels for MS Windows
 Windows users can also install PyMuPDF based on binary wheels. This option is available via the standard `pip install pymupdf` (which downloads from PyPI). ZIP file based binaries continue to be available. If special wheels are required (e.g. for non-standard Python installations), they can also be downloaded from the optional material [repository](https://github.com/JorjMcKie/PyMuPDF-Optional-Material) or directly from [here](https://github.com/JorjMcKie/PyMuPDF-wheels).
 
