@@ -14,7 +14,7 @@ MuPDF stands out among all similar products for its top rendering capability and
 
 Compare the various **free PDF-viewers**. In terms of speed and rendering quality [SumatraPDF](http://www.sumatrapdfreader.org/) ranges at the top (apart from MuPDF's own standalone viewer) - since the time it has been changed to use the MuPDF library!
 
-Also do have a look at the [performance chapter](http://pythonhosted.org/PyMuPDF/app1.html) of the [documentation](http://pythonhosted.org/PyMuPDF/). There you will find several test results that underpin these statements.
+Also do have a look at the [performance chapter](https://pymupdf.readthedocs.io/app1/) of the [documentation](https://pymupdf.readthedocs.io/). There you will find several test results that underpin these statements.
 
 While PyMuPDF has been available since several years for an earlier version of MuPDF (1.2), it was until only mid May 2015, that its creator and a few co-workers decided to elevate it to support the current release of MuPDF - which then was 1.7.
 
