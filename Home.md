@@ -18,7 +18,7 @@ Also do have a look at the [performance chapter](http://pythonhosted.org/PyMuPDF
 
 While PyMuPDF has been available since several years for an earlier version of MuPDF (1.2), it was until only mid May 2015, that its creator and a few co-workers decided to elevate it to support the current release of MuPDF - which then was 1.7.
 
-Since then we have continuously upgraded PyMuPDF to keep it in sync with MuPDF's ongoing development: in November 2015, version 1.8.0 was published, version 1.9.1 followed in April 2016.
+Since then we have continuously upgraded PyMuPDF to keep it in sync with MuPDF's ongoing development: in November 2015, version 1.8.0 was published, version 1.9.1 followed in April 2016, etc. The **latest release v1.12.0** has been published in December 2017.
 
 PyMuPDF has been tested and runs on Mac, Linux, Windows (XP through 10), Python 2.7 thru Python 3.7 (x86 and x64 versions). Other Python platforms should work too as long as MuPDF supports them.
 
