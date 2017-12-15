@@ -2,6 +2,13 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
+
+
+
+# 2017-12-15 MuPDF v1.12.0 / PyMuPDF v1.12.0
+Official MuPDF v1.12.0 has been published (2017-12-13). Today I updated the corresponding new branch 1.12.0 of PyMuPDF. It has been tested on windows with Python ranging from 2.7 to 3.7 alpha. I need to wait for tests on other platforms before making this the new master branch. See [here](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.12.0) for a changes overview.
+
+
 # 2017-11-17 Extended Font Support Coming with v1.11.2
 Up to now, our text insertion methods only worked with 1-byte character fonts - so-called "simple fonts" (**Type1** and **TrueType**). We are in the process to also support for example **Type0** fonts. A first version can be found in branch "1.11.2". With this you can for example insert Chinese text. We will be making this an official release once `insertTextBox()` is also fully tested and some minor performance improvements have been implemented.
 
