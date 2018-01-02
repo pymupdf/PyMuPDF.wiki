@@ -2,8 +2,8 @@ Here we maintain a log of improvements and other general news. Each entry will r
 From time to time we will delete older entries.
 Entry order is last date first.
 
-
-
+# 2017-12-31 PyMuPDF v1.12.1
+A supplement version has been published, which includes a few bug fixes and an enhancement to the new `Page.getTextBlocks` method, which allows to also get position information for images on a page, without actually extracting the image content. This improves layout analysis of pages, which some users requested, without having to use the detour of method `TextPage.extractJSON`. For an example, have a look at [layout-analyzer.py](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/layout-analyzer.py).
 
 # 2017-12-15 MuPDF v1.12.0 / PyMuPDF v1.12.0
 Official MuPDF v1.12.0 has been published (2017-12-13). Today I updated the corresponding new branch 1.12.0 of PyMuPDF. It has been tested on windows with Python ranging from 2.7 to 3.7 alpha. I need to wait for tests on other platforms before making this the new master branch. See [here](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.12.0) for a changes overview.
