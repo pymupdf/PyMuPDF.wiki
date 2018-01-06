@@ -1,5 +1,7 @@
 # Change Logs
-[2017](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log)
+[2018](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2018)
+
+[2017](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2017)
 
 [2016](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2016)
 
