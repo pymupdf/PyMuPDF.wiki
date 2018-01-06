@@ -7,7 +7,7 @@ Here is a list of the steps (tested on ``Ubuntu 16.04/16.10`` with `python 3.6`,
 * Once unpacked modify the ``Makerules`` file by adding ``-fPIC`` to the ``CFLAGS`` so: ``CFLAGS += -Wall -fPIC`` (this is near the top of the file so no need to search)
 * Run the initial make: ``make HAVE_X11=no HAVE_GLFW=no prefix=/usr/local``
 * If no issues occur install: ``make HAVE_X11=no HAVE_GLFW=no prefix=/usr/local install``
-* Get the corresponding version of ``PyMuPDF``: ``git clone -b <correct branch> https://github.com/rk700/PyMuPDF.git`` (<correct branch> should match the version of mutools)
+* Get the corresponding version of ``PyMuPDF``: ``git clone -b <correct branch> https://github.com/rk700/PyMuPDF.git`` (<correct branch> should match ``mutool`` version)
 * Edit the ``setup.py`` to point to the correct directories as indicated by the prefix used when making.
 
 Here is the resp. code snippet:
