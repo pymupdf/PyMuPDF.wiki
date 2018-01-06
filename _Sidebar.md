@@ -27,6 +27,7 @@
 [1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
 
 # Recipies
+[How to work with Vector Images](https://github.com/rk700/PyMuPDF/wiki/Vector-Image-Support)
 
 [How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
 
