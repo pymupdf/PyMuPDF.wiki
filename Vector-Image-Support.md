@@ -50,5 +50,27 @@ Another usage may be displaying the same thumbnail (e.g. a company logo stored i
 
 Typical vector images come in SVG format. These can be coverted to PDF by a number of tools, like [Apache Batik](https://github.com/apache/batik) (Java) or the Python package [svglib](https://pypi.org/project/svglib/).
 
+The following script makes use of svglib. It accepts filenames of a PDF and of an SVG and produces a new PDF with the SVG put on each page as a logo:
+
+```
+import fitz
+from svglib.svglib import svg2rlg
+from reportlab.graphics import renderPDF
+import sys
+doc_fn = sys.argv[1]                        # name of PDF file
+svg_fn = sys.argv[2]                        # name of SVG image file
+
+drawing = svg2rlg(svg_fn)                   # open the SVG
+pdfbytes = renderPDF.drawToString(drawing)  # turn SVG to PDF image
+src = fitz.open("pdf", pdfbytes)            # open SVG as a PDF
+doc = fitz.open(doc_fn)                     # open PDF to be modified
+rect = fitz.Rect(0, 0, 50, 50)              # logo rectangle on each page
+for page in doc:                            # scan through PDF pages
+    page.showPDFpage(rect, src, 0)          # put logo on page
+  
+doc.save("logo-" + doc_fn)                  # save PDF with a new name
+
+```
+
 # SVG Output
 Page method `getSVGimage` creates an SVG image of the page returned as a unicode string. This string can be save as an SVG-file.
