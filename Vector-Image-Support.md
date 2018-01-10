@@ -65,12 +65,28 @@ pdfbytes = renderPDF.drawToString(drawing)  # turn SVG to PDF image
 src = fitz.open("pdf", pdfbytes)            # open SVG as a PDF
 doc = fitz.open(doc_fn)                     # open PDF to be modified
 rect = fitz.Rect(0, 0, 50, 50)              # logo rectangle on each page
+xref = 0                                    # prevent image copies
 for page in doc:                            # scan through PDF pages
-    page.showPDFpage(rect, src, 0)          # put logo on page
+    xref = page.showPDFpage(rect, src, 0,   # put logo on page
+                        reuse_xref = xref)  # reuse image after 1st call
   
-doc.save("logo-" + doc_fn)                  # save PDF with a new name
-
+doc.save("logo-" + doc_fn, garbage = 4)     # save PDF with a new name
+#-------------------------------------------------
+# usage: python svg-logo.py input.pdf image.svg
+#-------------------------------------------------
 ```
 
 # SVG Output
-Page method `getSVGimage` creates an SVG image of the page returned as a unicode string. This string can be save as an SVG-file.
+Page method `getSVGimage` creates an SVG image of the page returned as a unicode string. This string can be save as an SVG-file. For example, turn one of the symbols from the example [script](https://github.com/rk700/PyMuPDF/blob/master/examples/shapes_and_symbols.py) into an SVG:
+
+```
+import fitz
+from shapes_and_symbols import heart
+doc = fitz.open()
+page = doc.newPage(-1, width = 256, height = 256)
+red = (1,0,0)
+heart(page.rect, red)
+fout = open("heart.svg", "w")
+fout.write(page.getSVGimage())
+fout.close()
+```
