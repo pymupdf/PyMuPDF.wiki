@@ -32,7 +32,7 @@ for spage in src:
         page = doc.newPage(-1, width = r.width, height = r.height)
     # put input page in the correct rectangle of output page
     page.showPDFpage(r_tab[spage.number % 4], src, spage.number,
-                     keep_proportions = True)
+                     keep_proportion = True)
 
 t1 = time.clock()
 
@@ -63,9 +63,11 @@ svg_fn = sys.argv[2]                        # name of SVG image file
 drawing = svg2rlg(svg_fn)                   # open the SVG
 pdfbytes = renderPDF.drawToString(drawing)  # turn SVG to PDF image
 src = fitz.open("pdf", pdfbytes)            # open SVG as a PDF
+_, _, imgw, imgh = tuple(src[0])            # get width & height of image
+factor = 50. / imgh                         # use to ensure 50 pix img height
+rect = fitz.Rect(0, 0, imgw, imgh) * factor # logo rectangle on each page
+xref = 0                                    # prevent multiple image copies
 doc = fitz.open(doc_fn)                     # open PDF to be modified
-rect = fitz.Rect(0, 0, 50, 50)              # logo rectangle on each page
-xref = 0                                    # prevent image copies
 for page in doc:                            # scan through PDF pages
     xref = page.showPDFpage(rect, src, 0,   # put logo on page
                         reuse_xref = xref)  # reuse image after 1st call
