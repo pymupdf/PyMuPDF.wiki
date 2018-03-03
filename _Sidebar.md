@@ -33,7 +33,7 @@
 
 [How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
 
-[How to Create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-PDF-Shapes)
+[How to Create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Make-your-own-PDF-Shape)
 
 [How to Insert Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
 
