@@ -43,6 +43,8 @@
 
 [How to Rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
 
+[How to Join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
+
 [How to Embed Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
@@ -54,8 +56,6 @@
 [Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
 
 [Page Rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
-
-[How to Join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
 
 [Visual Table Extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
 
