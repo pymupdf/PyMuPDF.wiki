@@ -41,6 +41,10 @@
 
 [How to Extract Fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
 
+[How to Rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
+
+[How to Embed Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
+
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
 
 [Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
@@ -59,11 +63,8 @@
 
 [Metadata & Bookmark Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-setMetadata()-and-setToC())
 
-[How to Rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
-
-[Embedded Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
-
 [Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
+
 # Installation
 ## Ubuntu
 [Ubuntu Installation Experience](https://github.com/rk700/PyMuPDF/wiki/Ubuntu-Installation-Experience)
