@@ -51,7 +51,7 @@
 
 [Page Rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
 
-[PDF Joining](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
+[How to Join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
 
 [Visual Table Extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
 
