@@ -37,6 +37,8 @@
 
 [How to Insert Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
 
+[How to Extract Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
+
 [How to Extract Fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
 
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
@@ -44,8 +46,6 @@
 [Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
 
 [Inclusion and Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
-
-[Image Extraction](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
 [Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
 
