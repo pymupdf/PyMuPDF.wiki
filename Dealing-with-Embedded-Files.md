@@ -27,3 +27,4 @@ doc.save("embedded.pdf", garbage=4, deflate=True)
 
 Most PDF viewers will offer to display an embedded file:
 
+[resulting PDF](https://github.com/rk700/PyMuPDF/blob/master/demo/embedded.png)
