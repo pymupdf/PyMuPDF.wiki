@@ -59,7 +59,7 @@
 
 [Metadata & Bookmark Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-setMetadata()-and-setToC())
 
-[PDF Structure Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-Method-Document.select())
+[How to Rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
 
 [Embedded Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
