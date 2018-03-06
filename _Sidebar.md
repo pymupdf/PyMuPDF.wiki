@@ -45,7 +45,7 @@
 
 [Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
 
-[Inclusion and Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
+[Rectangle Inclusion & Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
 
 [Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
 
