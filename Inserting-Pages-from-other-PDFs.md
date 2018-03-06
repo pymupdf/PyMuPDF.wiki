@@ -5,30 +5,30 @@ Method `fitz.Document.insertPDF()` allows you to insert page ranges from another
     doc1 = fitz.open("file1.pdf") # must be a PDF
     doc2 = fitz.open("file2.pdf") # must be a PDF
     doc1.insertPDF(doc2,          # cannot be the same object as doc1
-                   from_page=n,   # first page to be copied, defaults to 0
-                   to_page=m,     # last page to be copied, defaults to len(doc2)-1
-                   start_at=k,    # first page number in doc1, defaults to len(doc1)
-                   rotate=deg,    # rotate copied pages by multiples of 90 degrees
-                   links=True)    # also copy links of copied pages
+                   from_page=n,   # first page to copy, default: 0
+                   to_page=m,     # last page to copy, default: last page
+                   start_at=k,    # target location in doc1, default: at end
+                   rotate=deg,    # rotate copied pages
+                   links=True)    # also copy links & annotations
 
 Except `doc2`, all parameters are optional.
 # Remarks
 
 This makes available the MuPDF CLI tool ``mutool merge`` to Python. In technical PDF terms, for every page object, /Contents, /Resources, /MediaBox, /CropBox, /BleedBox, /TrimBox, /ArtBox, /Rotate, /UserUnit, /Annots are copied.
 
-**Bookmarks / outlines** of doc2 are **not copied**. But the TOC structure of doc1 will be kept intact with the copy operation.
+**Bookmarks / outlines** of doc2 are **not copied**. But the TOC structure of doc1 will remain intact with the copy operation.
 
 In PyMuPDF we have extended the copy scope in the following way:
 
-1. **Annotations (and Links) are copied** if they point to pages in the copied range or to some outside resource.
+1. **Annotations (and Links) are copied** if they point to pages in the copy range or to some outside resource.
 1. Optionally rotate copied pages.
 1. `doc1` and `doc2` must not be the same object, but may be the **same file** (opened twice under different objects)
 
-Obviously, `from_page` may equal `to_page` - then only one page is copied (provided both are >= 0).
+Obviously, `from_page` may equal `to_page` - then only one page is copied.
 
 Less obvious: if you specify **from_page > to_page** (!), then the same range is copied, but **back to front**.
 
-It is quite easy to restore tables of content (TOC) in the resulting PDF when concatenating complete files - see the example. For a more sophisticated solution look at **PDFjoiner.py** in the [examples](https://github.com/rk700/PyMuPDF/tree/master/examples) directory. It can join arbitrary PDF file ranges together with their respective TOC pieces.
+It is quite easy to create joined tables of content (TOC) when concatenating complete files - see below. For a more sophisticated solution look at this [example](https://github.com/rk700/PyMuPDF/tree/master/examples/PDFjoiner.py). It can join arbitrary ranges of PDF files together with their respective TOC pieces.
 
 # Examples
 
