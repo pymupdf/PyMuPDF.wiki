@@ -45,7 +45,7 @@
 
 [Inclusion and Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
 
-[Image Extraction](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF-(v1.9.2))
+[Image Extraction](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
 [Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
 
