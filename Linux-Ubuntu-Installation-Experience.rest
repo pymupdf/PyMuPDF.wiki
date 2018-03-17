@@ -9,7 +9,8 @@ It has been tested on Ubuntu 16.04, 16.10, and 17.10 with Python 3.6, but it sho
 
 * Get the MuPDF source from the site ``wget https://mupdf.com/downloads/mupdf-1.12.0-source.tar.gz`` (latest version as of writing. Others available here: https://mupdf.com/downloads/archive/).
 * MuPDF also has a repository on GitHub. This, however, is the latest **development version**! Do **not** use it: it may not be compatible with PyMuPDF.
-* Once unpacked, modify the ``Makerules`` file by adding ``-fPIC`` to the ``CFLAGS`` so: ``CFLAGS += -Wall -fPIC`` (this is near the top of the file so no need to search).
+* Once unpacked, modify the ``Makerules`` file by adding ``-fPIC`` to the ``CFLAGS`` so: ``CFLAGS += -Wall -fPIC...`` (this is near the top of the file so no need to search).
+** For Centos 5 also add ``-std=gnu99`` to ``CFLAGS += -Wall -fPIC -std=gnu99`` (to resolve errors about missing a definition for ``NAN`` symbol in the ``thirdparty/mujs`` folder)
 * Run the initial make: ``make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local``
 * If no issues occur install: ``make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local install``
 * Get the corresponding version of ``PyMuPDF``: ``git clone -b <correct branch> https://github.com/rk700/PyMuPDF.git`` (<correct branch> should match ``mutool`` version). 
