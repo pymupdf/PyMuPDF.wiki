@@ -1,5 +1,9 @@
 Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki pages for version-specific changes. From time to time we will delete older entries. Entry order is last date first.
 
+# 2018-03-22 Add Wheel Generation
+Windows wheels have been available for quite some time. Starting today, we are also offering wheels for Mac OS and Linux, that cover a range of Python versions. We are using [Travis CI](https://travis-ci.org/) for this purpose.
+
+
 # 2018-03-01 Remove Useless Returncode Zero
 Apart from minor bugfixes, version 1.12.3 no longer returns 0 if this just indicates successful execution. Instead `None` is returned. So your interactive sessions should no longer be bloated with a `0` response after e.g. saving a pixmap or a document.
 
