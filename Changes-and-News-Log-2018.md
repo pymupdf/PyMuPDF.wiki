@@ -1,7 +1,7 @@
 Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki pages for version-specific changes. From time to time we will delete older entries. Entry order is last date first.
 
 # 2018-03-22 Add Wheel Generation
-Windows wheels have been available for quite some time. Starting today, we are also offering [wheels](https://github.com/rk700/PyMuPDF/releases) for Mac OS and Linux, that cover a range of Python versions. We are using [Travis CI](https://travis-ci.org/) for this purpose.
+Windows wheels have been available for quite some time. Starting today, we are also offering [wheels](https://github.com/rk700/PyMuPDF/releases) for Mac OS and Linux, that cover a hopefully wide range of Python versions on these platforms. We are using [Travis CI](https://travis-ci.org/) for this purpose. This is a significant improvement: many thanks to our user @jbarlow83, who contributed this!
 
 
 # 2018-03-01 Remove Useless Returncode Zero
