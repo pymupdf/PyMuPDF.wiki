@@ -8,7 +8,7 @@
 [2015](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
 
 # New Features per Version
-[1.13.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Versions-1.13.0)
+[1.13](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Versions-1.13)
 
 [1.12.2+3](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Versions-1.12.2,-1.12.3)
 
