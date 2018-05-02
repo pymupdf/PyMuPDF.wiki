@@ -1,7 +1,18 @@
 This version is based on MuPDF v1.13.0, which is "primarily a bug fix release".
 
-In PyMuPDF, we are also doing some bug fixes while introducing minor enhancements. There only very minimal changes to the user's API.
+In PyMuPDF, we are also doing some bug fixes, but introducing some enhancements, too.
 
+# New or Changed in v1.13.2
+
+* Providing initial support of **Form PDF** fields:
+    - New document attribute `isFormPDF`: this is `True` if an object `/AcroForm` is found in the PDF
+    - Form fields are special annotations, showing up as `Annotation.type = (19, 'Widget')`. We have added 3 new attributes to the `Annotation` class: `widget_type`, `widget_name`, and `widget_text`. By scanning through a page's annotations, form fields can thus be found, and their type, name and content (for text type widgets only) be inspected. Look at the new demo [check-fields.py](https://github.com/rk700/PyMuPDF/demo/check-fields.py) to see how this works.
+
+# New or Changed in v1.13.1
+
+* Introduced a new option, resp. method for outputting a page's content: `Page.getText('dict')`, resp. `TextPage.extractDICT()` directly return a Python dictionary - behaving exactly like the combined `json.loads(page.getText('json'))`. Thus the deserialization by JSON is obsolete. Furthermore, images from the page are extracted directly in their binary format - **not base64-encoded**, making obsolete this extra step also. As part of this, image blocks in the dictionary now contain the key `"ext"`, whose value is a suitable file extension for the image. The key `"imgtype"` has been deleted - it was informational only and had no relation to the actual image format.
+
+# New or Changed in v1.13.0
 * `Document` construction is now more flexible: the new `filetype` parameter allows setting the document type. If specified, any extension in the filename will be ignored. More completely addresses issue #156. As part of this, the documentation has been reworked.
 
 * Changes to `Pixmap` constructors:
