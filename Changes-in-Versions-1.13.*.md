@@ -6,7 +6,7 @@ In PyMuPDF, we are also doing some bug fixes, but introducing some enhancements,
 
 * Providing initial support of **Form PDF** fields:
     - New document attribute `isFormPDF`: this is `True` if an object `/AcroForm` is found in the PDF
-    - Form fields are special annotations, showing up as `Annotation.type = (19, 'Widget')`. We have added 3 new attributes to the `Annotation` class: `widget_type`, `widget_name`, and `widget_text`. By scanning through a page's annotations, form fields can thus be found, and their type, name and content (for text type widgets only) be inspected. Look at the new demo [check-fields.py](https://github.com/rk700/PyMuPDF/demo/check-fields.py) to see how this works.
+    - Form fields are special annotations, showing up as `Annotation.type = (19, 'Widget')`. We have added 3 new attributes to the `Annotation` class: `widget_type`, `widget_name`, and `widget_text`. By scanning through a page's annotations, form fields can thus be found, and their type, name and content (for text type widgets only) be inspected. Look at the new demo [check-fields.py](https://github.com/rk700/PyMuPDF/blob/master/demo/check-fields.py) to see how this works.
 
 # New or Changed in v1.13.1
 
