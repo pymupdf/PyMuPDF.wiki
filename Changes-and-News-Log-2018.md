@@ -1,7 +1,9 @@
 Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki pages for version-specific changes. From time to time we will delete older entries. Entry order is last date first.
 
 
-
+# 2018-05-02 New Features: Filetype Flexibility and PDF Fields
+* An additional parameter in document creation (i.e. open) allows enforcing the filetype
+* PDF form fields can now be displayed: detect a form PDF and show field type, names and content.
 
 
 # 2018-04-23 Published PyMuPDF v1.13.0
