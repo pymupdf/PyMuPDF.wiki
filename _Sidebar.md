@@ -32,6 +32,7 @@
 
 # Recipies
 [How to show PDF Form Fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Show-Form-PDF-Fields)
+
 [How to work with Vector Images](https://github.com/rk700/PyMuPDF/wiki/Vector-Image-Support)
 
 [How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
