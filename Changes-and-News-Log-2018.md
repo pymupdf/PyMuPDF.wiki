@@ -1,14 +1,14 @@
 Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki pages for version-specific changes. From time to time we will delete older entries. Entry order is last date first.
 
+# 2018-05-03 Conversion to PDF
+In v1.13.3 the new `Document.convertToPDF()` method allows creating a PDF version of the current document. Any MuPDF supported document type is possible. The method's output is a `bytes` object as with the `Document.write()` method. This memory can then be used to create a new PDF document, written out to disk, etc. Can be an attractive way to convert XPS / EPUB documents or SVG and raster images to PDF.
 
 # 2018-05-02 New Features: Filetype Flexibility and PDF Fields
 * An additional parameter in document creation (i.e. open) allows enforcing the filetype
 * PDF form fields can now be displayed: detect a form PDF and show field type, names and content.
 
-
 # 2018-04-23 Published PyMuPDF v1.13.0
 This a release with minor enhancements and several bug fixes. As per this writing, Windows and Linux wheels have been successfully created. Mac OSX generation is still having some issues setting up the Travis environment.
-
 
 # 2018-03-22 Add Wheel Generation
 Windows wheels have been available for quite some time. Starting today, we are also offering [wheels](https://github.com/rk700/PyMuPDF/releases) for Mac OS and Linux, that cover a hopefully wide range of Python versions on these platforms. We are using [Travis CI](https://travis-ci.org/) for this purpose. This is a significant improvement: many thanks to our user @jbarlow83, who contributed this! Please read [this](https://github.com/rk700/PyMuPDF/wiki/Python-Wheels) for more background.
