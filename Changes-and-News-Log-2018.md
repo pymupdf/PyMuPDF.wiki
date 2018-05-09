@@ -1,7 +1,7 @@
 Here we maintain a log of improvements and other general news. Each entry will receive the date and a short description as a headline, followed by some explanatory text. Please also have a look at the Wiki pages for version-specific changes. From time to time we will delete older entries. Entry order is last date first.
 
 # 2018-05-03 Conversion to PDF
-In v1.13.3 the new `Document.convertToPDF()` method allows creating a PDF version of the current document. Any MuPDF supported document type is possible. The method's output is a `bytes` object as with the `Document.write()` method. This memory can then be used to create a new PDF document, written out to disk, etc. Can be an attractive way to convert XPS / EPUB documents or SVG and raster images to PDF.
+In v1.13.3 the new `Document.convertToPDF()` method allows creating a PDF version of the current document. Any MuPDF supported document type is possible. The method's output is a `bytes` object. This memory area can then be used to create a new PDF document, be written out to disk, etc. Can be an attractive way to convert XPS, EPUB, CBZ, FB2 documents or SVG and raster images to PDF.
 
 # 2018-05-02 New Features: Filetype Flexibility and PDF Fields
 * An additional parameter in document creation (i.e. open) allows enforcing the filetype
