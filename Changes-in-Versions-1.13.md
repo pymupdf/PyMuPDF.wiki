@@ -2,8 +2,11 @@ This version is based on MuPDF v1.13.0, which is "primarily a bug fix release".
 
 In PyMuPDF, we are also doing some bug fixes, but introducing some enhancements, too.
 
+# Changes in v1.13.4
+* Method `convertToPDF()` now allows selecting page ranges for the conversion. Trying to convert a document which is already PDF leads to an exception.
+
 # Changes in v1.13.3
-* New `Document` method `convertToPDF()` converts **any MuPDF-supported document** to a PDF file in memory - much like the `write()` method does. This area (a `bytes` object) can be used to create a PDF document or directly be saved to disk as required. While this feature works very well for image and XPS files, SVG vector images do have some gaps or issues. Nevertheless: If you look for a good XPS-to-PDF conversion tool, consider this method. We are still experimenting with other document types (HTML). Technically it is a port of the MuPDF CLI `mutool convert -o output.pdf some.file` to Python. 
+* New `Document` method `convertToPDF()` converts **any MuPDF-supported document** to a PDF file in memory - much like the `write()` method does. This area (a `bytes` object) can be used to create a PDF document or directly be saved to disk as required. While this feature works very well for image and XPS files, SVG vector images do have some gaps or issues. Nevertheless: If you look for a good XPS-to-PDF conversion tool (or CBZ, FB2, EPUB ...), consider this method. Technically it is a port of the MuPDF CLI `mutool convert -o output.pdf some.file`. 
 
 # Changes in v1.13.2
 * Providing initial support of **Form PDF** fields:
