@@ -7,7 +7,7 @@ The result is a Python `bytes` object. Open it as a new PyMuPDF PDF document, or
 
 # How well does it work?
 * Image files (like PNG, JPEG, BMP, etc.) are fully supported in excellent quality when opened as documents.
-* XPS, EPUB, CBZ files work very well, too. Other types like FB2 have not been tested yet. The resulting PDF will **not contain** the original's metadata, bookmarks and links. However, most of this information can be recovered by using PyMuPDF's features for the resulting PDF. See demo script [xps-converter.py](https://github.com/rk700/PyMuPDF/blob/master/demo/xps-converter.py).
+* XPS, EPUB, CBZ files work very well, too. Other types like FB2 have not been tested yet. The resulting PDF will **not contain** the original's metadata, bookmarks and links. However, most of this information can be recovered by using PyMuPDF's features for the resulting PDF. See demo script [xps-converter.py](https://github.com/rk700/PyMuPDF/blob/master/demo/XPS-converter.py).
 * SVG images do also work, but as per today there are gaps and inconsistencies for some files.
 
 # Typical use cases
