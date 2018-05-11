@@ -6,7 +6,7 @@ This works using method `Document.convertToPDF(from_page=0, to_page=-1, rotation
 The result is a Python `bytes` object. Open it as a new PyMuPDF PDF document, or save it to disk using the ".pdf" file extension.
 
 # How well does it work?
-* Image files (like PNG, JPEG, BMP, etc.) are fully supported in excellent quality when opened as documents.
+* You can open any image file as a document and convert it to a 1-page PDF with this method. Except for transparency, PNG, JPEG, BMP, etc. are fully supported in excellent quality. If you need a transparent image (e.g. as a watermark), you should still use `Page.insertImage()`.
 * XPS, EPUB, CBZ files work very well, too. Other types like FB2 have not been tested yet. The resulting PDF will **not contain** the original's metadata, bookmarks and links. However, most of this information can be recovered by using PyMuPDF's features for the resulting PDF. See demo script [xps-converter.py](https://github.com/rk700/PyMuPDF/blob/master/demo/XPS-converter.py).
 * SVG images do also work, but as per today there are gaps and inconsistencies for some files.
 
