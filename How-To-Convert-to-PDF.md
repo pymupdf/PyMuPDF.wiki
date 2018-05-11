@@ -1,5 +1,5 @@
 # Convert arbitrary documents to PDF
-A new feature introduced with PyMuPDF v1.13.3 is conversion of arbitrary documents to PDF.
+A new feature introduced with PyMuPDF v1.13.3 and extended in v1.13.4, is conversion of arbitrary documents to PDF.
 
 This works using method `Document.convertToPDF(from_page=0, to_page=-1, rotation=0)`. The parameters control the input page range and sequence, and page rotation. If `from_page > to_page` page sequence is reversed. Default parameters will convert the complete document.
 
@@ -7,7 +7,7 @@ The result is a Python `bytes` object. Open it as a new PyMuPDF PDF document, or
 
 # How well does it work?
 * Image files (like PNG, JPEG, BMP, etc.) are fully supported in excellent quality when opened as documents.
-* XPS, EPUB, CBZ files work very well, too. Other types like FB2 have not been tested yet. The resulting PDF will **not contain** the original's metadata, bookmarks and links. However, most of this information can be recovered by using PyMuPDF's features on the resulting PDF. See demo script [xps-converter.py](https://github.com/rk700/PyMuPDF/blob/master/demo/XPS-converter.py).
+* XPS, EPUB, CBZ files work very well, too. Other types like FB2 have not been tested yet. The resulting PDF will **not contain** the original's metadata, bookmarks and links. However, most of this information can be recovered by using PyMuPDF's features for the resulting PDF. See demo script [xps-converter.py](https://github.com/rk700/PyMuPDF/blob/master/demo/xps-converter.py).
 * SVG images do also work, but as per today there are gaps and inconsistencies for some files.
 
 # Typical use cases
