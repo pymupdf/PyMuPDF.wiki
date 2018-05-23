@@ -6,6 +6,8 @@ In PyMuPDF, we have introduced the following changes and new feature.
 * New low-level method `Page._setContent(xref)` defines an object given by its xref to serve as the ``/Contents`` object of the page. This is a fast and efficient way to combine several such objects without using the more resource consuming cleaning functions.
 * Changed and extended PDF form field support: the attribute `Annot.widget_text` has been **renamed** to `Annot.widget_value`. Values of all form field types (except signatures) are now supported. A new attribute `Annot.widget_choices` contains the possible values of listboxes or comboboxes. All these attributes now show `None` if no value is present.
 
+Have a look at demo script [list-fields.py](https://github.com/rk700/PyMuPDF/blob/master/demo/list-fields.py).
+
 
 # Changes in v1.13.4
 * Method `convertToPDF()` now allows selecting page ranges for the conversion. Pages can also be rotated and the page sequence can be reversed. Trying to convert a document which is already PDF leads to an exception.
