@@ -1,9 +1,14 @@
 This version is based on MuPDF v1.13.0, which is "primarily a bug fix release".
 
-In PyMuPDF, we are also doing some bug fixes, but introducing some enhancements, too.
+In PyMuPDF, we have introduced the following changes and new feature.
+
+# Changes in v1.13.5
+* New low-level method `Page._setContent(xref)` defines an object given by its xref to serve as the ``/Contents`` object of the page. This is a fast and efficient way to combine several such objects without using the more resource consuming cleaning functions.
+* Changed and extended PDF form field support: the attribute `Annot.widget_text` has been **renamed** to `Annot.widget_value`. Values of all form field types (except signatures) are now supported. A new attribute `Annot.widget_choices` contains the possible values of listboxes or comboboxes. All these attributes now show `None` if no value is present.
+
 
 # Changes in v1.13.4
-* Method `convertToPDF()` now allows selecting page ranges for the conversion. Trying to convert a document which is already PDF leads to an exception.
+* Method `convertToPDF()` now allows selecting page ranges for the conversion. Pages can also be rotated and the page sequence can be reversed. Trying to convert a document which is already PDF leads to an exception.
 
 # Changes in v1.13.3
 * New `Document` method `convertToPDF()` converts **any MuPDF-supported document** to a PDF file in memory - much like the `write()` method does. This area (a `bytes` object) can be used to create a PDF document or directly be saved to disk as required. While this feature works very well for image and XPS files, SVG vector images do have some gaps or issues. Nevertheless: If you look for a good XPS-to-PDF conversion tool (or CBZ, FB2, EPUB ...), consider this method. Technically it is a port of the MuPDF CLI `mutool convert -o output.pdf some.file`. 
