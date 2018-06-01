@@ -25,5 +25,5 @@ There is another [image extractor](https://github.com/rk700/PyMuPDF/blob/master/
 
 Yet other ways to do this type of thing include
 
-* extract images from pages of any document type using `Page.getText("dict")`: [extract-img4.py](https://github.com/rk700/PyMuPDF/blob/master/demo/extract-img4.py)
+* extract images from **any document type** (not just PDF) using `Page.getText("dict")`: [extract-img4.py](https://github.com/rk700/PyMuPDF/blob/master/demo/extract-img4.py)
 * extract images from PDF documents respecting their original image format (i.e. `tiff`, `jpeg`, `bmp`, etc.): [extract-img3.py](https://github.com/rk700/PyMuPDF/blob/master/demo/extract-img3.py)
