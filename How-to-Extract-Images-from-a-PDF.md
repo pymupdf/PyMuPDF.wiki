@@ -22,3 +22,8 @@ A more advanced version of the script is also contained in the [demo](https://gi
 2. If images are referenced by multiple pages, they will of course be extracted more than once. Use `hashlib` to check if a pixmap has already been written (e.g. via the MD5 code of `pix.samples`).
 
 There is another [image extractor](https://github.com/rk700/PyMuPDF/blob/master/demo/extract-img2.py) in the demo directory, which scans all PDF objects (ignoring pages). It will extract images only once and recover from many PDF structure problems. It also contains logic to skip "insignificant" images (like being too small, or just unicolor, etc.).
+
+Yet other ways to do this type of thing include
+
+* extract images from pages of any document type using `Page.getText("dict")`: [extract-img4.py](https://github.com/rk700/PyMuPDF/blob/master/demo/extract-img4.py)
+* extract images from PDF documents respecting their original image format (i.e. `tiff`, `jpeg`, `bmp`, etc.): [extract-img3.py](https://github.com/rk700/PyMuPDF/blob/master/demo/extract-img3.py)
