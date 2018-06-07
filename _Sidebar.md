@@ -31,6 +31,8 @@
 [1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
 
 # Recipies
+[How to add annotations](https://github.com/rk700/PyMuPDF/wiki/How-to-Add-Annotations)
+
 [How to convert to PDF](https://github.com/rk700/PyMuPDF/wiki/How-To-Convert-to-PDF)
 
 [How to show PDF Form Fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Show-Form-PDF-Fields)
