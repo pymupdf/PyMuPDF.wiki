@@ -1,1 +1,1 @@
-This page does not exist.
+See [here](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
