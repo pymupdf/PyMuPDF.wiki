@@ -1,6 +1,11 @@
 This version is based on MuPDF v1.13.0, which is "primarily a bug fix release".
 
-In PyMuPDF, we have introduced the following changes and new feature.
+In PyMuPDF, we have introduced the following changes and new features.
+
+# Changes up to and including v1.13.11
+* **Added** a new class `Widget`, which covers the special functionality of widget annotations (form fields)
+* **Added** functions to add new annotations, including PDF form fields. The supported annotation types include rectangle, circle, sticky note, free text, highlight, underline, strike-out, line, polyline, polygon and widget annotations. We currently have no plans to support stamp annotations, but file attachments, and may be ink annotations may follow in the near future.
+* **Fixed** several issues in patch versions v1.13.6 through v1.13.10
 
 # Changes in v1.13.5
 * New low-level method `Page._setContent(xref)` defines an object given by its xref to serve as the ``/Contents`` object of the page. This is a fast and efficient way to combine several such objects without using the more resource consuming cleaning functions.
