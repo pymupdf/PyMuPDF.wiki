@@ -26,7 +26,7 @@ Demo script [widgettest.py](https://github.com/rk700/PyMuPDF/blob/master/demo/wi
 
 * To change an **existing** widget, use code like so:
 
-´´´python
+```python
 
 annot = ...                            # widget annotation
 widget = annot.widget                  # get widget properties
