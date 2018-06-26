@@ -21,8 +21,10 @@ annot = page.addWidget(widget)         # add the widget
 ...
 doc.save(..., clean = True)            # use the clean option!
 ```
-Demo script [widgettest.py](https://github.com/rk700/PyMuPDF/blob/master/demo/widgettest.py) creates a new PDF page with 5 different form fields. After using a suitable viewer software to fill out this form, the result looks like this:
-[widgettest.pdf](https://github.com/rk700/PyMuPDF/blob/master/demo/widgettest.pdf)
+Demo script [widgettest.py](https://github.com/rk700/PyMuPDF/blob/master/demo/widgettest.py) creates a new PDF page with 5 different form fields. The result looks like this:
+[widgettest.pdf](https://github.com/rk700/PyMuPDF/blob/master/demo/widgettest.pdf).
+
+Note: not all PDF viewers behave exactly equal when displaying the PDF. For example, the checkbox may not be shown correctly with its tickmark in some cases.
 
 * To change an **existing** widget, use code like so:
 
