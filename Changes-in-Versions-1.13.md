@@ -2,6 +2,25 @@ This version is based on MuPDF v1.13.0, which is "primarily a bug fix release".
 
 In PyMuPDF, we have introduced the following changes and new features.
 
+# Changes in Version 1.13.13
+This patch version contains several improvements for embedded files and file attachment annotations.
+
+* **Added** `Document.embeddedFileUpd` which allows changing **file content and metadata** of an embedded file. It supersedes the old method `Document.embeddedFileSetInfo` (which will be deleted in a future version). Content is automatically compressed and metadata may be unicode.
+* **Changed** `Document.embeddedFileAdd` to now automatically compress file content. Accompanying metadata can now be unicode (had to be ASCII in the past).
+* **Changed** `Document.embeddedFileDel` to now automatically delete **all entries** having the supplied identifying name. The return code is now an integer count of the removed entries (was ``None`` previously).
+* **Changed** embedded file methods to now also accept or show the PDF unicode filename as additional parameter ``ufilename``.
+* **Added** `Page.addFileAnnot` which adds a new file attachment annotation.
+* **Changed** `Annot.fileUpd` (file attachment annot) to now also accept the PDF unicode ``ufilename`` parameter. The description parameter ``desc`` correctly works with unicode. Furthermore, **all** parameters are optional, so metadata may be changed without also replacing the file content.
+* **Changed** `Annot.fileInfo` (file attachment annot) to now also show the PDF unicode filename as parameter ``ufilename``.
+* **Fixed** issue #180 ("page.getText(output='dict') return invalid bbox") to now also work for vertical text.
+* **Fixed** issue #185 ("Can't render the annotations created by PyMuPDF"). The issue's cause was the minimalistic MuPDF approach when creating annotations. Several annotation types have no ``/AP`` ("appearance") object when created by MuPDF functions. MuPDF, SumatraPDF and hence also PyMuPDF cannot render annotations without such an object. This fix now ensures, that an appearance object is always created together with the annotation itself. We still do not support line end styles.
+
+# Changes in Version 1.13.12
+* **Fixed** issue #180 ("page.getText(output='dict') return invalid bbox"). Note that this is a circumvention of an MuPDF error, which generates zero-height character rectangles in some cases. When this happens, this fix ensures a bbox height of at least fontsize.
+* **Changed** for ListBox and ComboBox widgets, the attribute list of selectable values has been renamed to `Widget.choice_values`.
+* **Changed** when adding widgets, any missing of the :ref:`Base-14-Fonts` is automatically added to the PDF. Widget text fonts can now also be chosen from existing widget fonts. Any specified field values are now honored and lead to a field with a preset value.
+* **Added** `Annot.updateWidget` which allows changing existing form fields - including the field value.
+
 # Changes up to and including v1.13.11
 * **Added** a new class `Widget`, which covers the special functionality of widget annotations (form fields)
 * **Added** functions to add new annotations, including PDF form fields. The supported annotation types include rectangle, circle, sticky note, free text, highlight, underline, strike-out, line, polyline, polygon and widget annotations. We currently have no plans to support stamp annotations, but file attachments, and may be ink annotations may follow in the near future.
