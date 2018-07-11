@@ -1,7 +1,9 @@
 # Convert arbitrary documents to PDF
 A new feature introduced with PyMuPDF v1.13.3 and extended in v1.13.4, is conversion of arbitrary documents to PDF.
 
-This works using method `Document.convertToPDF(from_page=0, to_page=-1, rotation=0)`. The parameters control the input page range and sequence, and page rotation. If `from_page > to_page >= 0` page sequence is reversed. Default parameters will convert the complete document.
+This works using method `Document.convertToPDF(from_page=0, to_page=-1, rotation=0)`. The parameters control the input page range and sequence, and page rotation.
+
+If `from_page > to_page >= 0`, page sequence is reversed. Default parameters will convert the complete document.
 
 The result is a Python `bytes` object. Open it as a new PyMuPDF PDF document, or save it to disk using the ".pdf" file extension.
 
