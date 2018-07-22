@@ -6,7 +6,7 @@ Here is the rectangle we want to extract:
 
 -------------------------------------------
 
-![page](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/textboxtract.png)
+![](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/textboxtract.png)
 
 -------------------------------------------
 
