@@ -1,6 +1,8 @@
 An often asked question is: **"How can I extract the text within a given rectangle?"**.
 
-Here we show an example for how this can be done with PyMuPDF. Please note, that this recipy works for **any document type** supported by PyMuPDF - not only PDF.
+Here we show an example for how this can be done with PyMuPDF.
+
+Please note, that this recipy works for **any document type** supported by PyMuPDF - not only PDF.
 
 Here is the rectangle we want to extract:
 
@@ -10,9 +12,9 @@ Here is the rectangle we want to extract:
 
 -------------------------------------------
 
-Obviously, we are cutting right through several words. Because we only fully include or exclude words (do not include parts of a word), we have to make a decision. This [generic script](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/textboxtract.py) demonstrates **two separate** extractions cases:
+Obviously, we are cutting right through several words. Because we only fully include or exclude words (do not include parts of a word), we have to make a decision. This [generic script](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/textboxtract.py) demonstrates **two separate** extraction options:
 
-Case 1 only extracts text for words fully contained in the given rectangle and delivers this:
+**Option 1** only extracts text for words fully contained in the given rectangle and delivers this:
 
 ```
 Select the words strictly contained in rectangle
@@ -27,7 +29,7 @@ das Ereignis »lunare Katastrophe«. Später
 die Bezeichnung Großes Bombardement durch.
 ```
 
-Case 2 is more forgiving and also includes those words, that have a none-empty intersection with the rectangle. It's output is this:
+**Option 2** is more forgiving and also includes those words, that have a none-empty intersection with the rectangle. It's output is this:
 
 ```
 Select the words intersecting the rectangle
