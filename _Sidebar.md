@@ -1,4 +1,4 @@
-# Recipies
+# Recipes
 [How to suppress annots in Pixmaps](https://github.com/rk700/PyMuPDF/wiki/How-to-suppress-annotations-in-Pixmaps)
 
 [How to extract text in rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
