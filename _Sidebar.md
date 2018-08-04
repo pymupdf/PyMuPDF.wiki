@@ -1,7 +1,7 @@
 # Recipes
 [How to suppress annots in Pixmaps](https://github.com/rk700/PyMuPDF/wiki/How-to-suppress-annotations-in-Pixmaps)
 
-[How to extract text in rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
+[How to extract text inside rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
 
 [How to add PDF form fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Add-Form-Fields)
 
@@ -15,19 +15,19 @@
 
 [How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
 
-[How to Create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Make-your-own-PDF-Shape)
+[How to create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Make-your-own-PDF-Shape)
 
-[How to Insert Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
+[How to add Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
 
-[How to Extract Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
+[How to extract Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
-[How to Extract Fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
+[How to extract Fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
 
-[How to Rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
+[How to rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
 
-[How to Join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
+[How to join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
 
-[How to Embed Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
+[How to embed Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
 
