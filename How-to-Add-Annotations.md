@@ -14,4 +14,4 @@ Note, how "FreeText" converts general unicode to ascii, whereas sticky note is c
 
 PyMuPDF now also fully supports setting the opacity of annotation types 'Line', 'Circle', 'Square', 'Polygon', and 'PolyLine'. Here is an example of three overlapping 'Circle' annotations with their opacity set to 0.5 (50%):
 
-[opacity](https://github.com/JorjMcKie/PyMuPDF-Optional-Material/blob/master/docs/img-opacity.png)
+![opacity](https://github.com/JorjMcKie/PyMuPDF-Optional-Material/blob/master/docs/img-opacity.png)
