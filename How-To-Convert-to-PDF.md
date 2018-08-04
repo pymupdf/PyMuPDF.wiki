@@ -8,7 +8,7 @@ If `from_page > to_page >= 0`, page sequence is reversed. Default parameters wil
 The result is a Python `bytes` object. Open it as a new PyMuPDF PDF document, or save it to disk using the ".pdf" file extension.
 
 # How well does it work?
-* Image files are fully supported.
+* Image files (raster) are fully supported.
 * XPS, EPUB, CBZ files work very well, too. Other types like FB2 should also work. See demo script [xps-converter.py](https://github.com/rk700/PyMuPDF/blob/master/demo/XPS-converter.py).
 * SVG images do also work (inaccuracies in some cases).
 
