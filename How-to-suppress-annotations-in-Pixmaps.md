@@ -1,4 +1,4 @@
-Ever wanted to create a pixmap from your PDF page without also showing the annotations on it?
+Ever wanted to create a pixmap from your PDF page **without** also showing the annotations on it?
 
 This little script does exactly that (taken from [utilities](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/show-no-annots.py)).
 
