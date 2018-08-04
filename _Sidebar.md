@@ -9,41 +9,41 @@
 
 [How to convert to PDF](https://github.com/rk700/PyMuPDF/wiki/How-To-Convert-to-PDF)
 
-[How to show PDF Form Fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Show-Form-PDF-Fields)
+[How to show PDF Form fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Show-Form-PDF-Fields)
 
-[How to work with Vector Images](https://github.com/rk700/PyMuPDF/wiki/Vector-Image-Support)
+[How to work with vector images](https://github.com/rk700/PyMuPDF/wiki/Vector-Image-Support)
 
-[How to Create Simple Graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
+[How to create simple graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
 
 [How to create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Make-your-own-PDF-Shape)
 
-[How to add Pages, Images, Text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
+[How to add pages, images, text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
 
-[How to extract Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
+[How to extract images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
-[How to extract Fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
+[How to extract fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
 
-[How to rearrange Pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
+[How to rearrange pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
 
 [How to join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
 
-[How to embed Files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
+[How to embed files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
 [PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
 
-[Algebra with Geometry Objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
+[Algebra with geometry objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
 
-[Rectangle Inclusion & Intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
+[Rectangle inclusion & intersection](https://github.com/rk700/PyMuPDF/wiki/How-to-Check-if-Rectangles-are-Disjoint)
 
-[Hyperlink Maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
+[Hyperlink maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
 
-[Page Rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
+[Page rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
 
-[Visual Table Extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
+[Visual table extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
 
-[Incremental Saves](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves)
+[Incremental saves](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves)
 
-[Metadata & Bookmark Maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-setMetadata()-and-setToC())
+[Metadata & bookmark maintenance](https://github.com/rk700/PyMuPDF/wiki/Using-setMetadata()-and-setToC())
 
 [Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
 
