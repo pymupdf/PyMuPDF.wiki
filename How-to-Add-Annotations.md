@@ -10,6 +10,4 @@ Demoscript [new-annots.py](https://github.com/rk700/PyMuPDF/blob/master/demo/new
 
 Note, how "FreeText" converts general unicode to ascii, whereas sticky note is capable of fully accepting that same text.
 
-"FreeText" annotations by the books also support a "callout" variant, with an arrow pointing to some place. This is currently not supported, but may be implemented in a future version.
-
-By the books, all annotations with "open-ended" lines allow adding line end symbols (like arrows, little squares, circles, etc.). This pertains to 'FreeText CallOut', 'Line' and 'PolyLine' annotations. We are currently not supporting this. Because of the considerable effort, there is no prediction if or when this may be implemented.
+"FreeText" annotations, by the PDF books also support a **"callout"** variant, with an arrow pointing to some place. This is currently not supported by us, but may be implemented in a future version.
