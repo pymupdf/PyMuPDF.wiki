@@ -29,7 +29,7 @@
 
 [How to embed files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
-[PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
+[How To: GUI PDF display](https://github.com/rk700/PyMuPDF/wiki/Demo:-GUI-script-to-display-a-PDF-using-wxPython-or-Tkinter)
 
 [Algebra with geometry objects](https://github.com/rk700/PyMuPDF/wiki/Algebra-with-Matrices,-Rectangles-and-Points)
 
