@@ -14,6 +14,6 @@ This [GUI script](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/doc
 
 It also requires a Python version 3.x.
 
-The script features Next / Previous / First / Last buttons and - for demonstration purposes - also has some buttons to zoom into quarter pages of the display
+The script features direct jumping to pages, Next / Previous buttons and - for demonstration purposes - also has some buttons to zoom into quarter pages of the display
 
 ![doc-browser.py](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/doc-browser.jpg)
