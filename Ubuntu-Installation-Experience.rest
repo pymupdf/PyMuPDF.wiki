@@ -1,14 +1,13 @@
-Updated: 10Feb2018
+Updated: 14Nov2018
 ------------------
-MuPDF 1.12.0, PyMuPDF 1.12.2
+MuPDF 1.14.0, PyMuPDF 1.14.0
 
 Instructions
 ------------
 This is a list of steps that should lead to a successfully installed PyMuPDF.
-It has been tested on Ubuntu 16.04, 16.10, and 17.10 with Python 3.6, but it should work with other version combinations, too.
 
-* Get the MuPDF source from the site ``wget https://mupdf.com/downloads/mupdf-1.12.0-source.tar.gz`` (latest version as of writing. Others available here: https://mupdf.com/downloads/archive/).
-* MuPDF also has a repository on GitHub. This, however, is the latest **development version**! Do **not** use it: it may not be compatible with PyMuPDF.
+* Get the MuPDF source from the site ``wget https://mupdf.com/downloads/archive/mupdf-1.14.0-source.tar.gz`` and decompress it (latest version as of writing. Others available here: https://mupdf.com/downloads/archive/).
+* MuPDF also has a repository on GitHub. This, however, is the latest **development version**! Do **not** use it: it is probably not be compatible with the current PyMuPDF.
 * Set environment variables: ``export CFLAGS="-fPIC"`` (on CentOS 5, ``export CFLAGS="-fPIC -std=gnu99"`` to resolve errors about missing a definition for ``NAN`` symbol in the ``thirdparty/mujs`` folder).
 * Run the initial make: ``make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local``
 * If no issues occur install: ``make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local install``
@@ -25,7 +24,7 @@ Here is the resp. code snippet:
     libraries=['mupdf',
                 #'crypto', #openssl is required by mupdf on archlinux
                 #'jbig2dec', 'openjp2', 'jpeg', 'freetype',
-               'mupdfthird',
+               'mupdf-third', # the '-' is new in v1.14.0
               ], # the libraries to link with
     ...
 
