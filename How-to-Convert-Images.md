@@ -48,8 +48,6 @@ from PIL import Image
 import fitz
 
 pix = fitz.Pixmap(...)
-if pix.alpha:                 # this has transparency bytes!
-    pix = fitz.Pixmap(pix, 0) # we must strip transparency channel for JPEG
 img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
 img.save("output.jpg", "JPEG")
 ```
