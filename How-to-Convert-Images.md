@@ -23,7 +23,7 @@ The general scheme is as simple as follows:
 import fitz
 # ...
 pix = fitz.Pixmap("input.xxx")      # input.xxx: a file in any of the supported input formats
-pix.writeImage("output.yyy", "yyy") # yyy is any of the supported output formats
+pix.writeImage("output.yyy")        # yyy is any of the supported output formats
 ```
 
 Remarks
@@ -31,6 +31,7 @@ Remarks
 1. The argument of ``fitz.Pixmap(arg)`` can be a file or a bytes object containing a file image
 2. Instead of creating an output file like above, you can also create a bytes object via ``pix.getImageData("yyy")`` and pass this around.
 3. As a matter of course, input and output formats must be compatible in terms of colorspaces and transparency. The ``Pixmap`` class has batteries included for cases, where this is not so.
+4. Since v1.14.6, `pix.writeImage()` no longer requires an extra format parameter: the format is inferred from the filename's extension.
 
 Example: Convert JPEG to Photoshop
 --------------------------------------------
