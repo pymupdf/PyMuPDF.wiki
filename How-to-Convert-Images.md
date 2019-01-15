@@ -39,7 +39,7 @@ Example: Convert JPEG to Photoshop
 import fitz
 
 pix = fitz.Pixmap("myfamily.jpg")
-pix.writeImage("myfamily.psd", "psd")
+pix.writeImage("myfamily.psd")
 ```
 
 Example: Output JPEG via PIL/Pillow
