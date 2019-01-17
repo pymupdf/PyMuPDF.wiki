@@ -39,8 +39,6 @@
 
 [Hyperlink maintenance](https://github.com/rk700/PyMuPDF/wiki/How-to-Maintain-PDF-Links)
 
-[Page rotation](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs-(v1.9.2))
-
 [Visual table extraction](https://github.com/rk700/PyMuPDF/wiki/Extracting-Tables-from-Documents-(GUI))
 
 [Incremental saves](https://github.com/rk700/PyMuPDF/wiki/Using-Incremental-Saves)
