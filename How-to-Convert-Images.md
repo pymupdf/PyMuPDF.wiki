@@ -5,6 +5,7 @@ Just as a feature among others, dealing with images using PyMuPDF is easy. It ma
 | JPEG | - | Joint Photographic Experts Group |
 | BMP | - | Windows Bitmap |
 | JXR | - | JPEG Extended Range |
+| JPX | - | JPEG 2000 |
 | GIF | - | Graphics Interchange Format |
 | TIFF | - | Tagged Image File Format |
 | PNG | PNG | Portable Network Graphics |
