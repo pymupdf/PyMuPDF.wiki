@@ -34,9 +34,9 @@ DOC3 = fitz.open()
 
 page = DOC3.newPage(width=DOC1[0].rect.width, 
                     height=DOC1[0].rect.height + DOC2[0].rect.height)
-page.showPDFpage(DOC1[0].rect, DOC1, 0) # insert content of DOC1 page 0 (original rect)
+page.showPDFpage(DOC1[0].rect, DOC1, 0) 
 placerect = fitz.Rect([0,DOC1[0].rect[3],DOC1[0].rect[2],DOC1[0].rect[3]+DOC2[0].rect[3]])
-page.showPDFpage(placerect, DOC2, 0, clip=DOC2[0].rect) # insert content of DOC2, page 1, rect1
+page.showPDFpage(placerect, DOC2, 0, clip=DOC2[0].rect) 
 DOC3.save('E:/我的新文档.pdf', garbage=4, deflate=True)
 
 感谢Jorj McKie 
