@@ -1,7 +1,11 @@
 提取合并多个pdf页面中的子区域，形成一个没有分页符的页面。
-* 输入input：多个pdf的Rect区域 areas in pdf
-* 输出output：一页（只是一页）完整的pdf文档 a page of pdf doc
+
+ 输入input：多个pdf的Rect区域 areas in pdf
+
+ 输出output：一页（只是一页）完整的pdf文档 a page of pdf doc
+
 *******************************
+
 使用的工具及步骤tools and steps：
 1.  使用fitz.open()函数打开pdf
 2. **使用page.searchFor("特征字符串")函数找到特征字符串位置（两个对角定点的坐标），得到需要剪切的位置。如果知道位置这一步可以省略
