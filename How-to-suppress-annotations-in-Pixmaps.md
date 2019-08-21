@@ -1,6 +1,14 @@
 Ever wanted to create a pixmap from your PDF page **without** also showing the annotations on it?
 
-This little script does exactly that (taken from [utilities](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/show-no-annots.py)).
+**Note: This snippet further down is no longer required if you use v1.16.0 or higher.**
+**You can instead directly tell the pixmap method to omit annotations:**
+```python
+pix = page.getPixmap(..., annots=False)
+```
+This obviously is also a lot faster than the following.
+
+
+For **versions earlier than 1.16** use this script (taken from [utilities](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/show-no-annots.py)).
 
 ```python
 import fitz
@@ -20,12 +28,3 @@ pix1.writePNG("with-annots.png")       # save page pixmap
 pix2 = no_annots_pix(src, p1)          # get pixmap w/o annots
 pix2.writePNG("w-o-annots.png")        # save page pixmap
 ```
-Here is an example of the effect:
-
-**Normal Pixmap showing the annotations:**
-
-![](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/with-annots.png)
-
-**Showing the Pixmap without annotations**:
-
-![](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/w-o-annot.png)
