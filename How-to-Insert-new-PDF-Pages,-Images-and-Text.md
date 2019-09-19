@@ -31,6 +31,12 @@ In order to put an identical thumbnail on each page, do this:
 
 Potentially except for the first page, this is a very fast process. On my machine it took 6 seconds to stamp **all the 1'310 pages** of Adobe's PDF Reference Manual with a (relatively small) image.
 
+The method is more flexible than shown here:
+
+* Instead of a ``fitz.Pixmap`` you can also directly use the filename of of the image - _**replace**_ parameter ``pixmap=`` with ``filename=``. Or use an image in memory (as a ``bytes`` or ``io.BytesIO`` object) and use parameter ``stream=`` instead.
+* Rotate the image using ``rotate=deg`` specifying an integer multiple of 90 degrees.
+* The image will be inserted centered, normally fully using at least one of width or height of the rectangle but keeping its aspect ratio. If you specify ``keep-proportion=False``, then the image will fully cover the rectangle area and thus may appear somehow distorted.
+
 ## How to "censor" a PDF
 
 I am not (quite) serious here ... but using this technique you can overlay certain text pieces with images as well:
@@ -69,7 +75,7 @@ If you don't want to use an image file, but just a general color as background, 
             page.drawRect(r, color = pink, fill = pink, overlay = False)
     doc.save(...)
 
-
+Please note, that all these changes **permanently** modify the PDF. They can not be reverted, in contrast to using annotations, which can be deleted again.
 
 # Inserting new Text
 You can insert new text on existing pages. This works similar to creating a new page **together with text**, but adds more flexibility. You can freely position your text pieces, choose different fonts / text sizes / colors for each piece, rotate it (multiples of 90 degrees), etc.
