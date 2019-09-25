@@ -5,6 +5,8 @@
 
 [How to extract text inside rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
 
+[How to extract text in natural reading order](https://github.com/pymupdf/PyMuPDF/wiki/How-to-extract-text-in-natural-reading-order-(upside-down,-left-right))
+
 [How to add PDF form fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Add-Form-Fields)
 
 [How to add annotations](https://github.com/rk700/PyMuPDF/wiki/How-to-Add-Annotations)
