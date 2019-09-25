@@ -18,7 +18,7 @@ for page in pages:
 
   # At this point you already have an ordered list. If you need to 
   # group the content by lines, use groupby with y1 as a key
-  lines = groupby( sorted_words, key = itemgetter( 3 )
+  lines = groupby( sorted_words, key = itemgetter( 3 ) )
 
   # Enjoy!
 ```
