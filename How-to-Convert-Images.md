@@ -14,7 +14,6 @@ Just as a feature among others, dealing with images using PyMuPDF is easy. It ma
 | PBM | PBM | Portable Bitmap |
 | PPM | PPM | Portable Pixmap |
 | PAM | PAM | Portable Arbitrary Map |
-| TGA | TGA | Targa Image File |
 | - | PSD | Adobe Photoshop Document |
 | - | PS | Adobe Postscript |
 
@@ -29,7 +28,7 @@ pix.writeImage("output.yyy")        # yyy is any of the supported output formats
 
 Remarks
 -------
-1. The argument of ``fitz.Pixmap(arg)`` can be a file or a bytes object containing a file image
+1. The argument of ``fitz.Pixmap(arg)`` can be a file or a ``bytes`` or ``io.BytesIO`` object containing a file image
 2. Instead of creating an output file like above, you can also create a bytes object via ``pix.getImageData("yyy")`` and pass this around.
 3. As a matter of course, input and output formats must be compatible in terms of colorspaces and transparency. The ``Pixmap`` class has batteries included for cases, where this is not so.
 4. Since v1.14.6, `pix.writeImage()` no longer requires an extra format parameter: the format is inferred from the filename's extension.
