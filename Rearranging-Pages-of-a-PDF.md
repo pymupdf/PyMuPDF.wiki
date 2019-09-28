@@ -28,6 +28,5 @@ The original PDF content is no longer accessible. But you can discard changes: c
 Save your work using ``doc.save(...)``. Be sure to include the ``garbage=4`` option if you have deleted many pages and want to regain disk space.
 
 # Using Other Methods
-When `select()` is a caliber too big to achieve something simple: Consider using `Document`methods `deletePage()`, `deletePageRange()`, `copyPage()` or `movePage()`. Under the hood, these methods themselves use ``select()``, but offer a more direct, intuitive appraoch when only few pages are concerned.
-
-As a general rule, use `select()` when many pages are involved and / or when some algorithm computes the required pages. Otherwise these single-page-methods may be more appropriate.
+When `select()` is a caliber too big to achieve something simple: Consider using `Document`methods `deletePage()`, `deletePageRange()`, `copyPage()` or `movePage()`. These methods offer a more direct, intuitive approach when only few pages are concerned.
+They are technically implemented in a different, more efficient way.
