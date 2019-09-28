@@ -1,5 +1,6 @@
 You can extract and save all images from a PDF as PNG files on a page-by-page basis with this little script. If an image has a CMYK colorspace, it will be converted to RGB first.
 
+```python
     doc = fitz.open("file.pdf")
     for i in range(len(doc)):
         for img in doc.getPageImageList(i):
@@ -12,6 +13,7 @@ You can extract and save all images from a PDF as PNG files on a page-by-page ba
                 pix1.writePNG("p%s-%s.png" % (i, xref))
                 pix1 = None
             pix = None
+```
 
 This runs very fast: it takes less than **2 seconds** to extract the **180 images** of Adobe's manual on a 4.0 GHz desktop PC. This is a PDF with 1'310 pages, 30+ MB size and 330,000+ PDF objects.
 
