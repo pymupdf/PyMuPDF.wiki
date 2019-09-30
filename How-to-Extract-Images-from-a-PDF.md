@@ -23,6 +23,6 @@ A more advanced version of the script is contained [here](https://github.com/pym
 1. The script relies on the PDF's structural health. It will e.g. not work, if the document's page tree is damaged. There are alternatives for problem PDFs - see below.
 2. If images are referenced by multiple pages, they will of course be extracted more than once. Use the image's xref number (first entry of the items in ``getPageImageList``) to check this.
 
-There is another [image extractor](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imgb.py), which scans all PDF objects (ignoring pages). It will extract images only once and recover from many PDF structure problems. 
+There is another [image extractor](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imgb.py), which scans all PDF objects (ignoring pages). It will recover from many PDF structure problems. 
 
 You may want to read [this](https://pymupdf.readthedocs.io/en/latest/faq/#images) recipes chapter of the documentation to find out more about image handling in PyMuPDF.
