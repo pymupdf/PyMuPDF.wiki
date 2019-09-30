@@ -4,7 +4,7 @@ You can extract and save all images from a PDF as PNG files on a page-by-page ba
     doc = fitz.open("file.pdf")
     for i in range(len(doc)):
         for img in doc.getPageImageList(i):
-            xref = img[0]  # we might check if we handled this xref already ...
+            xref = img[0]  # check if this xref was handled already?
             pix = fitz.Pixmap(doc, xref)
             if pix.n < 5:  # this is GRAY or RGB
                 pix.writePNG("p%s-%s.png" % (i, xref))
