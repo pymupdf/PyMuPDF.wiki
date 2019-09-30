@@ -17,7 +17,7 @@ You can extract and save all images from a PDF as PNG files on a page-by-page ba
 
 This runs very fast: it takes less than **2 seconds** to extract the **180 images** of Adobe's manual on a 4.0 GHz desktop PC. This is a PDF with 1'310 pages, 30+ MB size and 330,000+ PDF objects.
 
-A more advanced version of the script is contained [here](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imga.py). Major differences include support for masked images and respecting the original image format (i.e. "JPEG", "TIFF", etc. as opposed to converting everything to PNG). It also tries to decide about the "worthiness" of the extraction and excludes images which are too small or just decorations, etc.
+Find a more advanced version of the script [here](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imga.py). Major differences include support for masked images and respecting the original image format (i.e. "JPEG", "TIFF", etc. as opposed to converting everything to PNG). It also tries to decide about the "worthiness" of the extraction and excludes images which are too small or just decorations, etc.
 
 ## Notes
 1. The script relies on the PDF's structural health. It will e.g. not work, if the document's page tree is damaged. There are alternatives for problem PDFs - see below.
