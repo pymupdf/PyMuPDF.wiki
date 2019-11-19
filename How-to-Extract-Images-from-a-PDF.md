@@ -1,10 +1,12 @@
-Please note that the following comments are **obsolete since v1.16.8:** PyMuPDF is now a module which can be used as a command. Among other things you can extract images like this:
+Please note that the following comments are **obsolete since v1.16.8:** PyMuPDF is now a module which can be used in the command line. The script [extract-imga.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imga.py) is therefore no longer required.
+
+Among other things you can extract images like this:
 
 ```
 python -m fitz extract input.pdf -images
 ```
 
-It works for fonts in the exact same way. An exisiting folder to receive the results can also be chosen, and you can restrict extractions to desired pages.
+It works for fonts in the exact same way. An existing folder to receive results can also be chosen, and you can restrict extractions to desired pages.
 
 -----------------------
 
