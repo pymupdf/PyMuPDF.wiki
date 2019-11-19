@@ -1,3 +1,13 @@
+Please note that the following comments are **obsolete since v1.16.8:** PyMuPDF is now a module which can be used as a command. Among other things you can extract images like this:
+
+```
+python -m fitz extract input.pdf -images
+```
+
+It works for fonts in the exact same way. An exisiting folder to receive the results can also be chosen, and you can restrict extractions to desired pages.
+
+-----------------------
+
 You can extract and save all images from a PDF as PNG files on a page-by-page basis with this little script. If an image has a CMYK colorspace, it will be converted to RGB first.
 
 ```python
