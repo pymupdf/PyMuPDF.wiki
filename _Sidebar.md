@@ -1,6 +1,10 @@
 # Recipes
 [How to extract images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
+[How to join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
+
+[How to embed files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
+
 [How to Convert Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Convert-Images)
 
 [How to extract text inside rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
@@ -26,10 +30,6 @@
 [How to extract fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
 
 [How to rearrange pages](https://github.com/rk700/PyMuPDF/wiki/Rearranging-Pages-of-a-PDF)
-
-[How to join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
-
-[How to embed files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
 [How To: GUI PDF display](https://github.com/rk700/PyMuPDF/wiki/GUI-scripts-to-display-a-PDF-using-wxPython-or-Tkinter)
 
