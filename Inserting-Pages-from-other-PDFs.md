@@ -1,4 +1,4 @@
-The following recipe is no longer required since **v1.16.8:** PyMuPDF is now a module and thus supports execution vie the commandline. To join arbitrary number of pages from several PDFs execute the following command:
+The recipe below the line is no longer required since **v1.16.8:** PyMuPDF is now a module and thus supports execution vie the commandline. To join arbitrary number of pages from several PDFs execute the following command:
 
 ```
 python -m fitz join -o output.pdf -password <of output> input1 input2 ...
