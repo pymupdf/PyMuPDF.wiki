@@ -7,7 +7,7 @@ The recipe below the line can now be implemented much easier usign the new (v.1.
 * ``python -m fitz embed-extract`` - extract data of a file
 * ``python -m fitz embed-copy`` - copy embedded files between two PDFs
 
-Please see the documentation for details or request help (``-h``) from the command line.
+Please see the documentation for [details](https://pymupdf.readthedocs.io/en/latest/module/) or request help (``-h``) from the command line.
 
 
 -----------------------------------
