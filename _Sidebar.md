@@ -1,4 +1,6 @@
 # Recipes
+[How to extract images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
+
 [How to Convert Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Convert-Images)
 
 [How to extract text inside rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
@@ -20,8 +22,6 @@
 [How to create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Make-your-own-PDF-Shape)
 
 [How to add pages, images, text](https://github.com/rk700/PyMuPDF/wiki/How-to-Insert-new-PDF-Pages,-Images-and-Text)
-
-[How to extract images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
 [How to extract fonts](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Fonts-from-a-PDF)
 
