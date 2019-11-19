@@ -1,4 +1,4 @@
-Please note that the following comments are **obsolete since v1.16.8:** PyMuPDF is now a module which can be used in the command line. The script [extract-imga.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imga.py) is therefore no longer required.
+Please note that comments below the line are **obsolete since v1.16.8:** PyMuPDF is now a module which can be used in the command line. The script [extract-imga.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/extract-imga.py) is therefore no longer required.
 
 Among other things you can extract images like this:
 
