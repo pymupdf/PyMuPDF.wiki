@@ -1,3 +1,26 @@
+The following recipe is no longer required since **v1.16.8:** PyMuPDF is now a module and thus supports execution vie the commandline. To join arbitrary number of pages from several PDFs execute the following command:
+
+```
+python -m fitz join -o output.pdf -password <of output> input1 input2 ...
+```
+
+Specify each input file like so: filename[,password[,pages]].
+
+To join the complete input, just specify the filename with an eventual password comma separated. If you only want **specific pages,** specify them **_1-based,_** either as single integers or as a range "m-n", comma-separated from each other. To specify the last page, you can use the symbolic name "N" (capital N). Numbers / ranges can be in any sequence, non-unique and / or overlapping. If m > n for a range "m-n", then the pages are copied in reversed sequence.
+
+For example consider joining the files
+
+1. _**file1.pdf:**_ all pages, but back to front, no password
+2. _**file2.pdf:**_ last page, first page, password: "secret"
+3. _**file3.pdf:**_ pages 5 to last, no password
+
+specify this and forget the rest of this Wiki:
+```
+python -m fitz join -o output.pdf file1.pdf,,N-1 file2.pdf,secret,N,1 file3.pdf,,5-N
+```
+
+-----------------------------------------------------
+
 # Method insertPDF()
 
 Method `fitz.Document.insertPDF()` allows you to insert page ranges from another PDF document. Usage looks like this:
