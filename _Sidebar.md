@@ -1,8 +1,6 @@
 # Recipes
 [How to Convert Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Convert-Images)
 
-[How to suppress annots in Pixmaps](https://github.com/rk700/PyMuPDF/wiki/How-to-suppress-annotations-in-Pixmaps)
-
 [How to extract text inside rectangles](https://github.com/rk700/PyMuPDF/wiki/How-to-extract-text-from-a-rectangle)
 
 [How to extract text in natural reading order](https://github.com/pymupdf/PyMuPDF/wiki/How-to-extract-text-in-natural-reading-order-(up2down,-left2right))
