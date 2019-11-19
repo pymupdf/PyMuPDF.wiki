@@ -3,7 +3,7 @@
 
 [How to join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
 
-[How to embed files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
+[How to work with PDF embedded files](https://github.com/rk700/PyMuPDF/wiki/Dealing-with-Embedded-Files)
 
 [How to Convert Images](https://github.com/rk700/PyMuPDF/wiki/How-to-Convert-Images)
 
