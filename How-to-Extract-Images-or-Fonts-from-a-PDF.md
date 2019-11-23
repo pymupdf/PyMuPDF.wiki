@@ -6,7 +6,10 @@ Among other things you can extract images like this:
 python -m fitz extract input.pdf -images
 ```
 
-It works for fonts in the exact same way. An existing folder to receive results can also be chosen, and you can restrict extractions to desired pages.
+Like before, this works very fast: runtime mostly depends on the amount of data saved.
+It should take only 1.5 to 2 seconds to scan the 1.310 pages of the Adobe manual and extract all of its 180 images.
+
+It works for **_fonts_** in the exact same way. Fonts and images can be exracted simultaneously. An existing folder to receive the results can also be chosen, and you can restrict extractions to desired pages.
 
 -----------------------
 
