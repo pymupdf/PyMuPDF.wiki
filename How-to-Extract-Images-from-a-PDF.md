@@ -1,0 +1,1 @@
+How to Extract Images from a PDF
