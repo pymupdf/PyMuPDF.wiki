@@ -8,11 +8,11 @@ Here is the rectangle we want to extract:
 
 -------------------------------------------
 
-![](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/textboxtract.png)
+![](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/examples/textboxtract.png)
 
 -------------------------------------------
 
-Obviously, we are cutting right through several words. Because we only fully include or exclude words (do not include parts of a word), we have to make a decision. This [generic script](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/textboxtract.py) demonstrates **two separate** extraction options:
+Obviously, we are cutting right through several words. Because we only fully include or exclude words (do not include parts of a word), we have to make a decision. This [generic script](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/examples/textboxtract.py) demonstrates **two separate** extraction options:
 
 **Option 1** only extracts text for words fully contained in the given rectangle and delivers this:
 
