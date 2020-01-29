@@ -42,6 +42,7 @@ Alternative method
 ------------------
 The following worked for me on Ubuntu 18.04.3 LTS, after having no luck with the above.
 ```
+sudo apt install python3-pip
 sudo -H pip3 install --upgrade pip
 sudo -H python3.6 -m pip install -U pymupdf
 ```
