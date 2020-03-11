@@ -1,4 +1,6 @@
 # Recipes
+[Button Annotations & JavaScript](https://github.com/pymupdf/PyMuPDF/wiki/Using-Button-Annotations-with-JavaScript)
+
 [How to extract images](https://github.com/rk700/PyMuPDF/wiki/How-to-Extract-Images-from-a-PDF)
 
 [How to join PDFs](https://github.com/rk700/PyMuPDF/wiki/Inserting-Pages-from-other-PDFs)
