@@ -1,6 +1,6 @@
 This script can be used to extract all fonts referenced by some page of a PDF.
 
-```
+```python
 from __future__ import print_function
 import fitz
 doc = fitz.open("some.pdf")
