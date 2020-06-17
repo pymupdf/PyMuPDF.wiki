@@ -11,7 +11,9 @@ Select your version as appropriate.
 
 Then decompress ``mupdf-x.xx.x-source.tar.gz`` (e.g. using 7zip) repeatedly until you get a folder named ``mupdf-x.xx.x-source``.
 
->Go to file `/include/mupdf/fitz/config.h` and apply the changes recommended in our installation chapter, **_or_** replace it with file `PyMuPDF-1.17.0\fitz\_config.h` of the downloaded PyMuPDF. **This is an optional step,** which will reduce your final binary very (!) significantly - from over 30 MB to below 10 MB. But PyMuPDF will also work without this.
+>Go to file `/include/mupdf/fitz/config.h` and apply the changes recommended in our installation chapter, **_or_** replace it with file `PyMuPDF-1.17.0\fitz\_config.h` of the downloaded PyMuPDF. **This is an optional step,** which will however reduce your final binary very (!) significantly - from over 30 MB to below 10 MB. But PyMuPDF will also work without this.
+
+At this time, please also apply any other modifications to the MuPDF source that PyMuPDF may require for this specific version.
 
 Now go to folder `\platform\win32`.
 
