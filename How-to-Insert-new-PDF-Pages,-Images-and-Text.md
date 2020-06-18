@@ -11,7 +11,7 @@ Beginning with v1.11.0 PyMuPDF allows to insert new pages into (existing or new)
 Insertion page number `n` is 0-based and means "insertion in front of this page". Insertion at end is achieved by `n = -1`.
 Several parameters and options are available: fontsize, color, standard Base14 fonts or other fonts from your system, page dimension, etc. If `text` is a string containing line breaks (`\n`) or a Python sequence, then several text lines are generated.
 
-We have included a new demo program `text2pdf.py" that converts a text file to a new PDF using this feature. As usual with PyMuPDF: a **very** fast alternative to similar solutions.
+We have included a new demo program [`text2pdf.py`](https://github.com/pymupdf/PyMuPDF-Utilities/demo/text2pdf.py) that converts a text file to a new PDF using this feature. As usual with PyMuPDF: a **very** fast alternative to similar solutions.
 
 # Inserting new Images
 
