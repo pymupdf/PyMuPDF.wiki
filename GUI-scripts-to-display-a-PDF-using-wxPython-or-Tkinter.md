@@ -1,6 +1,6 @@
 # PDFdisplay.py (wxPython)
 This demonstrates the superior rendering capabilities of MuPDF using wxPython as the display manager.  
-To access the program, have a look at [PDFdisplay.py](https://github.com/rk700/PyMuPDF/blob/master/demo/PDFdisplay.py) in the demo folder of the repository.
+To access the program, have a look at [PDFdisplay.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/demo/PDFdisplay.py) in the demo folder of the repository.
 
 ## Changes in PyMuPDF v1.9.2
 The program now supports the display of links contained in a page. When activating this option, the next displayed page will mark any link with a blue-lined frame. When clicking such a link, the respective action will be performed. Supported are links within the document (`GoTo`), links to other documents (`GoToR`, in this case `subprocess.Popen` is used to display the requested document with the standard PDF reader), links to web sites (`URI`) and named destinations.
