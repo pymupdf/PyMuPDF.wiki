@@ -10,7 +10,7 @@ When using this newest wxPython version, you can simply use its new ``pdfviewer`
 
 
 # New since August 2018: A GUI for Tkinter
-This [GUI script](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/doc-browser.py) is based on Tkinter and the pure Python package [PySimpleGUI](https://pypi.org/project/PySimpleGUI/).
+This [GUI script](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/examples/doc-browser.py) is based on Tkinter and the pure Python package [PySimpleGUI](https://pypi.org/project/PySimpleGUI/).
 
 It runs with Python 2 or 3 (you must install PySimpleGUI27 if Python 2).
 
@@ -18,4 +18,4 @@ The script features direct jumping to pages, Next / Previous buttons and - for d
 
 Also note, that not only PDF files can be displayed - support is for **all** document types (XPS, EPUB, ...).
 
-![doc-browser.py](https://github.com/JorjMcKie/PyMuPDF-Utilities/blob/master/doc-browser.jpg)
+![doc-browser.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/examples/doc-browser.jpg)
