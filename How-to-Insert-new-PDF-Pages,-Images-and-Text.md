@@ -15,7 +15,10 @@ We have included a new demo program [`text2pdf.py`](https://github.com/pymupdf/P
 
 # Inserting new Images
 
-New images can now be put on PDF pages. Use this new method like so:
+> You may want to look at [this](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/examples/image-maintenance.py) new example GUI script: It allows inserting, deleting and re-positioning images on PDF pages. It requires PyMuPDF version 1.17.5 and a Phoenix version of wxPython.
+
+
+New images can be put on PDF pages. Here is a basic code snippet:
 
 ```python
     doc = fitz.open("some.pdf")            # some existing PDF
