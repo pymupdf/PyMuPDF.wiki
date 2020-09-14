@@ -1,3 +1,9 @@
+# Update for v1.17.7
+There now exists a method ``Page.getTextbox(rect)`` which greatly simplifies this task. By all means check it out and see, if this is already what you need.
+
+-------------------------------
+
+# Develop your own code
 An often asked question is: **"How can I extract the text within a given rectangle?"**.
 
 Here we show an example for how this can be done with PyMuPDF.
