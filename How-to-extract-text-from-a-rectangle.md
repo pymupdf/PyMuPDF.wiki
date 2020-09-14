@@ -1,6 +1,10 @@
 # Update for v1.17.7
 There now exists a method ``Page.getTextbox(rect)`` which greatly simplifies this task. By all means check it out and see, if this is already what you need.
 
+There are differences on how this method works:
+
+Whether text is extracted, is decided on a by-character level: if a character's bbox overlaps the rectangle, it will be extracted. No effort is made to keep words intact and completely in our out. Also, multiple spaces are honored, which is not the case with the example script mentioned below.
+
 -------------------------------
 
 # Develop your own code
