@@ -49,38 +49,6 @@
 
 [Wrapping FileOptimizer](https://github.com/rk700/PyMuPDF/wiki/Wrapping-FileOptimizer)
 
-# Change Logs
-[2018](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2018)
-
-[2017](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2017)
-
-[2016](https://github.com/rk700/PyMuPDF/wiki/Changes-and-News-Log-2016)
-
-[2015](https://github.com/rk700/PyMuPDF/wiki/Change-and-News-Log-2015-and-before)
-
-# New Features per Version
-[1.13](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Versions-1.13)
-
-[1.12.2+3](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Versions-1.12.2,-1.12.3)
-
-[1.12.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.12.1)
-
-[1.12.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.12.0)
-
-[1.11.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.11.1)
-
-[1.11.0](https://github.com/rk700/PyMuPDF/wiki/Chnges-in-Version-1.11.0)
-
-[1.10.0](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.10.0)
-
-[MuPDF v1.10a Implications](https://github.com/rk700/PyMuPDF/wiki/Changes-induced-by-MuPDF-v1.10a)
-
-[1.9.3](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.3)
-
-[1.9.2](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.2)
-
-[1.9.1](https://github.com/rk700/PyMuPDF/wiki/Changes-in-Version-1.9.1)
-
 # Installation
 ## Ubuntu
 [Ubuntu Installation Experience](https://github.com/rk700/PyMuPDF/wiki/Ubuntu-Installation-Experience)
