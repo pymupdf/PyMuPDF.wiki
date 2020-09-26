@@ -23,7 +23,7 @@
 
 [How to work with vector images](https://github.com/rk700/PyMuPDF/wiki/Vector-Image-Support)
 
-[How to create simple graphics](https://github.com/rk700/PyMuPDF/wiki/How-to-Create-Simple-Graphics)
+[How to create or extract graphics](https://github.com/pymupdf/PyMuPDF/wiki/How-to-Create-and-Extract-PDF-Graphics)
 
 [How to create your own PDF Shape](https://github.com/rk700/PyMuPDF/wiki/How-to-Make-your-own-PDF-Shape)
 
