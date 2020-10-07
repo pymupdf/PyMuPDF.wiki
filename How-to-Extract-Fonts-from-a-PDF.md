@@ -3,6 +3,7 @@ This script can be used to extract all fonts referenced by some page of a PDF.
 ```python
 from __future__ import print_function
 import fitz
+# Open the PDF
 doc = fitz.open("some.pdf")
 xref_visited = [] # memorize already processed font xrefs here
 
@@ -24,8 +25,12 @@ for page in doc:
 
 footer = "extracted %i font files from %s." % (len(xref_visited), doc.name)
 footer_line = "-".ljust(len(footer), "-")
+
 # output some protocol
 print(footer_line)
 print("extracted", len(xref_visited), "font files from", doc.name)
 print(footer_line)
+
+# Close the PDF
+doc.close()
 ```
