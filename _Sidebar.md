@@ -15,7 +15,7 @@
 
 [How to add PDF form fields](https://github.com/rk700/PyMuPDF/wiki/How-to-Add-Form-Fields)
 
-[How to add or modify annotations](https://github.com/pymupdf/PyMuPDF/wiki/How-to-Add-and-Modify-Annotations)
+[How to deal with annotations](https://github.com/pymupdf/PyMuPDF/wiki/How-to-Deal-with-Annotations)
 
 [How to convert to PDF](https://github.com/rk700/PyMuPDF/wiki/How-To-Convert-to-PDF)
 
