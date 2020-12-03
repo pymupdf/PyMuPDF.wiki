@@ -4,9 +4,7 @@ Since v1.13.7, **new** annotations can be added to PDF pages.
 
 Currently (v1.13.13), this support covers the following annotation types: 'Text' (= "sticky note"), 'FreeText', 'Line', 'Circle', 'Square', 'Polygon', 'PolyLine', 'StrikeOut', 'Underline', 'Highlight' and 'FileAttachment'. Due to restrictions of the underlying C-library MuPDF, FreeText is restricted to plain ASCII, font "Helvetica". Characters outside this range are replaced by "?".
 
-Demoscript [new-annots.py](https://github.com/rk700/PyMuPDF/blob/master/demo/new-annots.py) creates a page with all supported annotation types, which looks like so:
-
-![new-annots.png](https://github.com/rk700/PyMuPDF/blob/master/demo/new-annots.png)
+Demoscript [new-annots.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/annotations/new-annots.py) creates a page with all supported annotation types, which looks like so: [new-annots-0.pdf](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/annotations/new-annots-0.pdf).
 
 Note, how "FreeText" converts general unicode to ascii, whereas sticky note is capable of fully accepting that same text.
 
