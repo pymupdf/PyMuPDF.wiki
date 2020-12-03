@@ -1,4 +1,6 @@
-With PyMuPDF you can add, delete and modify most annotation types. This includes changing colors, borders, content of attached files, rotating, resizing and relocating annotations, and more. 
+With PyMuPDF you can add, delete and modify most annotation types. This includes changing colors, borders, content of attached files, rotating, resizing and relocating annotations, and more.
+
+In version 1.18.4 we have also added Popup annotation support.
 
 Demoscript [new-annots.py](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/annotations/new-annots.py) creates a page with all supported annotation types, which looks like so: [new-annots-0.pdf](https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/annotations/new-annots-0.pdf).
 
