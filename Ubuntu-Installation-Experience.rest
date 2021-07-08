@@ -11,7 +11,9 @@ This is a list of steps that should lead to a successfully installed PyMuPDF.
 * Set environment variables: ``export CFLAGS="-fPIC"`` (on CentOS 5, ``export CFLAGS="-fPIC -std=gnu99"`` to resolve errors about missing a definition for ``NAN`` symbol in the ``thirdparty/mujs`` folder). If you do not set the CFLAG -fPIC, you may also run into a linking error when you run setup.py.
 * Run the initial make: ``sudo make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local``
 * If no issues occur install: ``sudo make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local install``
-* You will most likely run into issues if you do not use sudo, the install command will fail if the make process is unable to create the destination libraries for the mupdf executables.
+* You may need to pass in XCFLAGS during the make process if ``python setup.py build`` fails to link the binaries (this step is below).
+* If you do get a linking issue, try this installation command instead: ``make HAVE_X11=no HAVE_GLUT=no XCFLAGS="-fPIC"  prefix=/usr/local install``
+* Remember, you may need to use sudo for installation, as it writes the mupdf executable to /usr/local, which usually require root access to read/write from. If you don't the previous make commands may fail.
 * Get the corresponding version of ``PyMuPDF``: ``git clone -b <correct branch> https://github.com/rk700/PyMuPDF.git`` (<correct branch> should match ``mutool`` version). 
 * Edit the ``setup.py`` to point to the correct directories as indicated by the prefix used when making.
 
