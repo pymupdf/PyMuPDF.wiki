@@ -1,6 +1,6 @@
-Updated: 14Nov2018
+Updated: 08 Jul 2021
 ------------------
-MuPDF 1.14.0, PyMuPDF 1.14.0
+MuPDF 1.18.0, PyMuPDF 1.18.14
 
 Instructions
 ------------
