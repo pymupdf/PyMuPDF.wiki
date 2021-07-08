@@ -8,7 +8,7 @@ This is a list of steps that should lead to a successfully installed PyMuPDF.
 
 * Get the MuPDF source from the site ``wget https://mupdf.com/downloads/archive/mupdf-1.14.0-source.tar.gz`` and decompress it (latest version as of writing. Others available here: https://mupdf.com/downloads/archive/).
 * MuPDF also has a repository on GitHub. This, however, is the latest **development version**! Do **not** use it: it is probably not be compatible with the current PyMuPDF.
-* Set environment variables: ``export CFLAGS="-fPIC"`` (on CentOS 5, ``export CFLAGS="-fPIC -std=gnu99"`` to resolve errors about missing a definition for ``NAN`` symbol in the ``thirdparty/mujs`` folder).
+* Set environment variables: ``export CFLAGS="-fPIC"`` (on CentOS 5, ``export CFLAGS="-fPIC -std=gnu99"`` to resolve errors about missing a definition for ``NAN`` symbol in the ``thirdparty/mujs`` folder). If you do not set the CFLAG -fPIC, you may also run into a linking error when you run setup.py.
 * Run the initial make: ``sudo make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local``
 * If no issues occur install: ``sudo make HAVE_X11=no HAVE_GLFW=no HAVE_GLUT=no prefix=/usr/local install``
 * You will most likely run into issues if you do not use sudo, the install command will fail if the make process is unable to create the destination libraries for the mupdf executables.
