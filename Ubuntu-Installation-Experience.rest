@@ -1,3 +1,13 @@
+Updated: 2022-06-27
+-------------------
+
+Since PyMuPDF-1.20.0 (released 2022-06-17), there is no need to manually download and build MuPDF when building PyMuPDF.
+
+* Building PyMuPDF is the same on all systems, for example `pip install pymupdf` or `./setup.py install`.
+
+* For details, please see: https://pymupdf.readthedocs.io/en/latest/installation.html
+
+
 Updated: 08 Jul 2021
 ------------------
 MuPDF 1.18.0, PyMuPDF 1.18.14
