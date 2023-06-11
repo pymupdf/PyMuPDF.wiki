@@ -8,10 +8,9 @@ from itertools import groupby
 import fitz
 
 doc = fitz.open( 'mydocument.pdf' )
-pages = [ doc[ i ] for i in range( doc.pageCount ) ]
 
-for page in pages:
-  text_words = page.getTextWords()
+for page in doc:
+  text_words = page.get_text_words()
 
   # The words should be ordered by y1 and x0
   sorted_words = SortedCollection( key = itemgetter( 3, 0 ) )
