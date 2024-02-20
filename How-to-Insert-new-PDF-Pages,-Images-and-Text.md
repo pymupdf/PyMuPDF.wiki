@@ -102,7 +102,7 @@ You can insert new text on existing pages. This works similar to creating a new 
     ffile = "c:/windows/fonts/dejavusansmono.ttf"
     where = fitz.Point(50, 100)    # text starts here
     # this inserts 2 lines of text using font `DejaVu Sans Mono`
-    page.insertText(where, text,
+    page.insert_text(where, text,
                     fontname=fname,    # arbitrary if fontfile given
                     fontfile=ffile,    # any file containing a font
                     fontsize=11,       # default
@@ -119,7 +119,7 @@ You provide a rectangle and text that should be put into it - and nowhere else. 
 The method returns a non-negative float result if successful.
 
 ```python
-    rc = page.insertTextbox(rect, text,
+    rc = page.insert_textbox(rect, text,
                     align=fitz.TEXT_ALIGN_JUSTIFY,  # justify the text
                     # ... more parameters like in insertText()
                     )
